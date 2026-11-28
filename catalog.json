@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-11-28T17:37:15.2684332Z",
+    "generatedAt":  "2026-11-28T17:43:47.3491779Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -845,7 +845,7 @@
                        "name":  "HAIR, SKIN \u0026 NAILS  90 GOMITAS FLAMZY",
                        "folder":  "General",
                        "src":  "images/HAIR, SKIN \u0026 NAILS  90 GOMITAS FLAMZY.jpeg",
-                       "stock":  4,
+                       "stock":  3,
                        "offerPrice":  185,
                        "stockLinked":  true
                    },
@@ -1821,7 +1821,7 @@
                        "name":  "VITAMINA B7 (BIOTINA)",
                        "folder":  "General",
                        "src":  "images/VITAMINA B7 (BIOTINA).png",
-                       "stock":  11,
+                       "stock":  10,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
