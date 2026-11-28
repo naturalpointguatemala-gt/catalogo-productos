@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-11-28T18:56:30.8180924Z",
+    "generatedAt":  "2026-11-28T19:02:14.8466294Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -69,7 +69,7 @@
                        "name":  "AGUAJE COMPUESTO",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
-                       "stock":  -7,
+                       "stock":  -8,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -2189,7 +2189,7 @@
                        "name":  "CREATINA NUTREX 150G  30 SERVIDAS",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA NUTREX 150G  30 SERVIDAS.jpeg",
-                       "stock":  55,
+                       "stock":  53,
                        "offerPrice":  165,
                        "stockLinked":  true
                    },
