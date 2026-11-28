@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-11-28T19:25:35.4671125Z",
+    "generatedAt":  "2026-11-28T19:31:51.0386204Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -309,7 +309,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  107,
+                       "stock":  105,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -357,7 +357,7 @@
                        "name":  "CENTRUM MEN",
                        "folder":  "General",
                        "src":  "images/CENTRUM MEN.jpeg",
-                       "stock":  2,
+                       "stock":  1,
                        "offerPrice":  320,
                        "stockLinked":  true
                    },
@@ -637,7 +637,7 @@
                        "name":  "DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL",
                        "folder":  "General",
                        "src":  "images/DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL.jpeg",
-                       "stock":  154,
+                       "stock":  153,
                        "offerPrice":  265,
                        "stockLinked":  true
                    },
@@ -2189,7 +2189,7 @@
                        "name":  "CREATINA NUTREX 150G  30 SERVIDAS",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA NUTREX 150G  30 SERVIDAS.jpeg",
-                       "stock":  53,
+                       "stock":  49,
                        "offerPrice":  165,
                        "stockLinked":  true
                    },
