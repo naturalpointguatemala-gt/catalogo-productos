@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-11-27T23:59:59.3835696Z",
+    "generatedAt":  "2026-11-28T17:07:10.0183068Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -69,7 +69,7 @@
                        "name":  "AGUAJE COMPUESTO",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
-                       "stock":  0,
+                       "stock":  -4,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -162,14 +162,6 @@
                        "stockLinked":  true
                    },
                    {
-                       "name":  "ASHWAGANDHA GOMITAS",
-                       "folder":  "General",
-                       "src":  "images/ASHWAGANDHA GOMITAS.jpeg",
-                       "stock":  1,
-                       "offerPrice":  230,
-                       "stockLinked":  true
-                   },
-                   {
                        "name":  "ASHWAGANDHA GOTAS",
                        "folder":  "General",
                        "src":  "images/ASHWAGANDHA GOTAS.jpeg",
@@ -181,7 +173,7 @@
                        "name":  "ASHWAGANDHA",
                        "folder":  "General",
                        "src":  "images/ASHWAGANDHA.jpeg",
-                       "stock":  158,
+                       "stock":  154,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -285,7 +277,7 @@
                        "name":  "CANDIDA CLEANSE  60 CAPS",
                        "folder":  "General",
                        "src":  "images/CANDIDA CLEANSE  60 CAPS.jpeg",
-                       "stock":  9,
+                       "stock":  8,
                        "offerPrice":  260,
                        "stockLinked":  true
                    },
@@ -317,7 +309,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  139,
+                       "stock":  116,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -333,7 +325,7 @@
                        "name":  "CASTAÑA DE INDIAS",
                        "folder":  "General",
                        "src":  "images/CASTAÑA DE INDIAS.png",
-                       "stock":  35,
+                       "stock":  34,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -554,14 +546,6 @@
                        "stockLinked":  true
                    },
                    {
-                       "name":  "COLÁGENO PEPTIDOS  1LB VITAWEL",
-                       "folder":  "General",
-                       "src":  "images/COLÁGENO PEPTIDOS  1LB VITAWEL.jpeg",
-                       "stock":  1,
-                       "offerPrice":  380,
-                       "stockLinked":  true
-                   },
-                   {
                        "name":  "COMPLEJO B 8 EN 1 20,000MCG GOTAS  60ML LENM",
                        "folder":  "General",
                        "src":  "images/COMPLEJO B 8 EN 1 20,000MCG GOTAS  60ML LENM.jpeg",
@@ -597,7 +581,7 @@
                        "name":  "CRANBERRY EXTRACTO CON VITAMINA C",
                        "folder":  "General",
                        "src":  "images/CRANBERRY EXTRACTO CON VITAMINA C.jpeg",
-                       "stock":  10,
+                       "stock":  9,
                        "offerPrice":  115,
                        "stockLinked":  true
                    },
@@ -629,7 +613,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  684,
+                       "stock":  673,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -653,7 +637,7 @@
                        "name":  "DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL",
                        "folder":  "General",
                        "src":  "images/DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL.jpeg",
-                       "stock":  158,
+                       "stock":  155,
                        "offerPrice":  265,
                        "stockLinked":  true
                    },
@@ -1101,7 +1085,7 @@
                        "name":  "LINAZA COMPUESTA",
                        "folder":  "General",
                        "src":  "images/LINAZA COMPUESTA.jpeg",
-                       "stock":  11,
+                       "stock":  9,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -1421,7 +1405,7 @@
                        "name":  "OMEGA 3",
                        "folder":  "General",
                        "src":  "images/OMEGA 3.jpeg",
-                       "stock":  12,
+                       "stock":  11,
                        "offerPrice":  110,
                        "stockLinked":  true
                    },
@@ -1485,7 +1469,7 @@
                        "name":  "PASIFLORA COMPUESTA",
                        "folder":  "General",
                        "src":  "images/PASIFLORA COMPUESTA.jpeg",
-                       "stock":  7,
+                       "stock":  5,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -2101,7 +2085,7 @@
                        "name":  "CREATINA DRAGON 60SERVIDAS",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA DRAGON 60SERVIDAS.jpeg",
-                       "stock":  21,
+                       "stock":  20,
                        "offerPrice":  325,
                        "stockLinked":  true
                    },
@@ -2109,7 +2093,7 @@
                        "name":  "CREATINA DRAGON PHARMA  30 SERVIDAS",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA DRAGON PHARMA  30 SERVIDAS.jpeg",
-                       "stock":  70,
+                       "stock":  69,
                        "offerPrice":  235,
                        "stockLinked":  true
                    },
@@ -2205,7 +2189,7 @@
                        "name":  "CREATINA NUTREX 150G  30 SERVIDAS",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA NUTREX 150G  30 SERVIDAS.jpeg",
-                       "stock":  63,
+                       "stock":  59,
                        "offerPrice":  165,
                        "stockLinked":  true
                    },
@@ -2213,7 +2197,7 @@
                        "name":  "CREATINA NUTREX 1KG  200 SERVIDAS",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA NUTREX 1KG  200 SERVIDAS.jpeg",
-                       "stock":  13,
+                       "stock":  12,
                        "offerPrice":  415,
                        "stockLinked":  true
                    },
@@ -2707,6 +2691,11 @@
                               "src":  "images_sin_existencia/AMINOÁCIDOS BPI SABOR GOMITAS.jpeg"
                           },
                           {
+                              "name":  "ASHWAGANDHA GOMITAS",
+                              "folder":  "Productos sin existencia",
+                              "src":  "images_sin_existencia/ASHWAGANDHA GOMITAS.jpeg"
+                          },
+                          {
                               "name":  "BORO AMERICANO",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/BORO AMERICANO.jpeg"
@@ -2760,6 +2749,11 @@
                               "name":  "COENZIMA Q10 SUERO FACIAL",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/COENZIMA Q10 SUERO FACIAL.jpeg"
+                          },
+                          {
+                              "name":  "COLÁGENO PEPTIDOS  1LB VITAWEL",
+                              "folder":  "Productos sin existencia",
+                              "src":  "images_sin_existencia/COLÁGENO PEPTIDOS  1LB VITAWEL.jpeg"
                           },
                           {
                               "name":  "CRAETINA PARA MUJER DURAZNO MANGO",
