@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-11-28T17:30:10.5228235Z",
+    "generatedAt":  "2026-11-28T17:37:15.2684332Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -437,7 +437,7 @@
                        "name":  "CITRATO DE MAGNESIO 500MG  60 CAPS.",
                        "folder":  "General",
                        "src":  "images/CITRATO DE MAGNESIO 500MG  60 CAPS..jpeg",
-                       "stock":  279,
+                       "stock":  277,
                        "offerPrice":  80,
                        "stockLinked":  true
                    },
@@ -2189,7 +2189,7 @@
                        "name":  "CREATINA NUTREX 150G  30 SERVIDAS",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA NUTREX 150G  30 SERVIDAS.jpeg",
-                       "stock":  59,
+                       "stock":  57,
                        "offerPrice":  165,
                        "stockLinked":  true
                    },
