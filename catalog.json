@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-11-28T18:44:54.2625203Z",
+    "generatedAt":  "2026-11-28T18:47:18.8306163Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -2141,7 +2141,7 @@
                        "name":  "CREATINA MICRONIZADA  120 SERVIDAS SIN SABOR OPTIMUM NUTRITION",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA MICRONIZADA  120 SERVIDAS SIN SABOR OPTIMUM NUTRITION.jpeg",
-                       "stock":  1,
+                       "stock":  2,
                        "offerPrice":  415,
                        "stockLinked":  true
                    },
@@ -2381,7 +2381,7 @@
                        "name":  "PRE ENTRENO VENOM ESSENTIAL  30 SERVIDAS DRAGON PHARMA PEPINO LIMÓN",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/PRE ENTRENO VENOM ESSENTIAL  30 SERVIDAS DRAGON PHARMA PEPINO LIMÓN.jpeg",
-                       "stock":  1,
+                       "stock":  2,
                        "offerPrice":  350,
                        "stockLinked":  true
                    },
