@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-11-30T17:02:07.6476073Z",
+    "generatedAt":  "2026-11-30T17:04:13.3248829Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -629,7 +629,7 @@
                        "name":  "DIENTE DE LEÓN",
                        "folder":  "General",
                        "src":  "images/DIENTE DE LEÓN.jpeg",
-                       "stock":  134,
+                       "stock":  135,
                        "offerPrice":  105,
                        "stockLinked":  true
                    },
@@ -1117,7 +1117,7 @@
                        "name":  "LONJACK POINT",
                        "folder":  "General",
                        "src":  "images/LONJACK POINT.jpeg",
-                       "stock":  27,
+                       "stock":  28,
                        "offerPrice":  180,
                        "stockLinked":  true
                    },
