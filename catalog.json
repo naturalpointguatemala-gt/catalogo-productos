@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-11-30T23:27:55.9373481Z",
+    "generatedAt":  "2026-11-30T23:35:54.5464258Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -309,7 +309,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  53,
+                       "stock":  51,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -525,7 +525,7 @@
                        "name":  "COLÁGENO 6,000MG  290 TABS YOUTHEORY",
                        "folder":  "General",
                        "src":  "images/COLÁGENO 6,000MG  290 TABS YOUTHEORY.jpeg",
-                       "stock":  8,
+                       "stock":  7,
                        "offerPrice":  210,
                        "stockLinked":  true
                    },
@@ -613,7 +613,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  652,
+                       "stock":  650,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -1717,7 +1717,7 @@
                        "name":  "URO PROBIOTICOS VAGINALES",
                        "folder":  "General",
                        "src":  "images/URO PROBIOTICOS VAGINALES.jpeg",
-                       "stock":  1,
+                       "stock":  0,
                        "offerPrice":  405,
                        "stockLinked":  true
                    },
@@ -2077,7 +2077,7 @@
                        "name":  "CREATINA DRAGON 60SERVIDAS",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA DRAGON 60SERVIDAS.jpeg",
-                       "stock":  19,
+                       "stock":  18,
                        "offerPrice":  325,
                        "stockLinked":  true
                    },
