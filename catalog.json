@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-11-30T19:32:22.7386613Z",
+    "generatedAt":  "2026-11-30T19:35:04.1131648Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -1295,14 +1295,6 @@
                        "src":  "images/NAC.png",
                        "stock":  47,
                        "offerPrice":  120,
-                       "stockLinked":  true
-                   },
-                   {
-                       "name":  "NAD LIPOSOMAL  60 SOFTGELS.",
-                       "folder":  "General",
-                       "src":  "images/NAD LIPOSOMAL  60 SOFTGELS..jpeg",
-                       "stock":  2,
-                       "offerPrice":  315,
                        "stockLinked":  true
                    },
                    {
@@ -2969,6 +2961,11 @@
                               "name":  "MUTANT MASS 15 LB COOKIES",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/MUTANT MASS 15 LB COOKIES.png"
+                          },
+                          {
+                              "name":  "NAD LIPOSOMAL  60 SOFTGELS.",
+                              "folder":  "Productos sin existencia",
+                              "src":  "images_sin_existencia/NAD LIPOSOMAL  60 SOFTGELS..jpeg"
                           },
                           {
                               "name":  "NAD LIPOSOMAL ZENUP",
