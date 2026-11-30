@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-11-30T19:52:43.7653660Z",
+    "generatedAt":  "2026-11-30T19:56:27.8265586Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -309,7 +309,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  76,
+                       "stock":  75,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -637,7 +637,7 @@
                        "name":  "DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL",
                        "folder":  "General",
                        "src":  "images/DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL.jpeg",
-                       "stock":  141,
+                       "stock":  139,
                        "offerPrice":  265,
                        "stockLinked":  true
                    },
