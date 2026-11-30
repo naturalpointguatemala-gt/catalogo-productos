@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-11-30T18:32:30.3608193Z",
+    "generatedAt":  "2026-11-30T18:38:51.9371685Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -949,7 +949,7 @@
                        "name":  "INOSITOL",
                        "folder":  "General",
                        "src":  "images/INOSITOL.jpeg",
-                       "stock":  156,
+                       "stock":  154,
                        "offerPrice":  120,
                        "stockLinked":  true
                    },
