@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-11-30T18:30:04.5054145Z",
+    "generatedAt":  "2026-11-30T18:32:30.3608193Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -309,7 +309,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  86,
+                       "stock":  85,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -437,7 +437,7 @@
                        "name":  "CITRATO DE MAGNESIO 500MG  60 CAPS.",
                        "folder":  "General",
                        "src":  "images/CITRATO DE MAGNESIO 500MG  60 CAPS..jpeg",
-                       "stock":  277,
+                       "stock":  276,
                        "offerPrice":  80,
                        "stockLinked":  true
                    },
