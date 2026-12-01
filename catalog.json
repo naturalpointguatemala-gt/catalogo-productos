@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-01T18:22:51.9253778Z",
+    "generatedAt":  "2026-12-01T18:31:23.3698410Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -637,7 +637,7 @@
                        "name":  "DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL",
                        "folder":  "General",
                        "src":  "images/DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL.jpeg",
-                       "stock":  105,
+                       "stock":  104,
                        "offerPrice":  265,
                        "stockLinked":  true
                    },
@@ -1605,7 +1605,7 @@
                        "name":  "SELENIO",
                        "folder":  "General",
                        "src":  "images/SELENIO.png",
-                       "stock":  14,
+                       "stock":  13,
                        "offerPrice":  120,
                        "stockLinked":  true
                    },
