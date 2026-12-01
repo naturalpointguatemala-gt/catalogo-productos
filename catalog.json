@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-01T18:54:07.6446423Z",
+    "generatedAt":  "2026-12-01T18:58:24.8190307Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -309,7 +309,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  15,
+                       "stock":  14,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -1085,7 +1085,7 @@
                        "name":  "LINAZA COMPUESTA",
                        "folder":  "General",
                        "src":  "images/LINAZA COMPUESTA.jpeg",
-                       "stock":  4,
+                       "stock":  3,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
