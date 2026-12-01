@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-01T18:47:43.1612754Z",
+    "generatedAt":  "2026-12-01T18:54:07.6446423Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -1095,6 +1095,14 @@
                        "src":  "images/LIPO 6 BLACK QUEMADOR DE GRASA  120 CAPS NUTREX.jpeg",
                        "stock":  6,
                        "offerPrice":  350,
+                       "stockLinked":  true
+                   },
+                   {
+                       "name":  "LIPO 6 BLACK QUEMADOR DE GRASA ULTRA  60 CAPS NUTREX",
+                       "folder":  "General",
+                       "src":  "images/LIPO 6 BLACK QUEMADOR DE GRASA ULTRA  60 CAPS NUTREX.jpeg",
+                       "stock":  5,
+                       "offerPrice":  300,
                        "stockLinked":  true
                    },
                    {
@@ -2905,11 +2913,6 @@
                               "name":  "KING WHEY RONNIE COLEMAN VAINILLA ICE CREAM",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/KING WHEY RONNIE COLEMAN VAINILLA ICE CREAM.jpeg"
-                          },
-                          {
-                              "name":  "LIPO 6 BLACK QUEMADOR DE GRASA ULTRA  60 CAPS NUTREX",
-                              "folder":  "Productos sin existencia",
-                              "src":  "images_sin_existencia/LIPO 6 BLACK QUEMADOR DE GRASA ULTRA  60 CAPS NUTREX.jpeg"
                           },
                           {
                               "name":  "MAGNESIO COMPLEX",
