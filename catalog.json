@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-01T20:21:39.9752658Z",
+    "generatedAt":  "2026-12-01T20:35:23.4804755Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -1845,7 +1845,7 @@
                        "name":  "VITAMINA C",
                        "folder":  "General",
                        "src":  "images/VITAMINA C.jpeg",
-                       "stock":  31,
+                       "stock":  30,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
