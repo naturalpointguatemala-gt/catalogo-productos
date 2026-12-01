@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-01T20:35:23.4804755Z",
+    "generatedAt":  "2026-12-01T20:44:26.5453569Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -437,7 +437,7 @@
                        "name":  "CITRATO DE MAGNESIO 500MG  60 CAPS.",
                        "folder":  "General",
                        "src":  "images/CITRATO DE MAGNESIO 500MG  60 CAPS..jpeg",
-                       "stock":  268,
+                       "stock":  267,
                        "offerPrice":  80,
                        "stockLinked":  true
                    },
@@ -445,7 +445,7 @@
                        "name":  "CITRATO DE POTASIO",
                        "folder":  "General",
                        "src":  "images/CITRATO DE POTASIO.png",
-                       "stock":  211,
+                       "stock":  210,
                        "offerPrice":  100,
                        "stockLinked":  true
                    },
@@ -613,7 +613,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  637,
+                       "stock":  636,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -1245,7 +1245,7 @@
                        "name":  "MORINGA 500MG  90 CAPS.",
                        "folder":  "General",
                        "src":  "images/MORINGA 500MG  90 CAPS..jpg",
-                       "stock":  8,
+                       "stock":  7,
                        "offerPrice":  80,
                        "stockLinked":  true
                    },
