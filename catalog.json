@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-01T20:46:45.1487907Z",
+    "generatedAt":  "2026-12-01T20:54:39.2386731Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -741,7 +741,7 @@
                        "name":  "GLICINATO DE MAGNESIO",
                        "folder":  "General",
                        "src":  "images/GLICINATO DE MAGNESIO.jpeg",
-                       "stock":  11,
+                       "stock":  10,
                        "offerPrice":  125,
                        "stockLinked":  true
                    },
