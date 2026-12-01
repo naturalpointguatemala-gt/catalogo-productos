@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-01T18:31:23.3698410Z",
+    "generatedAt":  "2026-12-01T18:37:25.7058751Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -1714,14 +1714,6 @@
                        "stockLinked":  true
                    },
                    {
-                       "name":  "URO PROBIOTICOS VAGINALES",
-                       "folder":  "General",
-                       "src":  "images/URO PROBIOTICOS VAGINALES.jpeg",
-                       "stock":  0,
-                       "offerPrice":  405,
-                       "stockLinked":  true
-                   },
-                   {
                        "name":  "UÑA DE GATO",
                        "folder":  "General",
                        "src":  "images/UÑA DE GATO.png",
@@ -2578,14 +2570,6 @@
                        "stockLinked":  true
                    },
                    {
-                       "name":  "PROTEÍNA BPI ISO HD  70 SERVIDAS 4.8LB SABOR VAINILLA COOKIE",
-                       "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
-                       "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/PROTEÍNA BPI ISO HD  70 SERVIDAS 4.8LB SABOR VAINILLA COOKIE.jpeg",
-                       "stock":  0,
-                       "offerPrice":  850,
-                       "stockLinked":  true
-                   },
-                   {
                        "name":  "PROTEÍNA BPI ISO HD  70 SERVIDAS 4.93LB SABOR CEREAL CRUNCH",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/PROTEÍNA BPI ISO HD  70 SERVIDAS 4.93LB SABOR CEREAL CRUNCH.jpeg",
@@ -3188,6 +3172,11 @@
                               "src":  "images_sin_existencia/PROTEÍNA BPI ISO HD  69 SERVIDAS 4.9LB SABOR COOKIES AND CREAM.jpeg"
                           },
                           {
+                              "name":  "PROTEÍNA BPI ISO HD  70 SERVIDAS 4.8LB SABOR VAINILLA COOKIE",
+                              "folder":  "Productos sin existencia",
+                              "src":  "images_sin_existencia/PROTEÍNA BPI ISO HD  70 SERVIDAS 4.8LB SABOR VAINILLA COOKIE.jpeg"
+                          },
+                          {
                               "name":  "PROTEÍNA CARNIVOR  56 SERVIDAS 3.9LB  MUSCLEMEDS VAINILLA CARAMELO",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/PROTEÍNA CARNIVOR  56 SERVIDAS 3.9LB  MUSCLEMEDS VAINILLA CARAMELO.jpeg"
@@ -3306,6 +3295,11 @@
                               "name":  "TESTO FX",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/TESTO FX.jpeg"
+                          },
+                          {
+                              "name":  "URO PROBIOTICOS VAGINALES",
+                              "folder":  "Productos sin existencia",
+                              "src":  "images_sin_existencia/URO PROBIOTICOS VAGINALES.jpeg"
                           },
                           {
                               "name":  "VINAGRE DE MANZANA GOLÍ",
