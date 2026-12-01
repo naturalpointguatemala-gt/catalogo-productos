@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-01T21:34:42.3929937Z",
+    "generatedAt":  "2026-12-01T21:38:28.5659092Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -637,7 +637,7 @@
                        "name":  "DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL",
                        "folder":  "General",
                        "src":  "images/DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL.jpeg",
-                       "stock":  97,
+                       "stock":  98,
                        "offerPrice":  265,
                        "stockLinked":  true
                    },
@@ -2229,7 +2229,7 @@
                        "name":  "CREATINA RONNIE COLEMAN 1KG",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA RONNIE COLEMAN 1KG.jpeg",
-                       "stock":  11,
+                       "stock":  10,
                        "offerPrice":  470,
                        "stockLinked":  true
                    },
