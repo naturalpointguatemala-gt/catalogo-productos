@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-02T22:02:37.9956034Z",
+    "generatedAt":  "2026-12-02T22:09:33.7992802Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -69,7 +69,7 @@
                        "name":  "AGUAJE COMPUESTO",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
-                       "stock":  68,
+                       "stock":  67,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -885,7 +885,7 @@
                        "name":  "HEPA REVIVE ",
                        "folder":  "General",
                        "src":  "images/HEPA REVIVE .jpg",
-                       "stock":  77,
+                       "stock":  76,
                        "offerPrice":  130,
                        "stockLinked":  true
                    },
@@ -1271,14 +1271,6 @@
                        "src":  "images/MULTIVITAMÍNICO PARA ADOLESCENTES NIÑAS  60 CAPS CARLYLE.jpeg",
                        "stock":  3,
                        "offerPrice":  220,
-                       "stockLinked":  true
-                   },
-                   {
-                       "name":  "MULTIVITAMÍNICO PARA NIÑOS OLLY  70 GUSANITOS DE GOMA",
-                       "folder":  "General",
-                       "src":  "images/MULTIVITAMÍNICO PARA NIÑOS OLLY  70 GUSANITOS DE GOMA.jpeg",
-                       "stock":  1,
-                       "offerPrice":  250,
                        "stockLinked":  true
                    },
                    {
@@ -2937,6 +2929,11 @@
                               "name":  "MINOXIDIL SPRAY",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/MINOXIDIL SPRAY.jpeg"
+                          },
+                          {
+                              "name":  "MULTIVITAMÍNICO PARA NIÑOS OLLY  70 GUSANITOS DE GOMA",
+                              "folder":  "Productos sin existencia",
+                              "src":  "images_sin_existencia/MULTIVITAMÍNICO PARA NIÑOS OLLY  70 GUSANITOS DE GOMA.jpeg"
                           },
                           {
                               "name":  "MUTANT MASS 15 LB COOKIES",
