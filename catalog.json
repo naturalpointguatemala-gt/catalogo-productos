@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-02T21:22:09.8832566Z",
+    "generatedAt":  "2026-12-02T21:26:39.7100164Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -61,7 +61,7 @@
                        "name":  "AGUAJE BBP  60 GOMITAS PARAÍSO NATURAL",
                        "folder":  "General",
                        "src":  "images/AGUAJE BBP  60 GOMITAS PARAÍSO NATURAL.jpeg",
-                       "stock":  72,
+                       "stock":  71,
                        "offerPrice":  195,
                        "stockLinked":  true
                    },
@@ -621,7 +621,7 @@
                        "name":  "DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL",
                        "folder":  "General",
                        "src":  "images/DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL.jpeg",
-                       "stock":  57,
+                       "stock":  56,
                        "offerPrice":  265,
                        "stockLinked":  true
                    },
