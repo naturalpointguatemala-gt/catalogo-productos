@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-02T18:58:10.4327930Z",
+    "generatedAt":  "2026-12-02T19:11:09.4894365Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -173,7 +173,7 @@
                        "name":  "ASHWAGANDHA",
                        "folder":  "General",
                        "src":  "images/ASHWAGANDHA.jpeg",
-                       "stock":  133,
+                       "stock":  131,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -309,7 +309,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  50,
+                       "stock":  49,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -343,14 +343,6 @@
                        "src":  "images/CENTRUM MEN SILVER X 100 TABLETAS.jpeg",
                        "stock":  4,
                        "offerPrice":  220,
-                       "stockLinked":  true
-                   },
-                   {
-                       "name":  "CENTRUM MEN",
-                       "folder":  "General",
-                       "src":  "images/CENTRUM MEN.jpeg",
-                       "stock":  1,
-                       "offerPrice":  320,
                        "stockLinked":  true
                    },
                    {
@@ -605,7 +597,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  621,
+                       "stock":  620,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -1645,7 +1637,7 @@
                        "name":  "SHILAJIT ULTRA COMPLEX NP",
                        "folder":  "General",
                        "src":  "images/SHILAJIT ULTRA COMPLEX NP.jpeg",
-                       "stock":  24,
+                       "stock":  23,
                        "offerPrice":  165,
                        "stockLinked":  true
                    },
@@ -2695,6 +2687,11 @@
                               "name":  "CENTRUM MEN GOMITAS",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/CENTRUM MEN GOMITAS.jpeg"
+                          },
+                          {
+                              "name":  "CENTRUM MEN",
+                              "folder":  "Productos sin existencia",
+                              "src":  "images_sin_existencia/CENTRUM MEN.jpeg"
                           },
                           {
                               "name":  "CENTRUM MENOPAUSIA",
