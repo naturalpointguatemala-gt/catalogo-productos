@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-02T16:28:23.1674139Z",
+    "generatedAt":  "2026-12-02T16:32:07.3941932Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -327,14 +327,6 @@
                        "src":  "images/CASTAÑA DE INDIAS.png",
                        "stock":  34,
                        "offerPrice":  75,
-                       "stockLinked":  true
-                   },
-                   {
-                       "name":  "CENTRUM ADULTOS",
-                       "folder":  "General",
-                       "src":  "images/CENTRUM ADULTOS.jpeg",
-                       "stock":  0,
-                       "offerPrice":  240,
                        "stockLinked":  true
                    },
                    {
@@ -2683,6 +2675,11 @@
                               "name":  "BORO AMERICANO",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/BORO AMERICANO.jpeg"
+                          },
+                          {
+                              "name":  "CENTRUM ADULTOS",
+                              "folder":  "Productos sin existencia",
+                              "src":  "images_sin_existencia/CENTRUM ADULTOS.jpeg"
                           },
                           {
                               "name":  "CENTRUM ENERGÍA",
