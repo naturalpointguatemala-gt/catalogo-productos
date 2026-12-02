@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-02T21:37:40.5705780Z",
+    "generatedAt":  "2026-12-02T21:47:24.3250167Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -309,7 +309,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  35,
+                       "stock":  36,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -597,7 +597,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  615,
+                       "stock":  616,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -1245,7 +1245,7 @@
                        "name":  "MULTI COLÁGENO PÉPTIDOS POLVO CODE AGE  342GRM.",
                        "folder":  "General",
                        "src":  "images/MULTI COLÁGENO PÉPTIDOS POLVO CODE AGE  342GRM..jpeg",
-                       "stock":  17,
+                       "stock":  16,
                        "offerPrice":  230,
                        "stockLinked":  true
                    },
@@ -1637,7 +1637,7 @@
                        "name":  "SHILAJIT ULTRA COMPLEX NP",
                        "folder":  "General",
                        "src":  "images/SHILAJIT ULTRA COMPLEX NP.jpeg",
-                       "stock":  23,
+                       "stock":  24,
                        "offerPrice":  165,
                        "stockLinked":  true
                    },
@@ -1829,7 +1829,7 @@
                        "name":  "VITAMINA C",
                        "folder":  "General",
                        "src":  "images/VITAMINA C.jpeg",
-                       "stock":  30,
+                       "stock":  31,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
