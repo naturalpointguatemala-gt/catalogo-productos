@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-02T17:24:54.6288067Z",
+    "generatedAt":  "2026-12-02T17:30:55.2964222Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -213,7 +213,7 @@
                        "name":  "BERBERINA",
                        "folder":  "General",
                        "src":  "images/BERBERINA.jpeg",
-                       "stock":  14,
+                       "stock":  47,
                        "offerPrice":  135,
                        "stockLinked":  true
                    },
@@ -309,7 +309,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  -3,
+                       "stock":  56,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -669,7 +669,7 @@
                        "name":  "FENOGRECO",
                        "folder":  "General",
                        "src":  "images/FENOGRECO.png",
-                       "stock":  5,
+                       "stock":  18,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -941,7 +941,7 @@
                        "name":  "INOSITOL",
                        "folder":  "General",
                        "src":  "images/INOSITOL.jpeg",
-                       "stock":  143,
+                       "stock":  123,
                        "offerPrice":  120,
                        "stockLinked":  true
                    },
