@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-03T22:12:59.7280924Z",
+    "generatedAt":  "2026-12-03T22:17:35.2094314Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -109,7 +109,7 @@
                        "name":  "AJO SIN OLOR",
                        "folder":  "General",
                        "src":  "images/AJO SIN OLOR.jpeg",
-                       "stock":  20,
+                       "stock":  19,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
