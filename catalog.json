@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-03T21:07:48.2792858Z",
+    "generatedAt":  "2026-12-03T21:14:13.3380212Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -69,7 +69,7 @@
                        "name":  "AGUAJE COMPUESTO",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
-                       "stock":  62,
+                       "stock":  61,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -933,7 +933,7 @@
                        "name":  "INOSITOL",
                        "folder":  "General",
                        "src":  "images/INOSITOL.jpeg",
-                       "stock":  122,
+                       "stock":  121,
                        "offerPrice":  120,
                        "stockLinked":  true
                    },
@@ -1933,7 +1933,7 @@
                        "name":  "ZARZA PARRILLA",
                        "folder":  "General",
                        "src":  "images/ZARZA PARRILLA.jpeg",
-                       "stock":  27,
+                       "stock":  26,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
