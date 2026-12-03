@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-03T23:25:41.0788752Z",
+    "generatedAt":  "2026-12-03T23:59:40.8970107Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -1317,7 +1317,7 @@
                        "name":  "OMEGA 3 GAT SPORT",
                        "folder":  "General",
                        "src":  "images/OMEGA 3 GAT SPORT.jpeg",
-                       "stock":  13,
+                       "stock":  12,
                        "offerPrice":  330,
                        "stockLinked":  true
                    },
