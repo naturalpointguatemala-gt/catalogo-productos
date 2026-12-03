@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-03T18:32:33.4209347Z",
+    "generatedAt":  "2026-12-03T18:35:40.4711430Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -325,7 +325,7 @@
                        "name":  "CASTAÑA DE INDIAS",
                        "folder":  "General",
                        "src":  "images/CASTAÑA DE INDIAS.png",
-                       "stock":  33,
+                       "stock":  30,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
