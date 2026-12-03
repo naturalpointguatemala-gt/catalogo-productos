@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-03T18:13:04.4212753Z",
+    "generatedAt":  "2026-12-03T18:18:34.1356247Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -1901,7 +1901,7 @@
                        "name":  "VIU COLÁGENO + CALCIO  300GR KIWI FRESA",
                        "folder":  "General",
                        "src":  "images/VIU COLÁGENO + CALCIO  300GR KIWI FRESA.jpeg",
-                       "stock":  1,
+                       "stock":  0,
                        "offerPrice":  250,
                        "stockLinked":  true
                    },
