@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-04T18:33:27.9430760Z",
+    "generatedAt":  "2026-12-04T18:53:33.8011178Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -133,7 +133,7 @@
                        "name":  "ALOE VERA",
                        "folder":  "General",
                        "src":  "images/ALOE VERA.jpeg",
-                       "stock":  6,
+                       "stock":  5,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
