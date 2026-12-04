@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-04T19:49:53.9657917Z",
+    "generatedAt":  "2026-12-04T20:05:40.4562427Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -309,7 +309,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  59,
+                       "stock":  57,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -1797,7 +1797,7 @@
                        "name":  "VITAMINA B9 (ÁCIDO FOLICO)",
                        "folder":  "General",
                        "src":  "images/VITAMINA B9 (ÁCIDO FOLICO).png",
-                       "stock":  19,
+                       "stock":  18,
                        "offerPrice":  120,
                        "stockLinked":  true
                    },
