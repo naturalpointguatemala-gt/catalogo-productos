@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-04T18:20:38.1683267Z",
+    "generatedAt":  "2026-12-04T18:28:54.2098620Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -173,7 +173,7 @@
                        "name":  "ASHWAGANDHA",
                        "folder":  "General",
                        "src":  "images/ASHWAGANDHA.jpeg",
-                       "stock":  126,
+                       "stock":  124,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -421,7 +421,7 @@
                        "name":  "CITRATO DE MAGNESIO 500MG  60 CAPS.",
                        "folder":  "General",
                        "src":  "images/CITRATO DE MAGNESIO 500MG  60 CAPS..jpeg",
-                       "stock":  264,
+                       "stock":  263,
                        "offerPrice":  80,
                        "stockLinked":  true
                    },
