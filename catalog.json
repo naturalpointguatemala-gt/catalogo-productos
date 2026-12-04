@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-04T16:46:48.8156386Z",
+    "generatedAt":  "2026-12-04T16:51:26.7272332Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -69,7 +69,7 @@
                        "name":  "AGUAJE COMPUESTO",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
-                       "stock":  56,
+                       "stock":  57,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -261,7 +261,7 @@
                        "name":  "CALLO DERMA COMBO",
                        "folder":  "General",
                        "src":  "images/CALLO DERMA COMBO.png",
-                       "stock":  -1476,
+                       "stock":  -1475,
                        "offerPrice":  0,
                        "stockLinked":  true
                    },
@@ -309,7 +309,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  81,
+                       "stock":  84,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -597,7 +597,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  601,
+                       "stock":  603,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
