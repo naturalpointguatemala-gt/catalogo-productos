@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-04T21:54:42.4550057Z",
+    "generatedAt":  "2026-12-04T22:10:56.4018964Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -173,7 +173,7 @@
                        "name":  "ASHWAGANDHA",
                        "folder":  "General",
                        "src":  "images/ASHWAGANDHA.jpeg",
-                       "stock":  124,
+                       "stock":  122,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -733,7 +733,7 @@
                        "name":  "GLUCOSAMINA + CODROITINA + MSM + CURCUMA NATURAL P",
                        "folder":  "General",
                        "src":  "images/GLUCOSAMINA + CODROITINA + MSM + CURCUMA NATURAL P.jpeg",
-                       "stock":  9,
+                       "stock":  8,
                        "offerPrice":  180,
                        "stockLinked":  true
                    },
