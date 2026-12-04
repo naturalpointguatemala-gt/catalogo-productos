@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-04T17:13:01.0612706Z",
+    "generatedAt":  "2026-12-04T17:18:40.2613588Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -165,7 +165,7 @@
                        "name":  "ASHWAGANDHA GOTAS",
                        "folder":  "General",
                        "src":  "images/ASHWAGANDHA GOTAS.jpeg",
-                       "stock":  2,
+                       "stock":  1,
                        "offerPrice":  210,
                        "stockLinked":  true
                    },
@@ -309,7 +309,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  76,
+                       "stock":  73,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -325,7 +325,7 @@
                        "name":  "CASTAÑA DE INDIAS",
                        "folder":  "General",
                        "src":  "images/CASTAÑA DE INDIAS.png",
-                       "stock":  30,
+                       "stock":  29,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -597,7 +597,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  604,
+                       "stock":  601,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
