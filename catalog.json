@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-05T18:43:16.4199452Z",
+    "generatedAt":  "2026-12-05T18:50:37.1178206Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -383,22 +383,6 @@
                        "src":  "images/CENTRUM WOMEN 170 GOMITAS.jpeg",
                        "stock":  1,
                        "offerPrice":  270,
-                       "stockLinked":  true
-                   },
-                   {
-                       "name":  "CENTRUM WOMEN MULTIVITAMÍNICO  120 TABS",
-                       "folder":  "General",
-                       "src":  "images/CENTRUM WOMEN MULTIVITAMÍNICO  120 TABS.jpeg",
-                       "stock":  0,
-                       "offerPrice":  250,
-                       "stockLinked":  true
-                   },
-                   {
-                       "name":  "CENTRUM WOMEN",
-                       "folder":  "General",
-                       "src":  "images/CENTRUM WOMEN.jpeg",
-                       "stock":  0,
-                       "offerPrice":  315,
                        "stockLinked":  true
                    },
                    {
@@ -2733,9 +2717,19 @@
                               "src":  "images_sin_existencia/CENTRUM WOMEN 100 GOMITAS TROPICAL.jpeg"
                           },
                           {
+                              "name":  "CENTRUM WOMEN MULTIVITAMÍNICO  120 TABS",
+                              "folder":  "Productos sin existencia",
+                              "src":  "images_sin_existencia/CENTRUM WOMEN MULTIVITAMÍNICO  120 TABS.jpeg"
+                          },
+                          {
                               "name":  "CENTRUM WOMEN X 65 TABLETAS",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/CENTRUM WOMEN X 65 TABLETAS.jpeg"
+                          },
+                          {
+                              "name":  "CENTRUM WOMEN",
+                              "folder":  "Productos sin existencia",
+                              "src":  "images_sin_existencia/CENTRUM WOMEN.jpeg"
                           },
                           {
                               "name":  "CITRATO DE MAGNESIO FRANK SUÁREZ",
