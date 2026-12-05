@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-05T17:36:10.0920180Z",
+    "generatedAt":  "2026-12-05T17:38:51.5150481Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -605,7 +605,7 @@
                        "name":  "CÚRCUMA PURA",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA PURA.png",
-                       "stock":  18,
+                       "stock":  17,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
