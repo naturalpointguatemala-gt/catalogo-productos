@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-05T18:34:39.9577101Z",
+    "generatedAt":  "2026-12-05T18:37:21.1767946Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -397,7 +397,7 @@
                        "name":  "CENTRUM WOMEN",
                        "folder":  "General",
                        "src":  "images/CENTRUM WOMEN.jpeg",
-                       "stock":  1,
+                       "stock":  0,
                        "offerPrice":  315,
                        "stockLinked":  true
                    },
@@ -621,7 +621,7 @@
                        "name":  "DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL",
                        "folder":  "General",
                        "src":  "images/DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL.jpeg",
-                       "stock":  13,
+                       "stock":  12,
                        "offerPrice":  265,
                        "stockLinked":  true
                    },
