@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-05T17:38:51.5150481Z",
+    "generatedAt":  "2026-12-05T17:46:59.4883731Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -309,7 +309,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  30,
+                       "stock":  130,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -845,7 +845,7 @@
                        "name":  "HAIR, SKIN AND NAILS  140 GOMITAS. NATURE´S BOUNTY ROSADO",
                        "folder":  "General",
                        "src":  "images/HAIR, SKIN AND NAILS  140 GOMITAS. NATURE´S BOUNTY ROSADO.jpeg",
-                       "stock":  4,
+                       "stock":  5,
                        "offerPrice":  235,
                        "stockLinked":  true
                    },
@@ -861,7 +861,7 @@
                        "name":  "HAIR, SKIN AND NAILS  200 GOMITAS. NATURE´S BOUNTY ROSADO",
                        "folder":  "General",
                        "src":  "images/HAIR, SKIN AND NAILS  200 GOMITAS. NATURE´S BOUNTY ROSADO.jpeg",
-                       "stock":  2,
+                       "stock":  1,
                        "offerPrice":  235,
                        "stockLinked":  true
                    },
