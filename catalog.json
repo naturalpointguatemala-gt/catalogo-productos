@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-05T20:32:49.4915718Z",
+    "generatedAt":  "2026-12-05T20:34:13.8313391Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -309,7 +309,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  109,
+                       "stock":  108,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -1453,7 +1453,7 @@
                        "name":  "PASIFLORA COMPUESTA",
                        "folder":  "General",
                        "src":  "images/PASIFLORA COMPUESTA.jpeg",
-                       "stock":  5,
+                       "stock":  4,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
