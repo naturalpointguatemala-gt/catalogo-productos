@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-05T21:14:00.4903026Z",
+    "generatedAt":  "2026-12-05T21:16:45.2756709Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -1983,22 +1983,6 @@
                        "src":  "images/ZMAG-T (ZINC , MAGNESIO, B6, BORON)  90 CAPS. GAT SPORT.jpg",
                        "stock":  5,
                        "offerPrice":  245,
-                       "stockLinked":  true
-                   },
-                   {
-                       "name":  "AMINO ENERGY FRESA",
-                       "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
-                       "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/AMINO ENERGY FRESA.jpeg",
-                       "stock":  1,
-                       "offerPrice":  310,
-                       "stockLinked":  true
-                   },
-                   {
-                       "name":  "AMINO ENERGY SANDÍA",
-                       "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
-                       "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/AMINO ENERGY SANDÍA.jpeg",
-                       "stock":  2,
-                       "offerPrice":  310,
                        "stockLinked":  true
                    },
                    {
