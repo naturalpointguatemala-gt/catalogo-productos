@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-05T17:05:21.6706654Z",
+    "generatedAt":  "2026-12-05T17:12:40.3740983Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -69,7 +69,7 @@
                        "name":  "AGUAJE COMPUESTO",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
-                       "stock":  49,
+                       "stock":  46,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -309,7 +309,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  32,
+                       "stock":  30,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -365,7 +365,7 @@
                        "name":  "CENTRUM WOMEN  200 TABS.",
                        "folder":  "General",
                        "src":  "images/CENTRUM WOMEN  200 TABS..jpeg",
-                       "stock":  9,
+                       "stock":  8,
                        "offerPrice":  150,
                        "stockLinked":  true
                    },
@@ -1165,7 +1165,7 @@
                        "name":  "MAGNESIO PARA NIÑOS  30 GOMITAS  NATROL KIDS",
                        "folder":  "General",
                        "src":  "images/MAGNESIO PARA NIÑOS  30 GOMITAS  NATROL KIDS.jpeg",
-                       "stock":  4,
+                       "stock":  2,
                        "offerPrice":  205,
                        "stockLinked":  true
                    },
