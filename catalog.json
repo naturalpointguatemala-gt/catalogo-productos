@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-05T20:34:13.8313391Z",
+    "generatedAt":  "2026-12-05T20:35:36.9761671Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -213,7 +213,7 @@
                        "name":  "BERBERINA",
                        "folder":  "General",
                        "src":  "images/BERBERINA.jpeg",
-                       "stock":  78,
+                       "stock":  76,
                        "offerPrice":  135,
                        "stockLinked":  true
                    },
@@ -925,7 +925,7 @@
                        "name":  "INOSITOL",
                        "folder":  "General",
                        "src":  "images/INOSITOL.jpeg",
-                       "stock":  115,
+                       "stock":  113,
                        "offerPrice":  120,
                        "stockLinked":  true
                    },
