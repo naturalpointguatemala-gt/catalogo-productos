@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-05T16:55:12.3842808Z",
+    "generatedAt":  "2026-12-05T17:01:20.7749578Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -173,7 +173,7 @@
                        "name":  "ASHWAGANDHA",
                        "folder":  "General",
                        "src":  "images/ASHWAGANDHA.jpeg",
-                       "stock":  118,
+                       "stock":  117,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -421,7 +421,7 @@
                        "name":  "CITRATO DE MAGNESIO 500MG  60 CAPS.",
                        "folder":  "General",
                        "src":  "images/CITRATO DE MAGNESIO 500MG  60 CAPS..jpeg",
-                       "stock":  262,
+                       "stock":  261,
                        "offerPrice":  80,
                        "stockLinked":  true
                    },
@@ -658,6 +658,14 @@
                        "stockLinked":  true
                    },
                    {
+                       "name":  "EXFOLIANTE DR MELAXIN  200ML",
+                       "folder":  "General",
+                       "src":  "images/EXFOLIANTE DR MELAXIN  200ML.jpeg",
+                       "stock":  5,
+                       "offerPrice":  360,
+                       "stockLinked":  true
+                   },
+                   {
                        "name":  "FENOGRECO",
                        "folder":  "General",
                        "src":  "images/FENOGRECO.png",
@@ -725,7 +733,7 @@
                        "name":  "GLICINATO DE MAGNESIO",
                        "folder":  "General",
                        "src":  "images/GLICINATO DE MAGNESIO.jpeg",
-                       "stock":  9,
+                       "stock":  5,
                        "offerPrice":  125,
                        "stockLinked":  true
                    },
@@ -1002,6 +1010,14 @@
                        "stockLinked":  true
                    },
                    {
+                       "name":  "L-CARNITINA 1000MG  240 CAPS NUTRICOST",
+                       "folder":  "General",
+                       "src":  "images/L-CARNITINA 1000MG  240 CAPS NUTRICOST.jpeg",
+                       "stock":  3,
+                       "offerPrice":  330,
+                       "stockLinked":  true
+                   },
+                   {
                        "name":  "L-CARNITINA BEBIBLE",
                        "folder":  "General",
                        "src":  "images/L-CARNITINA BEBIBLE.jpeg",
@@ -1223,6 +1239,14 @@
                        "src":  "images/MINOXIDIL  60ML KIRLAND.jpeg",
                        "stock":  4,
                        "offerPrice":  130,
+                       "stockLinked":  true
+                   },
+                   {
+                       "name":  "MINOXIDIL CON BIOTINA SHAMPOO  500ML VELANTRISSE",
+                       "folder":  "General",
+                       "src":  "images/MINOXIDIL CON BIOTINA SHAMPOO  500ML VELANTRISSE.jpeg",
+                       "stock":  6,
+                       "offerPrice":  300,
                        "stockLinked":  true
                    },
                    {
