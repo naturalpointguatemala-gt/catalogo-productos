@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-05T17:57:05.2860204Z",
+    "generatedAt":  "2026-12-05T18:00:53.8094770Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -309,7 +309,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  129,
+                       "stock":  127,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -429,7 +429,7 @@
                        "name":  "CITRATO DE POTASIO",
                        "folder":  "General",
                        "src":  "images/CITRATO DE POTASIO.png",
-                       "stock":  208,
+                       "stock":  206,
                        "offerPrice":  100,
                        "stockLinked":  true
                    },
@@ -597,7 +597,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  583,
+                       "stock":  581,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
