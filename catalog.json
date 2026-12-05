@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-05T21:16:45.2756709Z",
+    "generatedAt":  "2026-12-05T21:22:26.0350063Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -1983,6 +1983,54 @@
                        "src":  "images/ZMAG-T (ZINC , MAGNESIO, B6, BORON)  90 CAPS. GAT SPORT.jpg",
                        "stock":  5,
                        "offerPrice":  245,
+                       "stockLinked":  true
+                   },
+                   {
+                       "name":  "AMINOÁCIDOS AMINO ENERGY SABOR BLUE RASPBERRY 30 SERVIDAS OPTIMUM NUTRITION",
+                       "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
+                       "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/AMINOÁCIDOS AMINO ENERGY SABOR BLUE RASPBERRY 30 SERVIDAS OPTIMUM NUTRITION.jpeg",
+                       "stock":  2,
+                       "offerPrice":  310,
+                       "stockLinked":  true
+                   },
+                   {
+                       "name":  "AMINOÁCIDOS AMINO ENERGY SABOR FRESA  30 SERVIDAS OPTIMUM NUTRITION",
+                       "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
+                       "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/AMINOÁCIDOS AMINO ENERGY SABOR FRESA  30 SERVIDAS OPTIMUM NUTRITION.jpeg",
+                       "stock":  1,
+                       "offerPrice":  310,
+                       "stockLinked":  true
+                   },
+                   {
+                       "name":  "AMINOÁCIDOS AMINO ENERGY SABOR MANZANA VERDE 30 SERVIDAS OPTIMUM NUTRITION",
+                       "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
+                       "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/AMINOÁCIDOS AMINO ENERGY SABOR MANZANA VERDE 30 SERVIDAS OPTIMUM NUTRITION.jpeg",
+                       "stock":  2,
+                       "offerPrice":  310,
+                       "stockLinked":  true
+                   },
+                   {
+                       "name":  "AMINOÁCIDOS AMINO ENERGY SABOR NARANJA 30 SERVIDAS OPTIMUM NUTRITION",
+                       "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
+                       "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/AMINOÁCIDOS AMINO ENERGY SABOR NARANJA 30 SERVIDAS OPTIMUM NUTRITION.jpeg",
+                       "stock":  4,
+                       "offerPrice":  310,
+                       "stockLinked":  true
+                   },
+                   {
+                       "name":  "AMINOÁCIDOS AMINO ENERGY SABOR SANDÍA  30 SERVIDAS OPTIMUM NUTRITION",
+                       "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
+                       "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/AMINOÁCIDOS AMINO ENERGY SABOR SANDÍA  30 SERVIDAS OPTIMUM NUTRITION.jpeg",
+                       "stock":  2,
+                       "offerPrice":  310,
+                       "stockLinked":  true
+                   },
+                   {
+                       "name":  "AMINOÁCIDOS AMINO ENERGY SABOR UVA  30 SERVIDAS OPTIMUM NUTRITION",
+                       "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
+                       "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/AMINOÁCIDOS AMINO ENERGY SABOR UVA  30 SERVIDAS OPTIMUM NUTRITION.jpeg",
+                       "stock":  2,
+                       "offerPrice":  310,
                        "stockLinked":  true
                    },
                    {
