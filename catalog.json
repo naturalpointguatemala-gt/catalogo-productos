@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-05T17:19:55.4755890Z",
+    "generatedAt":  "2026-12-05T17:36:10.0920180Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -61,7 +61,7 @@
                        "name":  "AGUAJE BBP  60 GOMITAS PARAÍSO NATURAL",
                        "folder":  "General",
                        "src":  "images/AGUAJE BBP  60 GOMITAS PARAÍSO NATURAL.jpeg",
-                       "stock":  68,
+                       "stock":  66,
                        "offerPrice":  195,
                        "stockLinked":  true
                    },
@@ -69,7 +69,7 @@
                        "name":  "AGUAJE COMPUESTO",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
-                       "stock":  46,
+                       "stock":  44,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -549,7 +549,7 @@
                        "name":  "COMPLEJO B NATURE MADE  140 TABS. AMERICANO",
                        "folder":  "General",
                        "src":  "images/COMPLEJO B NATURE MADE  140 TABS. AMERICANO.jpeg",
-                       "stock":  5,
+                       "stock":  4,
                        "offerPrice":  210,
                        "stockLinked":  true
                    },
@@ -597,7 +597,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  585,
+                       "stock":  584,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
