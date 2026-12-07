@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-07T20:20:06.2102242Z",
+    "generatedAt":  "2026-12-07T20:32:16.1191541Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -2069,7 +2069,7 @@
                        "name":  "CREATINA CREAKONG",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA CREAKONG.jpeg",
-                       "stock":  9,
+                       "stock":  8,
                        "offerPrice":  275,
                        "stockLinked":  true
                    },
@@ -2181,7 +2181,7 @@
                        "name":  "CREATINA NUTREX 150G  30 SERVIDAS",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA NUTREX 150G  30 SERVIDAS.jpeg",
-                       "stock":  124,
+                       "stock":  122,
                        "offerPrice":  165,
                        "stockLinked":  true
                    },
