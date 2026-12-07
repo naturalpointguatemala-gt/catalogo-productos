@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-07T17:50:09.2080500Z",
+    "generatedAt":  "2026-12-07T17:53:37.6381683Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -381,7 +381,7 @@
                        "name":  "CENTRUM WOMEN 200 TABS",
                        "folder":  "General",
                        "src":  "images/CENTRUM WOMEN 200 TABS.jpeg",
-                       "stock":  8,
+                       "stock":  3,
                        "offerPrice":  300,
                        "stockLinked":  true
                    },
@@ -493,7 +493,7 @@
                        "name":  "COLÁGENO 6,000MG  290 TABS YOUTHEORY",
                        "folder":  "General",
                        "src":  "images/COLÁGENO 6,000MG  290 TABS YOUTHEORY.jpeg",
-                       "stock":  5,
+                       "stock":  6,
                        "offerPrice":  210,
                        "stockLinked":  true
                    },
@@ -605,7 +605,7 @@
                        "name":  "DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL",
                        "folder":  "General",
                        "src":  "images/DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL.jpeg",
-                       "stock":  4,
+                       "stock":  5,
                        "offerPrice":  265,
                        "stockLinked":  true
                    },
