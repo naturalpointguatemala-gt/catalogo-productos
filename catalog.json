@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-07T23:22:02.0121823Z",
+    "generatedAt":  "2026-12-07T23:37:42.1460240Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -189,7 +189,7 @@
                        "name":  "ASTAXANTINA AMERICANA",
                        "folder":  "General",
                        "src":  "images/ASTAXANTINA AMERICANA.jpg",
-                       "stock":  4,
+                       "stock":  3,
                        "offerPrice":  230,
                        "stockLinked":  true
                    },
@@ -738,9 +738,9 @@
                        "stockLinked":  true
                    },
                    {
-                       "name":  "GLUCOSAMINA Y CONDROITINA NUTRAMEDIX",
+                       "name":  "GLUCOSAMINA Y CONDROITINA  90 CAPS. SUAVES NUTRAMEDIX",
                        "folder":  "General",
-                       "src":  "images/GLUCOSAMINA Y CONDROITINA NUTRAMEDIX.jpeg",
+                       "src":  "images/GLUCOSAMINA Y CONDROITINA  90 CAPS. SUAVES NUTRAMEDIX.jpeg",
                        "stock":  4,
                        "offerPrice":  250,
                        "stockLinked":  true
@@ -902,7 +902,7 @@
                        "folder":  "General",
                        "src":  "images/HYDROXYCUT HARDCORE ELITE  100 CÁPSULAS MUSCLETECH.jpeg",
                        "stock":  4,
-                       "offerPrice":  330,
+                       "offerPrice":  310,
                        "stockLinked":  true
                    },
                    {
@@ -1821,7 +1821,7 @@
                        "name":  "VITAMINA D3 CON K2",
                        "folder":  "General",
                        "src":  "images/VITAMINA D3 CON K2.jpeg",
-                       "stock":  16,
+                       "stock":  15,
                        "offerPrice":  150,
                        "stockLinked":  true
                    },
