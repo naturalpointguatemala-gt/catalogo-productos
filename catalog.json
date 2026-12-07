@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-07T16:38:29.9897386Z",
+    "generatedAt":  "2026-12-07T16:40:56.7929322Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -381,9 +381,9 @@
                        "name":  "CENTRUM WOMEN 200 TABS",
                        "folder":  "General",
                        "src":  "images/CENTRUM WOMEN 200 TABS.jpeg",
-                       "stock":  null,
-                       "offerPrice":  null,
-                       "stockLinked":  false
+                       "stock":  8,
+                       "offerPrice":  300,
+                       "stockLinked":  true
                    },
                    {
                        "name":  "CHANCAPIEDRA",
