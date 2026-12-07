@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-07T17:31:20.8867675Z",
+    "generatedAt":  "2026-12-07T17:38:54.4929607Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -261,7 +261,7 @@
                        "name":  "CALLO DERMA COMBO",
                        "folder":  "General",
                        "src":  "images/CALLO DERMA COMBO.png",
-                       "stock":  -1481,
+                       "stock":  -1482,
                        "offerPrice":  0,
                        "stockLinked":  true
                    },
@@ -2181,7 +2181,7 @@
                        "name":  "CREATINA NUTREX 150G  30 SERVIDAS",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA NUTREX 150G  30 SERVIDAS.jpeg",
-                       "stock":  126,
+                       "stock":  124,
                        "offerPrice":  165,
                        "stockLinked":  true
                    },
