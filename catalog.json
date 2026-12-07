@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-07T22:52:21.2695772Z",
+    "generatedAt":  "2026-12-07T22:57:55.2311394Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -69,7 +69,7 @@
                        "name":  "AGUAJE COMPUESTO",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
-                       "stock":  56,
+                       "stock":  55,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -309,7 +309,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  106,
+                       "stock":  102,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -389,7 +389,7 @@
                        "name":  "CHANCAPIEDRA",
                        "folder":  "General",
                        "src":  "images/CHANCAPIEDRA.jpeg",
-                       "stock":  12,
+                       "stock":  11,
                        "offerPrice":  100,
                        "stockLinked":  true
                    },
@@ -581,7 +581,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  556,
+                       "stock":  554,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -2181,7 +2181,7 @@
                        "name":  "CREATINA NUTREX 150G  30 SERVIDAS",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA NUTREX 150G  30 SERVIDAS.jpeg",
-                       "stock":  120,
+                       "stock":  116,
                        "offerPrice":  165,
                        "stockLinked":  true
                    },
