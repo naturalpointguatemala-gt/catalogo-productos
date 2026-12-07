@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-07T22:24:36.3440157Z",
+    "generatedAt":  "2026-12-07T22:31:40.5503145Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -309,7 +309,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  110,
+                       "stock":  109,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
