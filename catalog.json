@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-05T22:09:38.7544657Z",
+    "generatedAt":  "2026-12-07T16:23:37.5007234Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -69,7 +69,7 @@
                        "name":  "AGUAJE COMPUESTO",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
-                       "stock":  41,
+                       "stock":  40,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -173,7 +173,7 @@
                        "name":  "ASHWAGANDHA",
                        "folder":  "General",
                        "src":  "images/ASHWAGANDHA.jpeg",
-                       "stock":  113,
+                       "stock":  112,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -213,7 +213,7 @@
                        "name":  "BERBERINA",
                        "folder":  "General",
                        "src":  "images/BERBERINA.jpeg",
-                       "stock":  75,
+                       "stock":  74,
                        "offerPrice":  135,
                        "stockLinked":  true
                    },
@@ -261,7 +261,7 @@
                        "name":  "CALLO DERMA COMBO",
                        "folder":  "General",
                        "src":  "images/CALLO DERMA COMBO.png",
-                       "stock":  -1478,
+                       "stock":  -1479,
                        "offerPrice":  0,
                        "stockLinked":  true
                    },
@@ -309,7 +309,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  102,
+                       "stock":  98,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -325,7 +325,7 @@
                        "name":  "CASTAÑA DE INDIAS",
                        "folder":  "General",
                        "src":  "images/CASTAÑA DE INDIAS.png",
-                       "stock":  29,
+                       "stock":  28,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -405,7 +405,7 @@
                        "name":  "CITRATO DE MAGNESIO 500MG  60 CAPS.",
                        "folder":  "General",
                        "src":  "images/CITRATO DE MAGNESIO 500MG  60 CAPS..jpeg",
-                       "stock":  258,
+                       "stock":  257,
                        "offerPrice":  80,
                        "stockLinked":  true
                    },
@@ -461,7 +461,7 @@
                        "name":  "COENZIMA 400MG",
                        "folder":  "General",
                        "src":  "images/COENZIMA 400MG.jpeg",
-                       "stock":  4,
+                       "stock":  3,
                        "offerPrice":  385,
                        "stockLinked":  true
                    },
@@ -581,7 +581,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  571,
+                       "stock":  568,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -605,7 +605,7 @@
                        "name":  "DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL",
                        "folder":  "General",
                        "src":  "images/DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL.jpeg",
-                       "stock":  5,
+                       "stock":  4,
                        "offerPrice":  265,
                        "stockLinked":  true
                    },
