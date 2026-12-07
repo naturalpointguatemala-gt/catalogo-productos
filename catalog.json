@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-07T18:13:25.4686653Z",
+    "generatedAt":  "2026-12-07T18:23:47.4834294Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -493,7 +493,7 @@
                        "name":  "COLÁGENO 6,000MG  290 TABS YOUTHEORY",
                        "folder":  "General",
                        "src":  "images/COLÁGENO 6,000MG  290 TABS YOUTHEORY.jpeg",
-                       "stock":  6,
+                       "stock":  5,
                        "offerPrice":  210,
                        "stockLinked":  true
                    },
@@ -949,7 +949,7 @@
                        "name":  "JABÓN DE CÚRCUMA",
                        "folder":  "General",
                        "src":  "images/JABÓN DE CÚRCUMA.png",
-                       "stock":  38,
+                       "stock":  37,
                        "offerPrice":  50,
                        "stockLinked":  true
                    },
@@ -1149,7 +1149,7 @@
                        "name":  "MAGNESIO SUPER",
                        "folder":  "General",
                        "src":  "images/MAGNESIO SUPER.jpeg",
-                       "stock":  6,
+                       "stock":  5,
                        "offerPrice":  235,
                        "stockLinked":  true
                    },
