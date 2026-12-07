@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-07T16:26:35.1160227Z",
+    "generatedAt":  "2026-12-07T16:37:04.2997458Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -359,14 +359,6 @@
                        "src":  "images/CENTRUM SILVER WOMEN +50  100 TABS..jpeg",
                        "stock":  4,
                        "offerPrice":  230,
-                       "stockLinked":  true
-                   },
-                   {
-                       "name":  "CENTRUM WOMEN  200 TABS.",
-                       "folder":  "General",
-                       "src":  "images/CENTRUM WOMEN  200 TABS..jpeg",
-                       "stock":  8,
-                       "offerPrice":  150,
                        "stockLinked":  true
                    },
                    {
@@ -1143,14 +1135,6 @@
                        "src":  "images/MAGNESIO EN POLVO CALM  453G SABOR FRAMBUESA Y LIMÓN NATURAL VITALITY.jpg",
                        "stock":  2,
                        "offerPrice":  340,
-                       "stockLinked":  true
-                   },
-                   {
-                       "name":  "MAGNESIO PARA NIÑOS  30 GOMITAS  NATROL KIDS",
-                       "folder":  "General",
-                       "src":  "images/MAGNESIO PARA NIÑOS  30 GOMITAS  NATROL KIDS.jpeg",
-                       "stock":  2,
-                       "offerPrice":  205,
                        "stockLinked":  true
                    },
                    {
@@ -2744,6 +2728,11 @@
                               "src":  "images_sin_existencia/CENTRUM PRENATAL.jpeg"
                           },
                           {
+                              "name":  "CENTRUM WOMEN  200 TABS.",
+                              "folder":  "Productos sin existencia",
+                              "src":  "images_sin_existencia/CENTRUM WOMEN  200 TABS..jpeg"
+                          },
+                          {
                               "name":  "CENTRUM WOMEN 100 GOMITAS TROPICAL",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/CENTRUM WOMEN 100 GOMITAS TROPICAL.jpeg"
@@ -2967,6 +2956,11 @@
                               "name":  "MAGNESIO GOMITAS GOLI",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/MAGNESIO GOMITAS GOLI.jpg"
+                          },
+                          {
+                              "name":  "MAGNESIO PARA NIÑOS  30 GOMITAS  NATROL KIDS",
+                              "folder":  "Productos sin existencia",
+                              "src":  "images_sin_existencia/MAGNESIO PARA NIÑOS  30 GOMITAS  NATROL KIDS.jpeg"
                           },
                           {
                               "name":  "MAGNESIO PARA NIÑOS",
