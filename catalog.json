@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-07T20:14:02.1274766Z",
+    "generatedAt":  "2026-12-07T20:20:06.2102242Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -69,7 +69,7 @@
                        "name":  "AGUAJE COMPUESTO",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
-                       "stock":  38,
+                       "stock":  37,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -101,7 +101,7 @@
                        "name":  "AJO SIN OLOR AMERICANO",
                        "folder":  "General",
                        "src":  "images/AJO SIN OLOR AMERICANO.jpeg",
-                       "stock":  2,
+                       "stock":  3,
                        "offerPrice":  220,
                        "stockLinked":  true
                    },
@@ -309,7 +309,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  64,
+                       "stock":  66,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -381,7 +381,7 @@
                        "name":  "CENTRUM WOMEN 200 TABS",
                        "folder":  "General",
                        "src":  "images/CENTRUM WOMEN 200 TABS.jpeg",
-                       "stock":  2,
+                       "stock":  3,
                        "offerPrice":  300,
                        "stockLinked":  true
                    },
@@ -509,7 +509,7 @@
                        "name":  "COLÁGENO HIDROLIZADO CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/COLÁGENO HIDROLIZADO CÁPSULAS.jpeg",
-                       "stock":  10,
+                       "stock":  9,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -581,7 +581,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  563,
+                       "stock":  562,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -1117,7 +1117,7 @@
                        "name":  "MACA",
                        "folder":  "General",
                        "src":  "images/MACA.png",
-                       "stock":  23,
+                       "stock":  24,
                        "offerPrice":  190,
                        "stockLinked":  true
                    },
@@ -1437,7 +1437,7 @@
                        "name":  "PASIFLORA COMPUESTA",
                        "folder":  "General",
                        "src":  "images/PASIFLORA COMPUESTA.jpeg",
-                       "stock":  4,
+                       "stock":  3,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -1893,7 +1893,7 @@
                        "name":  "VIU COLÁGENO + CALCIO  300GR KIWI FRESA",
                        "folder":  "General",
                        "src":  "images/VIU COLÁGENO + CALCIO  300GR KIWI FRESA.jpeg",
-                       "stock":  -1,
+                       "stock":  12,
                        "offerPrice":  250,
                        "stockLinked":  true
                    },
@@ -2125,7 +2125,7 @@
                        "name":  "CREATINA META NUTRITION 100 SERVIDAS SIN SABOR",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA META NUTRITION 100 SERVIDAS SIN SABOR.jpeg",
-                       "stock":  5,
+                       "stock":  4,
                        "offerPrice":  315,
                        "stockLinked":  true
                    },
