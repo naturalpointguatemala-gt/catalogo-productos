@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-07T21:26:11.8047325Z",
+    "generatedAt":  "2026-12-07T21:35:33.3931667Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -69,7 +69,7 @@
                        "name":  "AGUAJE COMPUESTO",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
-                       "stock":  37,
+                       "stock":  57,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -101,7 +101,7 @@
                        "name":  "AJO SIN OLOR AMERICANO",
                        "folder":  "General",
                        "src":  "images/AJO SIN OLOR AMERICANO.jpeg",
-                       "stock":  3,
+                       "stock":  2,
                        "offerPrice":  220,
                        "stockLinked":  true
                    },
@@ -309,7 +309,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  64,
+                       "stock":  120,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -1893,7 +1893,7 @@
                        "name":  "VIU COLÁGENO + CALCIO  300GR KIWI FRESA",
                        "folder":  "General",
                        "src":  "images/VIU COLÁGENO + CALCIO  300GR KIWI FRESA.jpeg",
-                       "stock":  12,
+                       "stock":  11,
                        "offerPrice":  250,
                        "stockLinked":  true
                    },
