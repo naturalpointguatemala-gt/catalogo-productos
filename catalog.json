@@ -1,11 +1,11 @@
 ﻿{
-    "generatedAt":  "2026-12-08T18:16:25.7622740Z",
+    "generatedAt":  "2026-12-08T18:21:56.9888687Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
                        "folder":  "General",
                        "src":  "images/ABEDUL 400MG  60 CAPS..jpeg",
-                       "stock":  55,
+                       "stock":  54,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -229,7 +229,7 @@
                        "name":  "BOLDO 1000MG  60 CAPS.",
                        "folder":  "General",
                        "src":  "images/BOLDO 1000MG  60 CAPS..jpeg",
-                       "stock":  20,
+                       "stock":  19,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -317,7 +317,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  67,
+                       "stock":  66,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
