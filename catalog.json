@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-08T22:34:57.5172722Z",
+    "generatedAt":  "2026-12-08T22:37:27.9453839Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -541,7 +541,7 @@
                        "name":  "COMPLEJO B NATURE MADE  140 TABS. AMERICANO",
                        "folder":  "General",
                        "src":  "images/COMPLEJO B NATURE MADE  140 TABS. AMERICANO.jpeg",
-                       "stock":  4,
+                       "stock":  3,
                        "offerPrice":  210,
                        "stockLinked":  true
                    },
@@ -1797,7 +1797,7 @@
                        "name":  "VITAMINA B7 (BIOTINA)",
                        "folder":  "General",
                        "src":  "images/VITAMINA B7 (BIOTINA).png",
-                       "stock":  9,
+                       "stock":  8,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -1957,7 +1957,7 @@
                        "name":  "ZINC 50MG  90 CAPS. LIFE EXTENSION",
                        "folder":  "General",
                        "src":  "images/ZINC 50MG  90 CAPS. LIFE EXTENSION.jpeg",
-                       "stock":  10,
+                       "stock":  9,
                        "offerPrice":  180,
                        "stockLinked":  true
                    },
