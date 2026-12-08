@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-08T20:46:10.9840564Z",
+    "generatedAt":  "2026-12-08T21:00:29.0426231Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -317,7 +317,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  96,
+                       "stock":  95,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -589,7 +589,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  551,
+                       "stock":  550,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -837,7 +837,7 @@
                        "name":  "HAIR, SKIN AND NAILS  150 SOFTGELS. NATURE´S BOUNTY",
                        "folder":  "General",
                        "src":  "images/HAIR, SKIN AND NAILS  150 SOFTGELS. NATURE´S BOUNTY.jpeg",
-                       "stock":  10,
+                       "stock":  9,
                        "offerPrice":  215,
                        "stockLinked":  true
                    },
