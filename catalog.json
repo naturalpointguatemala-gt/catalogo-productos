@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-08T22:51:39.6991692Z",
+    "generatedAt":  "2026-12-08T22:54:36.5491207Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -389,7 +389,7 @@
                        "name":  "CENTRUM WOMEN 200 TABS",
                        "folder":  "General",
                        "src":  "images/CENTRUM WOMEN 200 TABS.jpeg",
-                       "stock":  3,
+                       "stock":  2,
                        "offerPrice":  300,
                        "stockLinked":  true
                    },
@@ -685,7 +685,7 @@
                        "name":  "GINKGO BILOBA",
                        "folder":  "General",
                        "src":  "images/GINKGO BILOBA.png",
-                       "stock":  35,
+                       "stock":  34,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -1125,7 +1125,7 @@
                        "name":  "MACA",
                        "folder":  "General",
                        "src":  "images/MACA.png",
-                       "stock":  24,
+                       "stock":  23,
                        "offerPrice":  190,
                        "stockLinked":  true
                    },
