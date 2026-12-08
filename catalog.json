@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-08T19:48:24.3529128Z",
+    "generatedAt":  "2026-12-08T19:54:12.6529765Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -117,7 +117,7 @@
                        "name":  "ALA",
                        "folder":  "General",
                        "src":  "images/ALA.jpeg",
-                       "stock":  10,
+                       "stock":  9,
                        "offerPrice":  130,
                        "stockLinked":  true
                    },
@@ -141,7 +141,7 @@
                        "name":  "ARCILLA IMPORTADA",
                        "folder":  "General",
                        "src":  "images/ARCILLA IMPORTADA.jpeg",
-                       "stock":  15,
+                       "stock":  14,
                        "offerPrice":  180,
                        "stockLinked":  true
                    },
@@ -317,7 +317,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  48,
+                       "stock":  49,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -525,7 +525,7 @@
                        "name":  "COMPLEJO B 8 EN 1 20,000MCG GOTAS  60ML LENM",
                        "folder":  "General",
                        "src":  "images/COMPLEJO B 8 EN 1 20,000MCG GOTAS  60ML LENM.jpeg",
-                       "stock":  5,
+                       "stock":  4,
                        "offerPrice":  250,
                        "stockLinked":  true
                    },
@@ -589,7 +589,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  535,
+                       "stock":  536,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -669,7 +669,7 @@
                        "name":  "GABA 750MG  240 CAPS NUTRICOST",
                        "folder":  "General",
                        "src":  "images/GABA 750MG  240 CAPS NUTRICOST.jpeg",
-                       "stock":  2,
+                       "stock":  1,
                        "offerPrice":  345,
                        "stockLinked":  true
                    },
@@ -717,7 +717,7 @@
                        "name":  "GLICINATO DE MAGNESIO",
                        "folder":  "General",
                        "src":  "images/GLICINATO DE MAGNESIO.jpeg",
-                       "stock":  4,
+                       "stock":  5,
                        "offerPrice":  125,
                        "stockLinked":  true
                    },
@@ -957,7 +957,7 @@
                        "name":  "JENGIBRE",
                        "folder":  "General",
                        "src":  "images/JENGIBRE.png",
-                       "stock":  15,
+                       "stock":  16,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -1381,7 +1381,7 @@
                        "name":  "OMEGA 3",
                        "folder":  "General",
                        "src":  "images/OMEGA 3.jpeg",
-                       "stock":  7,
+                       "stock":  8,
                        "offerPrice":  110,
                        "stockLinked":  true
                    },
@@ -1557,7 +1557,7 @@
                        "name":  "REMOLACHA",
                        "folder":  "General",
                        "src":  "images/REMOLACHA.png",
-                       "stock":  29,
+                       "stock":  30,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
