@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-08T16:40:33.6428913Z",
+    "generatedAt":  "2026-12-08T16:49:42.3727118Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -69,7 +69,7 @@
                        "name":  "AGUAJE COMPUESTO",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
-                       "stock":  48,
+                       "stock":  50,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -261,7 +261,7 @@
                        "name":  "CALLO DERMA COMBO",
                        "folder":  "General",
                        "src":  "images/CALLO DERMA COMBO.png",
-                       "stock":  -1483,
+                       "stock":  -1481,
                        "offerPrice":  0,
                        "stockLinked":  true
                    },
@@ -309,7 +309,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  74,
+                       "stock":  76,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -581,7 +581,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  541,
+                       "stock":  542,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -1605,7 +1605,7 @@
                        "name":  "SHILAJIT  60 GOMITAS BBP PARAÍSO NATURAL",
                        "folder":  "General",
                        "src":  "images/SHILAJIT  60 GOMITAS BBP PARAÍSO NATURAL.jpeg",
-                       "stock":  5,
+                       "stock":  6,
                        "offerPrice":  200,
                        "stockLinked":  true
                    },
@@ -2181,7 +2181,7 @@
                        "name":  "CREATINA NUTREX 150G  30 SERVIDAS",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA NUTREX 150G  30 SERVIDAS.jpeg",
-                       "stock":  112,
+                       "stock":  114,
                        "offerPrice":  165,
                        "stockLinked":  true
                    },
