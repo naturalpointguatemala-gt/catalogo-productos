@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-08T18:49:41.9788739Z",
+    "generatedAt":  "2026-12-08T19:05:54.8531139Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -181,7 +181,7 @@
                        "name":  "ASHWAGANDHA",
                        "folder":  "General",
                        "src":  "images/ASHWAGANDHA.jpeg",
-                       "stock":  93,
+                       "stock":  91,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -253,7 +253,7 @@
                        "name":  "CALCIO CITRATO 1000MG  90 CAPS.",
                        "folder":  "General",
                        "src":  "images/CALCIO CITRATO 1000MG  90 CAPS..jpeg",
-                       "stock":  11,
+                       "stock":  9,
                        "offerPrice":  80,
                        "stockLinked":  true
                    },
@@ -413,7 +413,7 @@
                        "name":  "CITRATO DE MAGNESIO 500MG  60 CAPS.",
                        "folder":  "General",
                        "src":  "images/CITRATO DE MAGNESIO 500MG  60 CAPS..jpeg",
-                       "stock":  238,
+                       "stock":  236,
                        "offerPrice":  80,
                        "stockLinked":  true
                    },
@@ -877,7 +877,7 @@
                        "name":  "HEPA REVIVE ",
                        "folder":  "General",
                        "src":  "images/HEPA REVIVE .jpg",
-                       "stock":  76,
+                       "stock":  75,
                        "offerPrice":  130,
                        "stockLinked":  true
                    },
@@ -1245,7 +1245,7 @@
                        "name":  "MULTI COLÁGENO PÉPTIDOS POLVO CODE AGE  342GRM.",
                        "folder":  "General",
                        "src":  "images/MULTI COLÁGENO PÉPTIDOS POLVO CODE AGE  342GRM..jpeg",
-                       "stock":  16,
+                       "stock":  12,
                        "offerPrice":  230,
                        "stockLinked":  true
                    },
