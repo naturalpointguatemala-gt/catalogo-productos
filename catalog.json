@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-08T17:04:28.7607149Z",
+    "generatedAt":  "2026-12-08T17:10:08.7292798Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -159,6 +159,14 @@
                        "src":  "images/ASHWAGANDHA AMERICANA.jpeg",
                        "stock":  40,
                        "offerPrice":  225,
+                       "stockLinked":  true
+                   },
+                   {
+                       "name":  "ASHWAGANDHA GOLÍ  60 GOMITAS",
+                       "folder":  "General",
+                       "src":  "images/ASHWAGANDHA GOLÍ  60 GOMITAS.jpeg",
+                       "stock":  3,
+                       "offerPrice":  230,
                        "stockLinked":  true
                    },
                    {
@@ -405,7 +413,7 @@
                        "name":  "CITRATO DE MAGNESIO 500MG  60 CAPS.",
                        "folder":  "General",
                        "src":  "images/CITRATO DE MAGNESIO 500MG  60 CAPS..jpeg",
-                       "stock":  239,
+                       "stock":  238,
                        "offerPrice":  80,
                        "stockLinked":  true
                    },
@@ -581,7 +589,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  542,
+                       "stock":  540,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -1722,6 +1730,14 @@
                        "stockLinked":  true
                    },
                    {
+                       "name":  "VINAGRE DE MANZANA GOLÍ  60 GOMITAS",
+                       "folder":  "General",
+                       "src":  "images/VINAGRE DE MANZANA GOLÍ  60 GOMITAS.jpeg",
+                       "stock":  3,
+                       "offerPrice":  230,
+                       "stockLinked":  true
+                   },
+                   {
                        "name":  "VITAMINA A (RETINOL)",
                        "folder":  "General",
                        "src":  "images/VITAMINA A (RETINOL).png",
@@ -2029,7 +2045,7 @@
                        "name":  "AMINOÁCIDOS ESENCIALES AMINOX EAAS (BSN)  25 SERVIDAS STRAW BERRY DRAGON FRUIT",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/AMINOÁCIDOS ESENCIALES AMINOX EAAS (BSN)  25 SERVIDAS STRAW BERRY DRAGON FRUIT.jpeg",
-                       "stock":  4,
+                       "stock":  3,
                        "offerPrice":  370,
                        "stockLinked":  true
                    },
@@ -2689,11 +2705,6 @@
                               "name":  "AMINOÁCIDOS BPI SABOR GOMITAS",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/AMINOÁCIDOS BPI SABOR GOMITAS.jpeg"
-                          },
-                          {
-                              "name":  "ASHWAGANDHA GOMITAS",
-                              "folder":  "Productos sin existencia",
-                              "src":  "images_sin_existencia/ASHWAGANDHA GOMITAS.jpeg"
                           },
                           {
                               "name":  "BORO AMERICANO",
@@ -3359,11 +3370,6 @@
                               "name":  "URO PROBIOTICOS VAGINALES",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/URO PROBIOTICOS VAGINALES.jpeg"
-                          },
-                          {
-                              "name":  "VINAGRE DE MANZANA GOLÍ",
-                              "folder":  "Productos sin existencia",
-                              "src":  "images_sin_existencia/VINAGRE DE MANZANA GOLÍ.jpeg"
                           },
                           {
                               "name":  "VITAMINA B3 NIACINA LIFE EXTENSION",
