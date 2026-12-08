@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-08T20:28:58.4901665Z",
+    "generatedAt":  "2026-12-08T20:38:21.1269054Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -69,7 +69,7 @@
                        "name":  "AGUAJE COMPUESTO",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
-                       "stock":  54,
+                       "stock":  53,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -2229,7 +2229,7 @@
                        "name":  "CREATINA RAW",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA RAW.jpeg",
-                       "stock":  6,
+                       "stock":  5,
                        "offerPrice":  315,
                        "stockLinked":  true
                    },
@@ -2613,7 +2613,7 @@
                        "name":  "PROTEÍNA BPI ISO HD  70 SERVIDAS 4.93LB SABOR CEREAL CRUNCH",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/PROTEÍNA BPI ISO HD  70 SERVIDAS 4.93LB SABOR CEREAL CRUNCH.jpeg",
-                       "stock":  3,
+                       "stock":  2,
                        "offerPrice":  850,
                        "stockLinked":  true
                    },
