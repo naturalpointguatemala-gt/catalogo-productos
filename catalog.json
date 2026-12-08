@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-08T18:21:56.9888687Z",
+    "generatedAt":  "2026-12-08T18:26:27.1389180Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -317,7 +317,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  66,
+                       "stock":  59,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -589,7 +589,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  538,
+                       "stock":  537,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -1069,7 +1069,7 @@
                        "name":  "LINAZA COMPUESTA",
                        "folder":  "General",
                        "src":  "images/LINAZA COMPUESTA.jpeg",
-                       "stock":  12,
+                       "stock":  11,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -1077,7 +1077,7 @@
                        "name":  "LIPO 6 BLACK QUEMADOR DE GRASA  120 CAPS NUTREX",
                        "folder":  "General",
                        "src":  "images/LIPO 6 BLACK QUEMADOR DE GRASA  120 CAPS NUTREX.jpeg",
-                       "stock":  6,
+                       "stock":  5,
                        "offerPrice":  350,
                        "stockLinked":  true
                    },
