@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-09T19:05:52.1371027Z",
+    "generatedAt":  "2026-12-09T19:10:22.6968753Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -717,7 +717,7 @@
                        "name":  "GLICINATO DE MAGNESIO",
                        "folder":  "General",
                        "src":  "images/GLICINATO DE MAGNESIO.jpeg",
-                       "stock":  3,
+                       "stock":  2,
                        "offerPrice":  125,
                        "stockLinked":  true
                    },
@@ -1285,7 +1285,7 @@
                        "name":  "NIACIN VITAMINA B3 NUTRICOST",
                        "folder":  "General",
                        "src":  "images/NIACIN VITAMINA B3 NUTRICOST.jpeg",
-                       "stock":  3,
+                       "stock":  2,
                        "offerPrice":  240,
                        "stockLinked":  true
                    },
