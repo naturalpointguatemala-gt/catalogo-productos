@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-09T19:42:29.5452566Z",
+    "generatedAt":  "2026-12-09T19:46:01.6200567Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -61,7 +61,7 @@
                        "name":  "AGUAJE BBP  60 GOMITAS PARAÍSO NATURAL",
                        "folder":  "General",
                        "src":  "images/AGUAJE BBP  60 GOMITAS PARAÍSO NATURAL.jpeg",
-                       "stock":  57,
+                       "stock":  56,
                        "offerPrice":  195,
                        "stockLinked":  true
                    },
@@ -2197,7 +2197,7 @@
                        "name":  "CREATINA NUTREX 150G  30 SERVIDAS",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA NUTREX 150G  30 SERVIDAS.jpeg",
-                       "stock":  102,
+                       "stock":  100,
                        "offerPrice":  165,
                        "stockLinked":  true
                    },
