@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-09T18:31:24.1234624Z",
+    "generatedAt":  "2026-12-09T18:40:30.6889802Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -133,7 +133,7 @@
                        "name":  "ALOE VERA",
                        "folder":  "General",
                        "src":  "images/ALOE VERA.jpeg",
-                       "stock":  5,
+                       "stock":  4,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -253,7 +253,7 @@
                        "name":  "CALCIO CITRATO 1000MG  90 CAPS.",
                        "folder":  "General",
                        "src":  "images/CALCIO CITRATO 1000MG  90 CAPS..jpeg",
-                       "stock":  9,
+                       "stock":  8,
                        "offerPrice":  80,
                        "stockLinked":  true
                    },
@@ -413,7 +413,7 @@
                        "name":  "CITRATO DE MAGNESIO 500MG  60 CAPS.",
                        "folder":  "General",
                        "src":  "images/CITRATO DE MAGNESIO 500MG  60 CAPS..jpeg",
-                       "stock":  230,
+                       "stock":  229,
                        "offerPrice":  80,
                        "stockLinked":  true
                    },
@@ -693,7 +693,7 @@
                        "name":  "GINSENG COREANO",
                        "folder":  "General",
                        "src":  "images/GINSENG COREANO.png",
-                       "stock":  18,
+                       "stock":  17,
                        "offerPrice":  110,
                        "stockLinked":  true
                    },
@@ -725,7 +725,7 @@
                        "name":  "GLUCOSAMINA + CODROITINA + MSM + CURCUMA NATURAL P",
                        "folder":  "General",
                        "src":  "images/GLUCOSAMINA + CODROITINA + MSM + CURCUMA NATURAL P.jpeg",
-                       "stock":  8,
+                       "stock":  7,
                        "offerPrice":  180,
                        "stockLinked":  true
                    },
@@ -1013,7 +1013,7 @@
                        "name":  "L-CARNITINA CAPSULAS",
                        "folder":  "General",
                        "src":  "images/L-CARNITINA CAPSULAS.jpeg",
-                       "stock":  7,
+                       "stock":  6,
                        "offerPrice":  145,
                        "stockLinked":  true
                    },
@@ -1229,7 +1229,7 @@
                        "name":  "MORINGA 500MG  90 CAPS.",
                        "folder":  "General",
                        "src":  "images/MORINGA 500MG  90 CAPS..jpg",
-                       "stock":  5,
+                       "stock":  4,
                        "offerPrice":  80,
                        "stockLinked":  true
                    },
@@ -1685,7 +1685,7 @@
                        "name":  "TRIBULUS TERRESTRIS TESTOSTERONA",
                        "folder":  "General",
                        "src":  "images/TRIBULUS TERRESTRIS TESTOSTERONA.jpeg",
-                       "stock":  2,
+                       "stock":  1,
                        "offerPrice":  235,
                        "stockLinked":  true
                    },
