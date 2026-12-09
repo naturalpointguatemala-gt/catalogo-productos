@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-09T21:09:42.5075928Z",
+    "generatedAt":  "2026-12-09T21:13:24.4789593Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -397,7 +397,7 @@
                        "name":  "CHANCAPIEDRA",
                        "folder":  "General",
                        "src":  "images/CHANCAPIEDRA.jpeg",
-                       "stock":  11,
+                       "stock":  10,
                        "offerPrice":  100,
                        "stockLinked":  true
                    },
@@ -1469,7 +1469,7 @@
                        "name":  "PROBIOTICOS CANLIST",
                        "folder":  "General",
                        "src":  "images/PROBIOTICOS CANLIST.jpeg",
-                       "stock":  10,
+                       "stock":  9,
                        "offerPrice":  210,
                        "stockLinked":  true
                    },
