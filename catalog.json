@@ -1,11 +1,11 @@
 ﻿{
-    "generatedAt":  "2026-12-08T22:57:02.1192930Z",
+    "generatedAt":  "2026-12-09T16:20:27.7215976Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
                        "folder":  "General",
                        "src":  "images/ABEDUL 400MG  60 CAPS..jpeg",
-                       "stock":  55,
+                       "stock":  54,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -61,7 +61,7 @@
                        "name":  "AGUAJE BBP  60 GOMITAS PARAÍSO NATURAL",
                        "folder":  "General",
                        "src":  "images/AGUAJE BBP  60 GOMITAS PARAÍSO NATURAL.jpeg",
-                       "stock":  62,
+                       "stock":  58,
                        "offerPrice":  195,
                        "stockLinked":  true
                    },
@@ -69,7 +69,7 @@
                        "name":  "AGUAJE COMPUESTO",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
-                       "stock":  52,
+                       "stock":  42,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -117,7 +117,7 @@
                        "name":  "ALA",
                        "folder":  "General",
                        "src":  "images/ALA.jpeg",
-                       "stock":  10,
+                       "stock":  8,
                        "offerPrice":  130,
                        "stockLinked":  true
                    },
@@ -125,7 +125,7 @@
                        "name":  "ALCACHOFA",
                        "folder":  "General",
                        "src":  "images/ALCACHOFA.jpeg",
-                       "stock":  24,
+                       "stock":  23,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -141,7 +141,7 @@
                        "name":  "ARCILLA IMPORTADA",
                        "folder":  "General",
                        "src":  "images/ARCILLA IMPORTADA.jpeg",
-                       "stock":  15,
+                       "stock":  14,
                        "offerPrice":  180,
                        "stockLinked":  true
                    },
@@ -157,7 +157,7 @@
                        "name":  "ASHWAGANDHA AMERICANA",
                        "folder":  "General",
                        "src":  "images/ASHWAGANDHA AMERICANA.jpeg",
-                       "stock":  41,
+                       "stock":  40,
                        "offerPrice":  225,
                        "stockLinked":  true
                    },
@@ -181,7 +181,7 @@
                        "name":  "ASHWAGANDHA",
                        "folder":  "General",
                        "src":  "images/ASHWAGANDHA.jpeg",
-                       "stock":  99,
+                       "stock":  74,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -189,7 +189,7 @@
                        "name":  "ASTAXANTINA 12MG  60 CAPS.",
                        "folder":  "General",
                        "src":  "images/ASTAXANTINA 12MG  60 CAPS..jpeg",
-                       "stock":  5,
+                       "stock":  4,
                        "offerPrice":  300,
                        "stockLinked":  true
                    },
@@ -197,7 +197,7 @@
                        "name":  "ASTAXANTINA AMERICANA",
                        "folder":  "General",
                        "src":  "images/ASTAXANTINA AMERICANA.jpg",
-                       "stock":  4,
+                       "stock":  2,
                        "offerPrice":  230,
                        "stockLinked":  true
                    },
@@ -213,7 +213,7 @@
                        "name":  "BERBERINA CON CANELA GOTAS 1500MG  60ML ACENTIA LABS",
                        "folder":  "General",
                        "src":  "images/BERBERINA CON CANELA GOTAS 1500MG  60ML ACENTIA LABS.jpeg",
-                       "stock":  4,
+                       "stock":  3,
                        "offerPrice":  240,
                        "stockLinked":  true
                    },
@@ -221,7 +221,7 @@
                        "name":  "BERBERINA",
                        "folder":  "General",
                        "src":  "images/BERBERINA.jpeg",
-                       "stock":  70,
+                       "stock":  69,
                        "offerPrice":  135,
                        "stockLinked":  true
                    },
@@ -229,7 +229,7 @@
                        "name":  "BOLDO 1000MG  60 CAPS.",
                        "folder":  "General",
                        "src":  "images/BOLDO 1000MG  60 CAPS..jpeg",
-                       "stock":  20,
+                       "stock":  18,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -237,7 +237,7 @@
                        "name":  "CALCIO 1200MG CON VITAMINA D3  120 SOFTGELS NATURES BOUNTY",
                        "folder":  "General",
                        "src":  "images/CALCIO 1200MG CON VITAMINA D3  120 SOFTGELS NATURES BOUNTY.jpeg",
-                       "stock":  4,
+                       "stock":  3,
                        "offerPrice":  195,
                        "stockLinked":  true
                    },
@@ -253,7 +253,7 @@
                        "name":  "CALCIO CITRATO 1000MG  90 CAPS.",
                        "folder":  "General",
                        "src":  "images/CALCIO CITRATO 1000MG  90 CAPS..jpeg",
-                       "stock":  11,
+                       "stock":  9,
                        "offerPrice":  80,
                        "stockLinked":  true
                    },
@@ -269,7 +269,7 @@
                        "name":  "CALLO DERMA COMBO",
                        "folder":  "General",
                        "src":  "images/CALLO DERMA COMBO.png",
-                       "stock":  -1482,
+                       "stock":  -1481,
                        "offerPrice":  0,
                        "stockLinked":  true
                    },
@@ -285,7 +285,7 @@
                        "name":  "CANDIDA CLEANSE  60 CAPS",
                        "folder":  "General",
                        "src":  "images/CANDIDA CLEANSE  60 CAPS.jpeg",
-                       "stock":  7,
+                       "stock":  6,
                        "offerPrice":  260,
                        "stockLinked":  true
                    },
@@ -317,7 +317,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  78,
+                       "stock":  0,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -413,7 +413,7 @@
                        "name":  "CITRATO DE MAGNESIO 500MG  60 CAPS.",
                        "folder":  "General",
                        "src":  "images/CITRATO DE MAGNESIO 500MG  60 CAPS..jpeg",
-                       "stock":  244,
+                       "stock":  230,
                        "offerPrice":  80,
                        "stockLinked":  true
                    },
@@ -493,7 +493,7 @@
                        "name":  "COLA DE CABALLO",
                        "folder":  "General",
                        "src":  "images/COLA DE CABALLO.png",
-                       "stock":  7,
+                       "stock":  5,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -501,7 +501,7 @@
                        "name":  "COLÁGENO 6,000MG  290 TABS YOUTHEORY",
                        "folder":  "General",
                        "src":  "images/COLÁGENO 6,000MG  290 TABS YOUTHEORY.jpeg",
-                       "stock":  5,
+                       "stock":  4,
                        "offerPrice":  210,
                        "stockLinked":  true
                    },
@@ -509,7 +509,7 @@
                        "name":  "COLÁGENO EN POLVO CON BIOTINA",
                        "folder":  "General",
                        "src":  "images/COLÁGENO EN POLVO CON BIOTINA.jpg",
-                       "stock":  6,
+                       "stock":  5,
                        "offerPrice":  140,
                        "stockLinked":  true
                    },
@@ -517,7 +517,7 @@
                        "name":  "COLÁGENO HIDROLIZADO CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/COLÁGENO HIDROLIZADO CÁPSULAS.jpeg",
-                       "stock":  9,
+                       "stock":  8,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -525,7 +525,7 @@
                        "name":  "COMPLEJO B 8 EN 1 20,000MCG GOTAS  60ML LENM",
                        "folder":  "General",
                        "src":  "images/COMPLEJO B 8 EN 1 20,000MCG GOTAS  60ML LENM.jpeg",
-                       "stock":  5,
+                       "stock":  4,
                        "offerPrice":  250,
                        "stockLinked":  true
                    },
@@ -589,7 +589,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  539,
+                       "stock":  510,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -597,7 +597,7 @@
                        "name":  "CÚRCUMA PURA",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA PURA.png",
-                       "stock":  17,
+                       "stock":  15,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -605,7 +605,7 @@
                        "name":  "DIENTE DE LEÓN",
                        "folder":  "General",
                        "src":  "images/DIENTE DE LEÓN.jpeg",
-                       "stock":  133,
+                       "stock":  132,
                        "offerPrice":  105,
                        "stockLinked":  true
                    },
@@ -653,7 +653,7 @@
                        "name":  "FENOGRECO",
                        "folder":  "General",
                        "src":  "images/FENOGRECO.png",
-                       "stock":  17,
+                       "stock":  15,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -669,7 +669,7 @@
                        "name":  "GABA 750MG  240 CAPS NUTRICOST",
                        "folder":  "General",
                        "src":  "images/GABA 750MG  240 CAPS NUTRICOST.jpeg",
-                       "stock":  2,
+                       "stock":  1,
                        "offerPrice":  345,
                        "stockLinked":  true
                    },
@@ -677,7 +677,7 @@
                        "name":  "GARCINIA CAMBOGIA",
                        "folder":  "General",
                        "src":  "images/GARCINIA CAMBOGIA.jpeg",
-                       "stock":  12,
+                       "stock":  10,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -717,7 +717,7 @@
                        "name":  "GLICINATO DE MAGNESIO",
                        "folder":  "General",
                        "src":  "images/GLICINATO DE MAGNESIO.jpeg",
-                       "stock":  4,
+                       "stock":  3,
                        "offerPrice":  125,
                        "stockLinked":  true
                    },
@@ -869,7 +869,7 @@
                        "name":  "HAIR, SKIN AND NAILS CON BIOTINA  80 GOMITAS ROSADO NATURE´S BOUNTY",
                        "folder":  "General",
                        "src":  "images/HAIR, SKIN AND NAILS CON BIOTINA  80 GOMITAS ROSADO NATURE´S BOUNTY.jpeg",
-                       "stock":  5,
+                       "stock":  4,
                        "offerPrice":  180,
                        "stockLinked":  true
                    },
@@ -877,7 +877,7 @@
                        "name":  "HEPA REVIVE ",
                        "folder":  "General",
                        "src":  "images/HEPA REVIVE .jpg",
-                       "stock":  76,
+                       "stock":  75,
                        "offerPrice":  130,
                        "stockLinked":  true
                    },
@@ -925,7 +925,7 @@
                        "name":  "INOSITOL",
                        "folder":  "General",
                        "src":  "images/INOSITOL.jpeg",
-                       "stock":  104,
+                       "stock":  94,
                        "offerPrice":  120,
                        "stockLinked":  true
                    },
@@ -949,7 +949,7 @@
                        "name":  "JABÓN DE CÚRCUMA",
                        "folder":  "General",
                        "src":  "images/JABÓN DE CÚRCUMA.png",
-                       "stock":  37,
+                       "stock":  36,
                        "offerPrice":  50,
                        "stockLinked":  true
                    },
@@ -957,7 +957,7 @@
                        "name":  "JENGIBRE",
                        "folder":  "General",
                        "src":  "images/JENGIBRE.png",
-                       "stock":  15,
+                       "stock":  16,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -1029,7 +1029,7 @@
                        "name":  "L-LISINA",
                        "folder":  "General",
                        "src":  "images/L-LISINA.jpeg",
-                       "stock":  6,
+                       "stock":  2,
                        "offerPrice":  90,
                        "stockLinked":  true
                    },
@@ -1069,7 +1069,7 @@
                        "name":  "LINAZA COMPUESTA",
                        "folder":  "General",
                        "src":  "images/LINAZA COMPUESTA.jpeg",
-                       "stock":  14,
+                       "stock":  10,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -1077,7 +1077,7 @@
                        "name":  "LIPO 6 BLACK QUEMADOR DE GRASA  120 CAPS NUTREX",
                        "folder":  "General",
                        "src":  "images/LIPO 6 BLACK QUEMADOR DE GRASA  120 CAPS NUTREX.jpeg",
-                       "stock":  6,
+                       "stock":  5,
                        "offerPrice":  350,
                        "stockLinked":  true
                    },
@@ -1189,7 +1189,7 @@
                        "name":  "MELATONINA",
                        "folder":  "General",
                        "src":  "images/MELATONINA.png",
-                       "stock":  13,
+                       "stock":  12,
                        "offerPrice":  125,
                        "stockLinked":  true
                    },
@@ -1197,7 +1197,7 @@
                        "name":  "MELENA DE LEON EXTRACTO",
                        "folder":  "General",
                        "src":  "images/MELENA DE LEON EXTRACTO.jpeg",
-                       "stock":  10,
+                       "stock":  9,
                        "offerPrice":  130,
                        "stockLinked":  true
                    },
@@ -1229,7 +1229,7 @@
                        "name":  "MORINGA 500MG  90 CAPS.",
                        "folder":  "General",
                        "src":  "images/MORINGA 500MG  90 CAPS..jpg",
-                       "stock":  7,
+                       "stock":  5,
                        "offerPrice":  80,
                        "stockLinked":  true
                    },
@@ -1245,7 +1245,7 @@
                        "name":  "MULTI COLÁGENO PÉPTIDOS POLVO CODE AGE  342GRM.",
                        "folder":  "General",
                        "src":  "images/MULTI COLÁGENO PÉPTIDOS POLVO CODE AGE  342GRM..jpeg",
-                       "stock":  16,
+                       "stock":  11,
                        "offerPrice":  230,
                        "stockLinked":  true
                    },
@@ -1253,7 +1253,7 @@
                        "name":  "MULTIVITAMÍNICO MENS MULTI+TEST 150 TABS GAT SPORT",
                        "folder":  "General",
                        "src":  "images/MULTIVITAMÍNICO MENS MULTI+TEST 150 TABS GAT SPORT.jpeg",
-                       "stock":  3,
+                       "stock":  2,
                        "offerPrice":  350,
                        "stockLinked":  true
                    },
@@ -1469,7 +1469,7 @@
                        "name":  "PROBIOTICOS CANLIST",
                        "folder":  "General",
                        "src":  "images/PROBIOTICOS CANLIST.jpeg",
-                       "stock":  11,
+                       "stock":  10,
                        "offerPrice":  210,
                        "stockLinked":  true
                    },
@@ -1541,7 +1541,7 @@
                        "name":  "REGALIZ RAÍZ 500MG  90 CAPS",
                        "folder":  "General",
                        "src":  "images/REGALIZ RAÍZ 500MG  90 CAPS.jpeg",
-                       "stock":  20,
+                       "stock":  19,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -1557,7 +1557,7 @@
                        "name":  "REMOLACHA",
                        "folder":  "General",
                        "src":  "images/REMOLACHA.png",
-                       "stock":  29,
+                       "stock":  30,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -1565,7 +1565,7 @@
                        "name":  "RESVERATROL",
                        "folder":  "General",
                        "src":  "images/RESVERATROL.png",
-                       "stock":  34,
+                       "stock":  32,
                        "offerPrice":  120,
                        "stockLinked":  true
                    },
@@ -1597,7 +1597,7 @@
                        "name":  "SERENIREST",
                        "folder":  "General",
                        "src":  "images/SERENIREST.jpeg",
-                       "stock":  15,
+                       "stock":  13,
                        "offerPrice":  100,
                        "stockLinked":  true
                    },
@@ -1613,7 +1613,7 @@
                        "name":  "SHILAJIT  60 GOMITAS BBP PARAÍSO NATURAL",
                        "folder":  "General",
                        "src":  "images/SHILAJIT  60 GOMITAS BBP PARAÍSO NATURAL.jpeg",
-                       "stock":  5,
+                       "stock":  6,
                        "offerPrice":  200,
                        "stockLinked":  true
                    },
@@ -1813,7 +1813,7 @@
                        "name":  "VITAMINA C + ZINC + EQUINACEA  60 GOMITAS",
                        "folder":  "General",
                        "src":  "images/VITAMINA C + ZINC + EQUINACEA  60 GOMITAS.jpeg",
-                       "stock":  5,
+                       "stock":  4,
                        "offerPrice":  220,
                        "stockLinked":  true
                    },
@@ -1829,7 +1829,7 @@
                        "name":  "VITAMINA C",
                        "folder":  "General",
                        "src":  "images/VITAMINA C.jpeg",
-                       "stock":  30,
+                       "stock":  27,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -1837,7 +1837,7 @@
                        "name":  "VITAMINA D3 CON K2",
                        "folder":  "General",
                        "src":  "images/VITAMINA D3 CON K2.jpeg",
-                       "stock":  16,
+                       "stock":  15,
                        "offerPrice":  150,
                        "stockLinked":  true
                    },
@@ -2045,7 +2045,7 @@
                        "name":  "AMINOÁCIDOS ESENCIALES AMINOX EAAS (BSN)  25 SERVIDAS STRAW BERRY DRAGON FRUIT",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/AMINOÁCIDOS ESENCIALES AMINOX EAAS (BSN)  25 SERVIDAS STRAW BERRY DRAGON FRUIT.jpeg",
-                       "stock":  4,
+                       "stock":  3,
                        "offerPrice":  370,
                        "stockLinked":  true
                    },
@@ -2093,7 +2093,7 @@
                        "name":  "CREATINA DRAGON 60SERVIDAS",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA DRAGON 60SERVIDAS.jpeg",
-                       "stock":  16,
+                       "stock":  15,
                        "offerPrice":  325,
                        "stockLinked":  true
                    },
@@ -2101,7 +2101,7 @@
                        "name":  "CREATINA DRAGON PHARMA  30 SERVIDAS",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA DRAGON PHARMA  30 SERVIDAS.jpeg",
-                       "stock":  69,
+                       "stock":  68,
                        "offerPrice":  235,
                        "stockLinked":  true
                    },
@@ -2109,7 +2109,7 @@
                        "name":  "CREATINA DRAGON PHARMA 200 SERVIDAS",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA DRAGON PHARMA 200 SERVIDAS.jpeg",
-                       "stock":  27,
+                       "stock":  25,
                        "offerPrice":  500,
                        "stockLinked":  true
                    },
@@ -2197,7 +2197,7 @@
                        "name":  "CREATINA NUTREX 150G  30 SERVIDAS",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA NUTREX 150G  30 SERVIDAS.jpeg",
-                       "stock":  114,
+                       "stock":  106,
                        "offerPrice":  165,
                        "stockLinked":  true
                    },
@@ -2261,7 +2261,7 @@
                        "name":  "GANADOR DE PESO CARNIVOR MASS  14.8LB CHOCOLATE FUDGE",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/GANADOR DE PESO CARNIVOR MASS  14.8LB CHOCOLATE FUDGE.jpeg",
-                       "stock":  3,
+                       "stock":  2,
                        "offerPrice":  1100,
                        "stockLinked":  true
                    },
