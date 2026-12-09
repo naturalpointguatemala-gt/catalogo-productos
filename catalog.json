@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-09T17:54:34.3249876Z",
+    "generatedAt":  "2026-12-09T18:09:05.6242134Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -2213,7 +2213,7 @@
                        "name":  "CREATINA NUTREX 300  60 SERVIDAS",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA NUTREX 300  60 SERVIDAS.jpeg",
-                       "stock":  2,
+                       "stock":  1,
                        "offerPrice":  275,
                        "stockLinked":  true
                    },
@@ -2661,7 +2661,7 @@
                        "name":  "PROTEÍNA KING WHEY SPORT  51 SERVIDAS CHOCOLATE MILK RONNIE COLEMAN",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/PROTEÍNA KING WHEY SPORT  51 SERVIDAS CHOCOLATE MILK RONNIE COLEMAN.jpeg",
-                       "stock":  10,
+                       "stock":  9,
                        "offerPrice":  565,
                        "stockLinked":  true
                    },
