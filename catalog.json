@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-10T18:29:37.5571440Z",
+    "generatedAt":  "2026-12-10T18:37:50.1284497Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -317,7 +317,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  128,
+                       "stock":  126,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -2189,7 +2189,7 @@
                        "name":  "CREATINA MUSCLETECH 80 SERVIDAS 400GR",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA MUSCLETECH 80 SERVIDAS 400GR.jpeg",
-                       "stock":  10,
+                       "stock":  9,
                        "offerPrice":  395,
                        "stockLinked":  true
                    },
