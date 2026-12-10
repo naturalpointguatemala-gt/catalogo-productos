@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-10T18:58:43.3854076Z",
+    "generatedAt":  "2026-12-10T19:01:08.9360596Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -69,7 +69,7 @@
                        "name":  "AGUAJE COMPUESTO",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
-                       "stock":  40,
+                       "stock":  42,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -181,7 +181,7 @@
                        "name":  "ASHWAGANDHA",
                        "folder":  "General",
                        "src":  "images/ASHWAGANDHA.jpeg",
-                       "stock":  69,
+                       "stock":  70,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -317,7 +317,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  120,
+                       "stock":  124,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -541,7 +541,7 @@
                        "name":  "COMPLEJO B NATURE MADE  140 TABS. AMERICANO",
                        "folder":  "General",
                        "src":  "images/COMPLEJO B NATURE MADE  140 TABS. AMERICANO.jpeg",
-                       "stock":  3,
+                       "stock":  4,
                        "offerPrice":  210,
                        "stockLinked":  true
                    },
@@ -925,7 +925,7 @@
                        "name":  "INOSITOL",
                        "folder":  "General",
                        "src":  "images/INOSITOL.jpeg",
-                       "stock":  93,
+                       "stock":  92,
                        "offerPrice":  120,
                        "stockLinked":  true
                    },
@@ -1981,7 +1981,7 @@
                        "name":  "ZINC",
                        "folder":  "General",
                        "src":  "images/ZINC.jpeg",
-                       "stock":  9,
+                       "stock":  10,
                        "offerPrice":  85,
                        "stockLinked":  true
                    },
