@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-11T20:50:31.7093923Z",
+    "generatedAt":  "2026-12-11T20:53:27.8932043Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -221,7 +221,7 @@
                        "name":  "BERBERINA",
                        "folder":  "General",
                        "src":  "images/BERBERINA.jpeg",
-                       "stock":  69,
+                       "stock":  67,
                        "offerPrice":  135,
                        "stockLinked":  true
                    },
@@ -285,7 +285,7 @@
                        "name":  "CANDIDA CLEANSE  60 CAPS",
                        "folder":  "General",
                        "src":  "images/CANDIDA CLEANSE  60 CAPS.jpeg",
-                       "stock":  6,
+                       "stock":  5,
                        "offerPrice":  260,
                        "stockLinked":  true
                    },
