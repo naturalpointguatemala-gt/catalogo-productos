@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-11T18:13:12.7817477Z",
+    "generatedAt":  "2026-12-11T18:25:12.8904207Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -1149,9 +1149,9 @@
                        "name":  "MAGNESIO COMPLEX 10 EN 1  120 CAPS. VITALIBRE",
                        "folder":  "General",
                        "src":  "images/MAGNESIO COMPLEX 10 EN 1  120 CAPS. VITALIBRE.jpeg",
-                       "stock":  null,
-                       "offerPrice":  null,
-                       "stockLinked":  false
+                       "stock":  39,
+                       "offerPrice":  240,
+                       "stockLinked":  true
                    },
                    {
                        "name":  "MAGNESIO EN POLVO CALM  453G SABOR FRAMBUESA Y LIMÓN NATURAL VITALITY",
