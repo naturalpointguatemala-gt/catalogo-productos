@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-11T23:41:22.6873289Z",
+    "generatedAt":  "2026-12-11T23:45:55.5579231Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -69,7 +69,7 @@
                        "name":  "AGUAJE COMPUESTO",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
-                       "stock":  23,
+                       "stock":  22,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
