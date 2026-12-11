@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-11T17:43:06.1346459Z",
+    "generatedAt":  "2026-12-11T17:48:26.5317035Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -733,7 +733,7 @@
                        "name":  "GLUCOSAMINA + CONDROITINA NATURE MADE",
                        "folder":  "General",
                        "src":  "images/GLUCOSAMINA + CONDROITINA NATURE MADE.jpeg",
-                       "stock":  2,
+                       "stock":  1,
                        "offerPrice":  320,
                        "stockLinked":  true
                    },
@@ -2972,11 +2972,6 @@
                               "src":  "images_sin_existencia/KING WHEY RONNIE COLEMAN VAINILLA ICE CREAM.jpeg"
                           },
                           {
-                              "name":  "MAGNESIO COMPLEX",
-                              "folder":  "Productos sin existencia",
-                              "src":  "images_sin_existencia/MAGNESIO COMPLEX.jpeg"
-                          },
-                          {
                               "name":  "MAGNESIO GOMITAS GOLI",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/MAGNESIO GOMITAS GOLI.jpg"
@@ -3365,11 +3360,6 @@
                               "name":  "TESTO FX",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/TESTO FX.jpeg"
-                          },
-                          {
-                              "name":  "URO PROBIOTICOS VAGINALES",
-                              "folder":  "Productos sin existencia",
-                              "src":  "images_sin_existencia/URO PROBIOTICOS VAGINALES.jpeg"
                           },
                           {
                               "name":  "VITAMINA B3 NIACINA LIFE EXTENSION",
