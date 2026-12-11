@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-11T23:02:47.5480360Z",
+    "generatedAt":  "2026-12-11T23:16:22.0745983Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -2250,14 +2250,6 @@
                        "stockLinked":  true
                    },
                    {
-                       "name":  "CREATINA PARA MUJERES  30 SOBRES EN POLVO YESNAP SABOR DURAZNO",
-                       "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
-                       "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA PARA MUJERES  30 SOBRES EN POLVO YESNAP SABOR DURAZNO.jpeg",
-                       "stock":  -3,
-                       "offerPrice":  410,
-                       "stockLinked":  true
-                   },
-                   {
                        "name":  "CREATINA RAW SIN SABOR 100 SERVIDAS",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA RAW SIN SABOR 100 SERVIDAS.jpeg",
@@ -2852,6 +2844,11 @@
                               "name":  "CREATINA PARA MUJER PINK LEMONADE",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/CREATINA PARA MUJER PINK LEMONADE.jpeg"
+                          },
+                          {
+                              "name":  "CREATINA PARA MUJERES  30 SOBRES EN POLVO YESNAP SABOR DURAZNO",
+                              "folder":  "Productos sin existencia",
+                              "src":  "images_sin_existencia/CREATINA PARA MUJERES  30 SOBRES EN POLVO YESNAP SABOR DURAZNO.jpeg"
                           },
                           {
                               "name":  "DHEA 25MG LIFE EX",
