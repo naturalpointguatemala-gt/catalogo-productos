@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-11T17:22:37.6267586Z",
+    "generatedAt":  "2026-12-11T17:33:44.2038108Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -375,14 +375,6 @@
                        "src":  "images/CENTRUM WOMEN +50.jpeg",
                        "stock":  2,
                        "offerPrice":  340,
-                       "stockLinked":  true
-                   },
-                   {
-                       "name":  "CENTRUM WOMEN 170 GOMITAS",
-                       "folder":  "General",
-                       "src":  "images/CENTRUM WOMEN 170 GOMITAS.jpeg",
-                       "stock":  1,
-                       "offerPrice":  270,
                        "stockLinked":  true
                    },
                    {
@@ -2722,11 +2714,6 @@
                               "src":  "images_sin_existencia/CENTRUM ENERGÍA.jpeg"
                           },
                           {
-                              "name":  "CENTRUM MEN 170 GOMITAS AZUL",
-                              "folder":  "Productos sin existencia",
-                              "src":  "images_sin_existencia/CENTRUM MEN 170 GOMITAS AZUL.jpeg"
-                          },
-                          {
                               "name":  "CENTRUM MEN GOMITAS",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/CENTRUM MEN GOMITAS.jpeg"
@@ -2755,6 +2742,11 @@
                               "name":  "CENTRUM WOMEN 100 GOMITAS TROPICAL",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/CENTRUM WOMEN 100 GOMITAS TROPICAL.jpeg"
+                          },
+                          {
+                              "name":  "CENTRUM WOMEN 170 GOMITAS",
+                              "folder":  "Productos sin existencia",
+                              "src":  "images_sin_existencia/CENTRUM WOMEN 170 GOMITAS.jpeg"
                           },
                           {
                               "name":  "CENTRUM WOMEN MULTIVITAMÍNICO  120 TABS",
