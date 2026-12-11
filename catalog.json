@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-11T18:04:13.8297083Z",
+    "generatedAt":  "2026-12-11T18:13:12.7817477Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -1125,9 +1125,9 @@
                        "name":  "LYCOPENO 20MG  60 SOFTGELS PURITANS PRIDE",
                        "folder":  "General",
                        "src":  "images/LYCOPENO 20MG  60 SOFTGELS PURITANS PRIDE.jpeg",
-                       "stock":  null,
-                       "offerPrice":  null,
-                       "stockLinked":  false
+                       "stock":  5,
+                       "offerPrice":  195,
+                       "stockLinked":  true
                    },
                    {
                        "name":  "MACA",
@@ -1269,9 +1269,9 @@
                        "name":  "MULTICOLÁGENO PÉPTIDOS POLVO  1LB MCLOVEFY",
                        "folder":  "General",
                        "src":  "images/MULTICOLÁGENO PÉPTIDOS POLVO  1LB MCLOVEFY.jpeg",
-                       "stock":  null,
-                       "offerPrice":  null,
-                       "stockLinked":  false
+                       "stock":  5,
+                       "offerPrice":  310,
+                       "stockLinked":  true
                    },
                    {
                        "name":  "MULTIVITAMÍNICO MENS MULTI+TEST 150 TABS GAT SPORT",
@@ -2253,9 +2253,9 @@
                        "name":  "CREATINA PARA MUJERES  30 SOBRES EN POLVO YESNAP SABOR DURAZNO",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA PARA MUJERES  30 SOBRES EN POLVO YESNAP SABOR DURAZNO.jpeg",
-                       "stock":  null,
-                       "offerPrice":  null,
-                       "stockLinked":  false
+                       "stock":  4,
+                       "offerPrice":  410,
+                       "stockLinked":  true
                    },
                    {
                        "name":  "CREATINA RAW SIN SABOR 100 SERVIDAS",
