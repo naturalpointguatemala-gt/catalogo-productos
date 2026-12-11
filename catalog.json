@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-11T22:52:05.0690969Z",
+    "generatedAt":  "2026-12-11T22:53:28.2409767Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -61,7 +61,7 @@
                        "name":  "AGUAJE BBP  60 GOMITAS PARAÍSO NATURAL",
                        "folder":  "General",
                        "src":  "images/AGUAJE BBP  60 GOMITAS PARAÍSO NATURAL.jpeg",
-                       "stock":  39,
+                       "stock":  38,
                        "offerPrice":  195,
                        "stockLinked":  true
                    },
@@ -69,7 +69,7 @@
                        "name":  "AGUAJE COMPUESTO",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
-                       "stock":  27,
+                       "stock":  26,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -2253,7 +2253,7 @@
                        "name":  "CREATINA PARA MUJERES  30 SOBRES EN POLVO YESNAP SABOR DURAZNO",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA PARA MUJERES  30 SOBRES EN POLVO YESNAP SABOR DURAZNO.jpeg",
-                       "stock":  -1,
+                       "stock":  -2,
                        "offerPrice":  410,
                        "stockLinked":  true
                    },
