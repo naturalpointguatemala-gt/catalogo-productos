@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-11T22:30:30.4855821Z",
+    "generatedAt":  "2026-12-11T22:34:28.1291184Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -397,7 +397,7 @@
                        "name":  "CHANCAPIEDRA",
                        "folder":  "General",
                        "src":  "images/CHANCAPIEDRA.jpeg",
-                       "stock":  8,
+                       "stock":  6,
                        "offerPrice":  100,
                        "stockLinked":  true
                    },
