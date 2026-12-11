@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-11T18:25:12.8904207Z",
+    "generatedAt":  "2026-12-11T18:27:53.7716426Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -69,7 +69,7 @@
                        "name":  "AGUAJE COMPUESTO",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
-                       "stock":  28,
+                       "stock":  27,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -925,7 +925,7 @@
                        "name":  "INOSITOL",
                        "folder":  "General",
                        "src":  "images/INOSITOL.jpeg",
-                       "stock":  92,
+                       "stock":  91,
                        "offerPrice":  120,
                        "stockLinked":  true
                    },
@@ -1725,9 +1725,9 @@
                        "name":  "URO PROBIÓTICOS VAGINALES  60 CAPS.",
                        "folder":  "General",
                        "src":  "images/URO PROBIÓTICOS VAGINALES  60 CAPS..jpeg",
-                       "stock":  null,
-                       "offerPrice":  null,
-                       "stockLinked":  false
+                       "stock":  15,
+                       "offerPrice":  360,
+                       "stockLinked":  true
                    },
                    {
                        "name":  "UÑA DE GATO",
