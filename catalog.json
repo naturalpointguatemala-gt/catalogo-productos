@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-11T19:31:30.5573522Z",
+    "generatedAt":  "2026-12-11T19:38:33.7391332Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -181,7 +181,7 @@
                        "name":  "ASHWAGANDHA",
                        "folder":  "General",
                        "src":  "images/ASHWAGANDHA.jpeg",
-                       "stock":  60,
+                       "stock":  59,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -349,7 +349,7 @@
                        "name":  "CENTRUM MEN MULTIGUMMIES  170 GOMITAS AZUL",
                        "folder":  "General",
                        "src":  "images/CENTRUM MEN MULTIGUMMIES  170 GOMITAS AZUL.jpeg",
-                       "stock":  3,
+                       "stock":  2,
                        "offerPrice":  235,
                        "stockLinked":  true
                    },
