@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-11T17:06:31.6410462Z",
+    "generatedAt":  "2026-12-11T17:22:37.6267586Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -317,7 +317,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  76,
+                       "stock":  131,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -717,7 +717,7 @@
                        "name":  "GLICINATO DE MAGNESIO",
                        "folder":  "General",
                        "src":  "images/GLICINATO DE MAGNESIO.jpeg",
-                       "stock":  1,
+                       "stock":  8,
                        "offerPrice":  125,
                        "stockLinked":  true
                    },
@@ -1229,7 +1229,7 @@
                        "name":  "MORINGA 500MG  90 CAPS.",
                        "folder":  "General",
                        "src":  "images/MORINGA 500MG  90 CAPS..jpg",
-                       "stock":  2,
+                       "stock":  10,
                        "offerPrice":  80,
                        "stockLinked":  true
                    },
@@ -1381,7 +1381,7 @@
                        "name":  "OMEGA 3",
                        "folder":  "General",
                        "src":  "images/OMEGA 3.jpeg",
-                       "stock":  8,
+                       "stock":  14,
                        "offerPrice":  110,
                        "stockLinked":  true
                    },
@@ -1629,7 +1629,7 @@
                        "name":  "SHILAJIT ULTRA COMPLEX NP",
                        "folder":  "General",
                        "src":  "images/SHILAJIT ULTRA COMPLEX NP.jpeg",
-                       "stock":  24,
+                       "stock":  23,
                        "offerPrice":  165,
                        "stockLinked":  true
                    },
