@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-11T22:43:30.1818896Z",
+    "generatedAt":  "2026-12-11T22:48:16.3193995Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -317,7 +317,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  134,
+                       "stock":  133,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -589,7 +589,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  469,
+                       "stock":  468,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -2253,7 +2253,7 @@
                        "name":  "CREATINA PARA MUJERES  30 SOBRES EN POLVO YESNAP SABOR DURAZNO",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA PARA MUJERES  30 SOBRES EN POLVO YESNAP SABOR DURAZNO.jpeg",
-                       "stock":  4,
+                       "stock":  2,
                        "offerPrice":  410,
                        "stockLinked":  true
                    },
