@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-12T17:25:57.5471863Z",
+    "generatedAt":  "2026-12-12T17:27:51.9877744Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -213,7 +213,7 @@
                        "name":  "BERBERINA CON CANELA GOTAS 1500MG  60ML ACENTIA LABS",
                        "folder":  "General",
                        "src":  "images/BERBERINA CON CANELA GOTAS 1500MG  60ML ACENTIA LABS.jpeg",
-                       "stock":  2,
+                       "stock":  3,
                        "offerPrice":  240,
                        "stockLinked":  true
                    },
@@ -221,7 +221,7 @@
                        "name":  "BERBERINA",
                        "folder":  "General",
                        "src":  "images/BERBERINA.jpeg",
-                       "stock":  65,
+                       "stock":  67,
                        "offerPrice":  135,
                        "stockLinked":  true
                    },
@@ -317,7 +317,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  161,
+                       "stock":  156,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -1149,7 +1149,7 @@
                        "name":  "MAGNESIO COMPLEX 10 EN 1  120 CAPS. VITALIBRE",
                        "folder":  "General",
                        "src":  "images/MAGNESIO COMPLEX 10 EN 1  120 CAPS. VITALIBRE.jpeg",
-                       "stock":  38,
+                       "stock":  39,
                        "offerPrice":  240,
                        "stockLinked":  true
                    },
@@ -1597,7 +1597,7 @@
                        "name":  "RHODIOLA",
                        "folder":  "General",
                        "src":  "images/RHODIOLA.png",
-                       "stock":  11,
+                       "stock":  13,
                        "offerPrice":  80,
                        "stockLinked":  true
                    },
