@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-12T20:05:45.2258784Z",
+    "generatedAt":  "2026-12-12T20:33:20.8832348Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -181,7 +181,7 @@
                        "name":  "ASHWAGANDHA",
                        "folder":  "General",
                        "src":  "images/ASHWAGANDHA.jpeg",
-                       "stock":  54,
+                       "stock":  52,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
