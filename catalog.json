@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-12T18:01:33.0049888Z",
+    "generatedAt":  "2026-12-12T18:02:59.6032935Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -29,7 +29,7 @@
                        "name":  "ACEITE DE ORÉGANO 3000MG  60 PERLAS",
                        "folder":  "General",
                        "src":  "images/ACEITE DE ORÉGANO 3000MG  60 PERLAS.jpeg",
-                       "stock":  17,
+                       "stock":  16,
                        "offerPrice":  155,
                        "stockLinked":  true
                    },
@@ -1029,7 +1029,7 @@
                        "name":  "L-LISINA",
                        "folder":  "General",
                        "src":  "images/L-LISINA.jpeg",
-                       "stock":  2,
+                       "stock":  1,
                        "offerPrice":  90,
                        "stockLinked":  true
                    },
@@ -1581,7 +1581,7 @@
                        "name":  "REMOLACHA",
                        "folder":  "General",
                        "src":  "images/REMOLACHA.png",
-                       "stock":  30,
+                       "stock":  29,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -1933,7 +1933,7 @@
                        "name":  "VITEX",
                        "folder":  "General",
                        "src":  "images/VITEX.png",
-                       "stock":  20,
+                       "stock":  19,
                        "offerPrice":  80,
                        "stockLinked":  true
                    },
