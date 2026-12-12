@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-12T17:51:53.1674669Z",
+    "generatedAt":  "2026-12-12T17:54:52.0009926Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -317,7 +317,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  156,
+                       "stock":  154,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -2682,6 +2682,14 @@
                        "stockLinked":  true
                    },
                    {
+                       "name":  "PROTEÍNA HARDCORE WHEY  68 SERVIDAS CHOCOLATE MILKSHAKE MUTANT",
+                       "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
+                       "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/PROTEÍNA HARDCORE WHEY  68 SERVIDAS CHOCOLATE MILKSHAKE MUTANT.jpeg",
+                       "stock":  2,
+                       "offerPrice":  799,
+                       "stockLinked":  true
+                   },
+                   {
                        "name":  "PROTEÍNA KING WHEY SPORT  51 SERVIDAS CHOCOLATE MILK RONNIE COLEMAN",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/PROTEÍNA KING WHEY SPORT  51 SERVIDAS CHOCOLATE MILK RONNIE COLEMAN.jpeg",
@@ -2695,6 +2703,14 @@
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/PROTEÍNA MUTANT WHEY  48 SERVIDAS DOBLE SABOR TRIPLE CHOCOLATE \u0026 ICE CREAM.jpeg",
                        "stock":  2,
                        "offerPrice":  600,
+                       "stockLinked":  true
+                   },
+                   {
+                       "name":  "PROTEÍNA MUTANT WHEY  61 SERVIDAS VAINILLA ICE CREAM 5LB DEMONIO",
+                       "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
+                       "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/PROTEÍNA MUTANT WHEY  61 SERVIDAS VAINILLA ICE CREAM 5LB DEMONIO.jpeg",
+                       "stock":  1,
+                       "offerPrice":  570,
                        "stockLinked":  true
                    },
                    {
