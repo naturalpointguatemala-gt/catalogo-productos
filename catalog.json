@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-12T18:33:12.0568268Z",
+    "generatedAt":  "2026-12-12T18:41:14.2140763Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -213,7 +213,7 @@
                        "name":  "BERBERINA CON CANELA GOTAS 1500MG  60ML ACENTIA LABS",
                        "folder":  "General",
                        "src":  "images/BERBERINA CON CANELA GOTAS 1500MG  60ML ACENTIA LABS.jpeg",
-                       "stock":  2,
+                       "stock":  1,
                        "offerPrice":  240,
                        "stockLinked":  true
                    },
@@ -221,7 +221,7 @@
                        "name":  "BERBERINA",
                        "folder":  "General",
                        "src":  "images/BERBERINA.jpeg",
-                       "stock":  65,
+                       "stock":  66,
                        "offerPrice":  135,
                        "stockLinked":  true
                    },
