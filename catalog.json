@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-12T21:40:37.4292449Z",
+    "generatedAt":  "2026-12-12T22:22:01.7966129Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -317,7 +317,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  127,
+                       "stock":  129,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -517,7 +517,7 @@
                        "name":  "COLÁGENO HIDROLIZADO CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/COLÁGENO HIDROLIZADO CÁPSULAS.jpeg",
-                       "stock":  8,
+                       "stock":  7,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
