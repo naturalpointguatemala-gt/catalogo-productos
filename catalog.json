@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-14T17:36:06.4410229Z",
+    "generatedAt":  "2026-12-14T17:42:38.3901232Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -362,14 +362,6 @@
                        "stockLinked":  true
                    },
                    {
-                       "name":  "CENTRUM PARA NIÑOS GOMITAS",
-                       "folder":  "General",
-                       "src":  "images/CENTRUM PARA NIÑOS GOMITAS.jpeg",
-                       "stock":  1,
-                       "offerPrice":  290,
-                       "stockLinked":  true
-                   },
-                   {
                        "name":  "CENTRUM SILVER WOMEN +50  100 TABS.",
                        "folder":  "General",
                        "src":  "images/CENTRUM SILVER WOMEN +50  100 TABS..jpeg",
@@ -663,14 +655,6 @@
                        "src":  "images/FIBRA.jpeg",
                        "stock":  2,
                        "offerPrice":  350,
-                       "stockLinked":  true
-                   },
-                   {
-                       "name":  "GABA 750MG  240 CAPS NUTRICOST",
-                       "folder":  "General",
-                       "src":  "images/GABA 750MG  240 CAPS NUTRICOST.jpeg",
-                       "stock":  1,
-                       "offerPrice":  345,
                        "stockLinked":  true
                    },
                    {
@@ -1149,7 +1133,7 @@
                        "name":  "MAGNESIO COMPLEX 10 EN 1  120 CAPS. VITALIBRE",
                        "folder":  "General",
                        "src":  "images/MAGNESIO COMPLEX 10 EN 1  120 CAPS. VITALIBRE.jpeg",
-                       "stock":  38,
+                       "stock":  36,
                        "offerPrice":  240,
                        "stockLinked":  true
                    },
@@ -2761,6 +2745,11 @@
                               "src":  "images_sin_existencia/CENTRUM MENOPAUSIA.jpeg"
                           },
                           {
+                              "name":  "CENTRUM PARA NIÑOS GOMITAS",
+                              "folder":  "Productos sin existencia",
+                              "src":  "images_sin_existencia/CENTRUM PARA NIÑOS GOMITAS.jpeg"
+                          },
+                          {
                               "name":  "CENTRUM PRENATAL",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/CENTRUM PRENATAL.jpeg"
@@ -2869,6 +2858,11 @@
                               "name":  "ELECTROLITROS NARANJA",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/ELECTROLITROS NARANJA.png"
+                          },
+                          {
+                              "name":  "GABA 750MG  240 CAPS NUTRICOST",
+                              "folder":  "Productos sin existencia",
+                              "src":  "images_sin_existencia/GABA 750MG  240 CAPS NUTRICOST.jpeg"
                           },
                           {
                               "name":  "GABA",
