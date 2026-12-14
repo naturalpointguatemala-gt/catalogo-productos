@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-14T22:31:10.1931135Z",
+    "generatedAt":  "2026-12-14T22:47:35.8969016Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -141,7 +141,7 @@
                        "name":  "ARCILLA IMPORTADA",
                        "folder":  "General",
                        "src":  "images/ARCILLA IMPORTADA.jpeg",
-                       "stock":  12,
+                       "stock":  11,
                        "offerPrice":  180,
                        "stockLinked":  true
                    },
@@ -581,7 +581,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  446,
+                       "stock":  445,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -933,7 +933,7 @@
                        "name":  "JABÓN DE CÚRCUMA",
                        "folder":  "General",
                        "src":  "images/JABÓN DE CÚRCUMA.png",
-                       "stock":  34,
+                       "stock":  33,
                        "offerPrice":  50,
                        "stockLinked":  true
                    },
@@ -1965,7 +1965,7 @@
                        "name":  "ZARZA PARRILLA",
                        "folder":  "General",
                        "src":  "images/ZARZA PARRILLA.jpeg",
-                       "stock":  24,
+                       "stock":  23,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
