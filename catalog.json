@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-14T20:28:46.4220475Z",
+    "generatedAt":  "2026-12-14T20:31:27.5574584Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -69,7 +69,7 @@
                        "name":  "AGUAJE COMPUESTO",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
-                       "stock":  44,
+                       "stock":  43,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -181,7 +181,7 @@
                        "name":  "ASHWAGANDHA",
                        "folder":  "General",
                        "src":  "images/ASHWAGANDHA.jpeg",
-                       "stock":  52,
+                       "stock":  45,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -221,7 +221,7 @@
                        "name":  "BERBERINA",
                        "folder":  "General",
                        "src":  "images/BERBERINA.jpeg",
-                       "stock":  66,
+                       "stock":  61,
                        "offerPrice":  135,
                        "stockLinked":  true
                    },
@@ -405,7 +405,7 @@
                        "name":  "CITRATO DE MAGNESIO 500MG  60 CAPS.",
                        "folder":  "General",
                        "src":  "images/CITRATO DE MAGNESIO 500MG  60 CAPS..jpeg",
-                       "stock":  221,
+                       "stock":  220,
                        "offerPrice":  80,
                        "stockLinked":  true
                    },
@@ -909,7 +909,7 @@
                        "name":  "INOSITOL",
                        "folder":  "General",
                        "src":  "images/INOSITOL.jpeg",
-                       "stock":  86,
+                       "stock":  84,
                        "offerPrice":  120,
                        "stockLinked":  true
                    },
@@ -1453,7 +1453,7 @@
                        "name":  "PASIFLORA COMPUESTA",
                        "folder":  "General",
                        "src":  "images/PASIFLORA COMPUESTA.jpeg",
-                       "stock":  3,
+                       "stock":  2,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
