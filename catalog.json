@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-14T18:44:04.4367843Z",
+    "generatedAt":  "2026-12-14T18:48:02.3225631Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -29,7 +29,7 @@
                        "name":  "ACEITE DE ORÉGANO 3000MG  60 PERLAS",
                        "folder":  "General",
                        "src":  "images/ACEITE DE ORÉGANO 3000MG  60 PERLAS.jpeg",
-                       "stock":  16,
+                       "stock":  15,
                        "offerPrice":  155,
                        "stockLinked":  true
                    },
@@ -69,7 +69,7 @@
                        "name":  "AGUAJE COMPUESTO",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
-                       "stock":  46,
+                       "stock":  45,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
