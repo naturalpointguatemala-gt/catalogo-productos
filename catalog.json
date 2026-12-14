@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-14T23:15:07.6599708Z",
+    "generatedAt":  "2026-12-14T23:22:00.0663120Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -71,6 +71,14 @@
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
                        "stock":  42,
                        "offerPrice":  160,
+                       "stockLinked":  true
+                   },
+                   {
+                       "name":  "AGUAJE GOMITAS BBP 130 GOMITAS PARAÍSO NATURAL",
+                       "folder":  "General",
+                       "src":  "images/AGUAJE GOMITAS BBP 130 GOMITAS PARAÍSO NATURAL.jpeg",
+                       "stock":  -1,
+                       "offerPrice":  295,
                        "stockLinked":  true
                    },
                    {
@@ -269,7 +277,7 @@
                        "name":  "CALLO DERMA COMBO",
                        "folder":  "General",
                        "src":  "images/CALLO DERMA COMBO.png",
-                       "stock":  -1485,
+                       "stock":  -1486,
                        "offerPrice":  0,
                        "stockLinked":  true
                    },
@@ -599,6 +607,14 @@
                        "src":  "images/DIENTE DE LEÓN.jpeg",
                        "stock":  132,
                        "offerPrice":  105,
+                       "stockLinked":  true
+                   },
+                   {
+                       "name":  "DRENAJE LINFÁTICO  90 CAPS NATURAL POINT",
+                       "folder":  "General",
+                       "src":  "images/DRENAJE LINFÁTICO  90 CAPS NATURAL POINT.jpeg",
+                       "stock":  10,
+                       "offerPrice":  135,
                        "stockLinked":  true
                    },
                    {
