@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-14T22:02:35.9807854Z",
+    "generatedAt":  "2026-12-14T22:04:30.5927998Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -2650,14 +2650,6 @@
                        "stockLinked":  true
                    },
                    {
-                       "name":  "PROTEÍNA HARDCORE WHEY  68 SERVIDAS CHOCOLATE MILKSHAKE MUTANT",
-                       "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
-                       "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/PROTEÍNA HARDCORE WHEY  68 SERVIDAS CHOCOLATE MILKSHAKE MUTANT.jpeg",
-                       "stock":  0,
-                       "offerPrice":  775,
-                       "stockLinked":  true
-                   },
-                   {
                        "name":  "PROTEÍNA KING WHEY SPORT  51 SERVIDAS CHOCOLATE MILK RONNIE COLEMAN",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/PROTEÍNA KING WHEY SPORT  51 SERVIDAS CHOCOLATE MILK RONNIE COLEMAN.jpeg",
@@ -3278,6 +3270,11 @@
                               "name":  "PROTEÍNA CARNIVOR  56 SERVIDAS 4.19LB  MUSCLEMEDS CHOCOLATE",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/PROTEÍNA CARNIVOR  56 SERVIDAS 4.19LB  MUSCLEMEDS CHOCOLATE.jpeg"
+                          },
+                          {
+                              "name":  "PROTEÍNA HARDCORE WHEY  68 SERVIDAS CHOCOLATE MILKSHAKE MUTANT",
+                              "folder":  "Productos sin existencia",
+                              "src":  "images_sin_existencia/PROTEÍNA HARDCORE WHEY  68 SERVIDAS CHOCOLATE MILKSHAKE MUTANT.jpeg"
                           },
                           {
                               "name":  "PROTEÍNA HARDCORE WHEY  70 SERVIDAS VAINILLA ICE CREAM MUTANT",
