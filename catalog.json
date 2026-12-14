@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-14T22:08:05.8173690Z",
+    "generatedAt":  "2026-12-14T22:19:34.4993140Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -141,7 +141,7 @@
                        "name":  "ARCILLA IMPORTADA",
                        "folder":  "General",
                        "src":  "images/ARCILLA IMPORTADA.jpeg",
-                       "stock":  14,
+                       "stock":  13,
                        "offerPrice":  180,
                        "stockLinked":  true
                    },
