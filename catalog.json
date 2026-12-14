@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-14T20:42:16.3180997Z",
+    "generatedAt":  "2026-12-14T20:44:27.5414304Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -1389,7 +1389,7 @@
                        "name":  "OMEGA 3",
                        "folder":  "General",
                        "src":  "images/OMEGA 3.jpeg",
-                       "stock":  14,
+                       "stock":  13,
                        "offerPrice":  110,
                        "stockLinked":  true
                    },
