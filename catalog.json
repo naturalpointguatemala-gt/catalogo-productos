@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-14T17:42:38.3901232Z",
+    "generatedAt":  "2026-12-14T18:16:40.2032210Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -509,7 +509,7 @@
                        "name":  "COLÁGENO HIDROLIZADO CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/COLÁGENO HIDROLIZADO CÁPSULAS.jpeg",
-                       "stock":  7,
+                       "stock":  6,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -613,7 +613,7 @@
                        "name":  "ENZIMAS DE PAPAYA",
                        "folder":  "General",
                        "src":  "images/ENZIMAS DE PAPAYA.png",
-                       "stock":  8,
+                       "stock":  7,
                        "offerPrice":  100,
                        "stockLinked":  true
                    },
@@ -1485,7 +1485,7 @@
                        "name":  "PROBIOTICOS PARA MUJERES  90 TABS. ZEBORA",
                        "folder":  "General",
                        "src":  "images/PROBIOTICOS PARA MUJERES  90 TABS. ZEBORA.jpeg",
-                       "stock":  1,
+                       "stock":  0,
                        "offerPrice":  210,
                        "stockLinked":  true
                    },
@@ -1925,7 +1925,7 @@
                        "name":  "VIU COLÁGENO + CALCIO  300GR KIWI FRESA",
                        "folder":  "General",
                        "src":  "images/VIU COLÁGENO + CALCIO  300GR KIWI FRESA.jpeg",
-                       "stock":  11,
+                       "stock":  10,
                        "offerPrice":  250,
                        "stockLinked":  true
                    },
