@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-15T20:15:46.0349472Z",
+    "generatedAt":  "2026-12-15T20:20:03.5724459Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -69,7 +69,7 @@
                        "name":  "AGUAJE COMPUESTO",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
-                       "stock":  38,
+                       "stock":  39,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -77,7 +77,7 @@
                        "name":  "AGUAJE GOMITAS BBP 130 GOMITAS PARAÍSO NATURAL",
                        "folder":  "General",
                        "src":  "images/AGUAJE GOMITAS BBP 130 GOMITAS PARAÍSO NATURAL.jpeg",
-                       "stock":  16,
+                       "stock":  19,
                        "offerPrice":  280,
                        "stockLinked":  true
                    },
@@ -149,7 +149,7 @@
                        "name":  "ARCILLA IMPORTADA",
                        "folder":  "General",
                        "src":  "images/ARCILLA IMPORTADA.jpeg",
-                       "stock":  11,
+                       "stock":  10,
                        "offerPrice":  180,
                        "stockLinked":  true
                    },
@@ -277,7 +277,7 @@
                        "name":  "CALLO DERMA COMBO",
                        "folder":  "General",
                        "src":  "images/CALLO DERMA COMBO.png",
-                       "stock":  -1491,
+                       "stock":  -1488,
                        "offerPrice":  0,
                        "stockLinked":  true
                    },
@@ -325,7 +325,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  33,
+                       "stock":  42,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -357,7 +357,7 @@
                        "name":  "CENTRUM MEN MULTIGUMMIES  170 GOMITAS AZUL",
                        "folder":  "General",
                        "src":  "images/CENTRUM MEN MULTIGUMMIES  170 GOMITAS AZUL.jpeg",
-                       "stock":  1,
+                       "stock":  2,
                        "offerPrice":  235,
                        "stockLinked":  true
                    },
@@ -365,7 +365,7 @@
                        "name":  "CENTRUM MEN SILVER X 100 TABLETAS",
                        "folder":  "General",
                        "src":  "images/CENTRUM MEN SILVER X 100 TABLETAS.jpeg",
-                       "stock":  2,
+                       "stock":  3,
                        "offerPrice":  220,
                        "stockLinked":  true
                    },
@@ -413,7 +413,7 @@
                        "name":  "CITRATO DE MAGNESIO 500MG  60 CAPS.",
                        "folder":  "General",
                        "src":  "images/CITRATO DE MAGNESIO 500MG  60 CAPS..jpeg",
-                       "stock":  217,
+                       "stock":  219,
                        "offerPrice":  80,
                        "stockLinked":  true
                    },
@@ -589,7 +589,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  427,
+                       "stock":  431,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -1149,7 +1149,7 @@
                        "name":  "MAGNESIO COMPLEX 10 EN 1  120 CAPS. VITALIBRE",
                        "folder":  "General",
                        "src":  "images/MAGNESIO COMPLEX 10 EN 1  120 CAPS. VITALIBRE.jpeg",
-                       "stock":  35,
+                       "stock":  36,
                        "offerPrice":  240,
                        "stockLinked":  true
                    },
@@ -1717,7 +1717,7 @@
                        "name":  "URO PROBIÓTICOS VAGINALES  60 CAPS.",
                        "folder":  "General",
                        "src":  "images/URO PROBIÓTICOS VAGINALES  60 CAPS..jpeg",
-                       "stock":  12,
+                       "stock":  13,
                        "offerPrice":  360,
                        "stockLinked":  true
                    },
@@ -2117,7 +2117,7 @@
                        "name":  "CREATINA DRAGON 60SERVIDAS",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA DRAGON 60SERVIDAS.jpeg",
-                       "stock":  12,
+                       "stock":  13,
                        "offerPrice":  325,
                        "stockLinked":  true
                    },
@@ -2181,7 +2181,7 @@
                        "name":  "CREATINA MICRONIZADA  60 SERVIDAS SIN SABOR OPTIMUM NUTRITION",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA MICRONIZADA  60 SERVIDAS SIN SABOR OPTIMUM NUTRITION.jpeg",
-                       "stock":  5,
+                       "stock":  6,
                        "offerPrice":  290,
                        "stockLinked":  true
                    },
@@ -2613,7 +2613,7 @@
                        "name":  "PROTEIN PHORM 28 SERVIDAS SABOR MILKSHAKE",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/PROTEIN PHORM 28 SERVIDAS SABOR MILKSHAKE.jpeg",
-                       "stock":  9,
+                       "stock":  10,
                        "offerPrice":  465,
                        "stockLinked":  true
                    },
