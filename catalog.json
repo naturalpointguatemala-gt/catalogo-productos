@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-15T18:29:36.8892270Z",
+    "generatedAt":  "2026-12-15T18:33:23.0056623Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -229,7 +229,7 @@
                        "name":  "BERBERINA",
                        "folder":  "General",
                        "src":  "images/BERBERINA.jpeg",
-                       "stock":  56,
+                       "stock":  55,
                        "offerPrice":  135,
                        "stockLinked":  true
                    },
@@ -397,7 +397,7 @@
                        "name":  "CHANCAPIEDRA",
                        "folder":  "General",
                        "src":  "images/CHANCAPIEDRA.jpeg",
-                       "stock":  6,
+                       "stock":  5,
                        "offerPrice":  100,
                        "stockLinked":  true
                    },
@@ -1493,7 +1493,7 @@
                        "name":  "PROBIOTICOS CANLIST",
                        "folder":  "General",
                        "src":  "images/PROBIOTICOS CANLIST.jpeg",
-                       "stock":  9,
+                       "stock":  8,
                        "offerPrice":  210,
                        "stockLinked":  true
                    },
