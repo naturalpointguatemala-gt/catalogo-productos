@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-15T16:14:00.9443552Z",
+    "generatedAt":  "2026-12-15T16:16:32.5757171Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -229,7 +229,7 @@
                        "name":  "BERBERINA",
                        "folder":  "General",
                        "src":  "images/BERBERINA.jpeg",
-                       "stock":  57,
+                       "stock":  56,
                        "offerPrice":  135,
                        "stockLinked":  true
                    },
@@ -325,7 +325,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  59,
+                       "stock":  56,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
