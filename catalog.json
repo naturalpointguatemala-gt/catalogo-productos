@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-15T18:16:23.1023205Z",
+    "generatedAt":  "2026-12-15T18:19:04.7217702Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -149,7 +149,7 @@
                        "name":  "ARCILLA IMPORTADA",
                        "folder":  "General",
                        "src":  "images/ARCILLA IMPORTADA.jpeg",
-                       "stock":  10,
+                       "stock":  11,
                        "offerPrice":  180,
                        "stockLinked":  true
                    },
@@ -925,7 +925,7 @@
                        "name":  "INOSITOL",
                        "folder":  "General",
                        "src":  "images/INOSITOL.jpeg",
-                       "stock":  82,
+                       "stock":  80,
                        "offerPrice":  120,
                        "stockLinked":  true
                    },
