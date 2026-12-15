@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-15T22:03:18.5928355Z",
+    "generatedAt":  "2026-12-15T22:41:11.3462145Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -69,7 +69,7 @@
                        "name":  "AGUAJE COMPUESTO",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
-                       "stock":  36,
+                       "stock":  60,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -189,7 +189,7 @@
                        "name":  "ASHWAGANDHA",
                        "folder":  "General",
                        "src":  "images/ASHWAGANDHA.jpeg",
-                       "stock":  33,
+                       "stock":  59,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -325,7 +325,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  19,
+                       "stock":  65,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -517,7 +517,7 @@
                        "name":  "COLÁGENO HIDROLIZADO CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/COLÁGENO HIDROLIZADO CÁPSULAS.jpeg",
-                       "stock":  6,
+                       "stock":  14,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
