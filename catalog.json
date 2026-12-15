@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-15T00:09:31.5666229Z",
+    "generatedAt":  "2026-12-15T00:12:42.4472109Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -1494,14 +1494,6 @@
                        "folder":  "General",
                        "src":  "images/PROBIOTICOS CANLIST.jpeg",
                        "stock":  9,
-                       "offerPrice":  210,
-                       "stockLinked":  true
-                   },
-                   {
-                       "name":  "PROBIOTICOS PARA MUJERES  90 TABS. ZEBORA",
-                       "folder":  "General",
-                       "src":  "images/PROBIOTICOS PARA MUJERES  90 TABS. ZEBORA.jpeg",
-                       "stock":  0,
                        "offerPrice":  210,
                        "stockLinked":  true
                    },
@@ -3176,6 +3168,11 @@
                               "name":  "PROBIOTICOS MASTICABLES",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/PROBIOTICOS MASTICABLES.jpeg"
+                          },
+                          {
+                              "name":  "PROBIOTICOS PARA MUJERES  90 TABS. ZEBORA",
+                              "folder":  "Productos sin existencia",
+                              "src":  "images_sin_existencia/PROBIOTICOS PARA MUJERES  90 TABS. ZEBORA.jpeg"
                           },
                           {
                               "name":  "PROTEIN PHORM DRAGON PHARMA SABOR CHURRO",
