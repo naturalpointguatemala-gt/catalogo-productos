@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-15T20:20:03.5724459Z",
+    "generatedAt":  "2026-12-15T20:34:07.0665031Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -1463,14 +1463,6 @@
                        "src":  "images/P+ H-D SUP. VAGINALES DE ÁCIDO BÓRICO 600MG  24 UN. WOMEN OWNED.jpeg",
                        "stock":  1,
                        "offerPrice":  320,
-                       "stockLinked":  true
-                   },
-                   {
-                       "name":  "PASIFLORA COMPUESTA",
-                       "folder":  "General",
-                       "src":  "images/PASIFLORA COMPUESTA.jpeg",
-                       "stock":  0,
-                       "offerPrice":  75,
                        "stockLinked":  true
                    },
                    {
@@ -3081,6 +3073,11 @@
                               "name":  "OMEGA 3 NORDIC 90 CAPS",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/OMEGA 3 NORDIC 90 CAPS.jpeg"
+                          },
+                          {
+                              "name":  "PASIFLORA COMPUESTA",
+                              "folder":  "Productos sin existencia",
+                              "src":  "images_sin_existencia/PASIFLORA COMPUESTA.jpeg"
                           },
                           {
                               "name":  "PRE ENTRENO VENOM ESSENTIAL  30 SERVIDAS DRAGON PHARMA MANGONADA",
