@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-15T19:45:50.1104920Z",
+    "generatedAt":  "2026-12-15T19:51:28.2046661Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -357,7 +357,7 @@
                        "name":  "CENTRUM MEN MULTIGUMMIES  170 GOMITAS AZUL",
                        "folder":  "General",
                        "src":  "images/CENTRUM MEN MULTIGUMMIES  170 GOMITAS AZUL.jpeg",
-                       "stock":  2,
+                       "stock":  1,
                        "offerPrice":  235,
                        "stockLinked":  true
                    },
@@ -365,7 +365,7 @@
                        "name":  "CENTRUM MEN SILVER X 100 TABLETAS",
                        "folder":  "General",
                        "src":  "images/CENTRUM MEN SILVER X 100 TABLETAS.jpeg",
-                       "stock":  3,
+                       "stock":  2,
                        "offerPrice":  220,
                        "stockLinked":  true
                    },
