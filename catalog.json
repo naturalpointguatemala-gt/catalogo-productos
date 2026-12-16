@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-16T23:53:02.9592750Z",
+    "generatedAt":  "2026-12-16T23:58:05.4428085Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -693,7 +693,7 @@
                        "name":  "GINSENG COREANO",
                        "folder":  "General",
                        "src":  "images/GINSENG COREANO.png",
-                       "stock":  17,
+                       "stock":  15,
                        "offerPrice":  110,
                        "stockLinked":  true
                    },
