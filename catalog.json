@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-16T22:20:26.1580283Z",
+    "generatedAt":  "2026-12-16T22:26:58.8635250Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -69,7 +69,7 @@
                        "name":  "AGUAJE COMPUESTO",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
-                       "stock":  70,
+                       "stock":  69,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -229,7 +229,7 @@
                        "name":  "BERBERINA",
                        "folder":  "General",
                        "src":  "images/BERBERINA.jpeg",
-                       "stock":  54,
+                       "stock":  53,
                        "offerPrice":  135,
                        "stockLinked":  true
                    },
