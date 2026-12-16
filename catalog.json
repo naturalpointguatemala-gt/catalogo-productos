@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-16T23:21:30.2968343Z",
+    "generatedAt":  "2026-12-16T23:30:36.0720419Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -69,7 +69,7 @@
                        "name":  "AGUAJE COMPUESTO",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
-                       "stock":  69,
+                       "stock":  70,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -325,7 +325,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  65,
+                       "stock":  70,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -589,7 +589,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  393,
+                       "stock":  395,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -949,7 +949,7 @@
                        "name":  "JABÓN DE CÚRCUMA",
                        "folder":  "General",
                        "src":  "images/JABÓN DE CÚRCUMA.png",
-                       "stock":  33,
+                       "stock":  34,
                        "offerPrice":  50,
                        "stockLinked":  true
                    },
@@ -1165,7 +1165,7 @@
                        "name":  "MAGNESIO SUPER",
                        "folder":  "General",
                        "src":  "images/MAGNESIO SUPER.jpeg",
-                       "stock":  5,
+                       "stock":  6,
                        "offerPrice":  235,
                        "stockLinked":  true
                    },
