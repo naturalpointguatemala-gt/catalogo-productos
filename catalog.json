@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-16T21:51:37.3835947Z",
+    "generatedAt":  "2026-12-16T21:56:51.3818826Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -325,7 +325,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  73,
+                       "stock":  71,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -1709,7 +1709,7 @@
                        "name":  "URO PROBIÓTICOS VAGINALES  60 CAPS.",
                        "folder":  "General",
                        "src":  "images/URO PROBIÓTICOS VAGINALES  60 CAPS..jpeg",
-                       "stock":  12,
+                       "stock":  11,
                        "offerPrice":  360,
                        "stockLinked":  true
                    },
