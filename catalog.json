@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-16T19:38:13.1309712Z",
+    "generatedAt":  "2026-12-16T19:45:29.9711329Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -189,7 +189,7 @@
                        "name":  "ASHWAGANDHA",
                        "folder":  "General",
                        "src":  "images/ASHWAGANDHA.jpeg",
-                       "stock":  53,
+                       "stock":  52,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -1461,7 +1461,7 @@
                        "name":  "P+ H-D SUP. VAGINALES DE ÁCIDO BÓRICO 600MG  24 UN. WOMEN OWNED",
                        "folder":  "General",
                        "src":  "images/P+ H-D SUP. VAGINALES DE ÁCIDO BÓRICO 600MG  24 UN. WOMEN OWNED.jpeg",
-                       "stock":  1,
+                       "stock":  0,
                        "offerPrice":  320,
                        "stockLinked":  true
                    },
