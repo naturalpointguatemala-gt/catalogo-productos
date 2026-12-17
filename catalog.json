@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-17T20:08:48.3480178Z",
+    "generatedAt":  "2026-12-17T20:20:01.5611546Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -1463,14 +1463,6 @@
                        "src":  "images/OXIDO NITRICO.jpeg",
                        "stock":  20,
                        "offerPrice":  280,
-                       "stockLinked":  true
-                   },
-                   {
-                       "name":  "P+ H-D SUP. VAGINALES DE ÁCIDO BÓRICO 600MG  24 UN. WOMEN OWNED",
-                       "folder":  "General",
-                       "src":  "images/P+ H-D SUP. VAGINALES DE ÁCIDO BÓRICO 600MG  24 UN. WOMEN OWNED.jpeg",
-                       "stock":  0,
-                       "offerPrice":  320,
                        "stockLinked":  true
                    },
                    {
@@ -3100,6 +3092,11 @@
                               "name":  "OMEGA 3 NORDIC 90 CAPS",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/OMEGA 3 NORDIC 90 CAPS.jpeg"
+                          },
+                          {
+                              "name":  "P+ H-D SUP. VAGINALES DE ÁCIDO BÓRICO 600MG  24 UN. WOMEN OWNED",
+                              "folder":  "Productos sin existencia",
+                              "src":  "images_sin_existencia/P+ H-D SUP. VAGINALES DE ÁCIDO BÓRICO 600MG  24 UN. WOMEN OWNED.jpeg"
                           },
                           {
                               "name":  "PRE ENTRENO VENOM ESSENTIAL  30 SERVIDAS DRAGON PHARMA MANGONADA",
