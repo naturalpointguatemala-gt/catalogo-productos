@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-17T00:17:02.2890072Z",
+    "generatedAt":  "2026-12-17T00:22:24.3730818Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -1471,6 +1471,14 @@
                        "src":  "images/P+ H-D SUP. VAGINALES DE ÁCIDO BÓRICO 600MG  24 UN. WOMEN OWNED.jpeg",
                        "stock":  0,
                        "offerPrice":  320,
+                       "stockLinked":  true
+                   },
+                   {
+                       "name":  "PARCHES PARA ACNÉ  CAJA 330 UNIDADES LIVA CLEAN",
+                       "folder":  "General",
+                       "src":  "images/PARCHES PARA ACNÉ  CAJA 330 UNIDADES LIVA CLEAN.jpeg",
+                       "stock":  3,
+                       "offerPrice":  185,
                        "stockLinked":  true
                    },
                    {
