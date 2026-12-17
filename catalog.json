@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-17T21:24:57.6046243Z",
+    "generatedAt":  "2026-12-17T21:29:11.0687149Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -77,7 +77,7 @@
                        "name":  "AGUAJE GOMITAS BBP 130 GOMITAS PARAÍSO NATURAL",
                        "folder":  "General",
                        "src":  "images/AGUAJE GOMITAS BBP 130 GOMITAS PARAÍSO NATURAL.jpeg",
-                       "stock":  8,
+                       "stock":  7,
                        "offerPrice":  280,
                        "stockLinked":  true
                    },
@@ -1653,7 +1653,7 @@
                        "name":  "SHILAJIT EXTRA FUERTE  90 CAPS UHECO",
                        "folder":  "General",
                        "src":  "images/SHILAJIT EXTRA FUERTE  90 CAPS UHECO.jpeg",
-                       "stock":  21,
+                       "stock":  20,
                        "offerPrice":  330,
                        "stockLinked":  true
                    },
