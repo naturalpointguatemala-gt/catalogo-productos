@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-17T00:03:42.5575866Z",
+    "generatedAt":  "2026-12-17T00:06:56.1087755Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -826,27 +826,11 @@
                        "stockLinked":  true
                    },
                    {
-                       "name":  "HAIR, SKIN AND NAILS  140 GOMITAS. NATURE´S BOUNTY ROSADO",
-                       "folder":  "General",
-                       "src":  "images/HAIR, SKIN AND NAILS  140 GOMITAS. NATURE´S BOUNTY ROSADO.jpeg",
-                       "stock":  4,
-                       "offerPrice":  235,
-                       "stockLinked":  true
-                   },
-                   {
                        "name":  "HAIR, SKIN AND NAILS  150 SOFTGELS. NATURE´S BOUNTY",
                        "folder":  "General",
                        "src":  "images/HAIR, SKIN AND NAILS  150 SOFTGELS. NATURE´S BOUNTY.jpeg",
                        "stock":  9,
                        "offerPrice":  215,
-                       "stockLinked":  true
-                   },
-                   {
-                       "name":  "HAIR, SKIN AND NAILS  200 GOMITAS. NATURE´S BOUNTY ROSADO",
-                       "folder":  "General",
-                       "src":  "images/HAIR, SKIN AND NAILS  200 GOMITAS. NATURE´S BOUNTY ROSADO.jpeg",
-                       "stock":  1,
-                       "offerPrice":  235,
                        "stockLinked":  true
                    },
                    {
@@ -2963,11 +2947,6 @@
                               "name":  "JABON MANZANILLA Y CALENDULA",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/JABON MANZANILLA Y CALENDULA.jpeg"
-                          },
-                          {
-                              "name":  "JABÓN DE ROMERO",
-                              "folder":  "Productos sin existencia",
-                              "src":  "images_sin_existencia/JABÓN DE ROMERO.png"
                           },
                           {
                               "name":  "JABÓN SOLO DE MANZANILLA",
