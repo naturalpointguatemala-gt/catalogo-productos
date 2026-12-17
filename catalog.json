@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-17T00:22:24.3730818Z",
+    "generatedAt":  "2026-12-17T19:40:02.7362380Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -29,7 +29,7 @@
                        "name":  "ACEITE DE ORÉGANO 3000MG  60 PERLAS",
                        "folder":  "General",
                        "src":  "images/ACEITE DE ORÉGANO 3000MG  60 PERLAS.jpeg",
-                       "stock":  15,
+                       "stock":  14,
                        "offerPrice":  155,
                        "stockLinked":  true
                    },
@@ -69,7 +69,7 @@
                        "name":  "AGUAJE COMPUESTO",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
-                       "stock":  70,
+                       "stock":  54,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -77,7 +77,7 @@
                        "name":  "AGUAJE GOMITAS BBP 130 GOMITAS PARAÍSO NATURAL",
                        "folder":  "General",
                        "src":  "images/AGUAJE GOMITAS BBP 130 GOMITAS PARAÍSO NATURAL.jpeg",
-                       "stock":  13,
+                       "stock":  12,
                        "offerPrice":  280,
                        "stockLinked":  true
                    },
@@ -109,7 +109,7 @@
                        "name":  "AJO SIN OLOR AMERICANO",
                        "folder":  "General",
                        "src":  "images/AJO SIN OLOR AMERICANO.jpeg",
-                       "stock":  2,
+                       "stock":  1,
                        "offerPrice":  220,
                        "stockLinked":  true
                    },
@@ -125,7 +125,7 @@
                        "name":  "ALA",
                        "folder":  "General",
                        "src":  "images/ALA.jpeg",
-                       "stock":  6,
+                       "stock":  5,
                        "offerPrice":  130,
                        "stockLinked":  true
                    },
@@ -277,7 +277,7 @@
                        "name":  "CALLO DERMA COMBO",
                        "folder":  "General",
                        "src":  "images/CALLO DERMA COMBO.png",
-                       "stock":  -1494,
+                       "stock":  -1496,
                        "offerPrice":  0,
                        "stockLinked":  true
                    },
@@ -325,7 +325,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  68,
+                       "stock":  72,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -389,7 +389,7 @@
                        "name":  "CENTRUM WOMEN 200 TABS",
                        "folder":  "General",
                        "src":  "images/CENTRUM WOMEN 200 TABS.jpeg",
-                       "stock":  2,
+                       "stock":  1,
                        "offerPrice":  300,
                        "stockLinked":  true
                    },
@@ -413,7 +413,7 @@
                        "name":  "CITRATO DE MAGNESIO 500MG  60 CAPS.",
                        "folder":  "General",
                        "src":  "images/CITRATO DE MAGNESIO 500MG  60 CAPS..jpeg",
-                       "stock":  215,
+                       "stock":  213,
                        "offerPrice":  80,
                        "stockLinked":  true
                    },
@@ -477,7 +477,7 @@
                        "name":  "COENZIMA Q10 AMERICANA",
                        "folder":  "General",
                        "src":  "images/COENZIMA Q10 AMERICANA.jpeg",
-                       "stock":  5,
+                       "stock":  4,
                        "offerPrice":  350,
                        "stockLinked":  true
                    },
@@ -589,7 +589,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  393,
+                       "stock":  385,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -629,7 +629,7 @@
                        "name":  "ENZIMAS DE PAPAYA",
                        "folder":  "General",
                        "src":  "images/ENZIMAS DE PAPAYA.png",
-                       "stock":  14,
+                       "stock":  12,
                        "offerPrice":  100,
                        "stockLinked":  true
                    },
@@ -693,7 +693,7 @@
                        "name":  "GINSENG COREANO",
                        "folder":  "General",
                        "src":  "images/GINSENG COREANO.png",
-                       "stock":  15,
+                       "stock":  14,
                        "offerPrice":  110,
                        "stockLinked":  true
                    },
@@ -717,7 +717,7 @@
                        "name":  "GLICINATO DE MAGNESIO",
                        "folder":  "General",
                        "src":  "images/GLICINATO DE MAGNESIO.jpeg",
-                       "stock":  7,
+                       "stock":  6,
                        "offerPrice":  125,
                        "stockLinked":  true
                    },
@@ -925,7 +925,7 @@
                        "name":  "INOSITOL",
                        "folder":  "General",
                        "src":  "images/INOSITOL.jpeg",
-                       "stock":  77,
+                       "stock":  75,
                        "offerPrice":  120,
                        "stockLinked":  true
                    },
@@ -957,7 +957,7 @@
                        "name":  "JABÓN DE ROMERO",
                        "folder":  "General",
                        "src":  "images/JABÓN DE ROMERO.png",
-                       "stock":  0,
+                       "stock":  3,
                        "offerPrice":  50,
                        "stockLinked":  true
                    },
@@ -1077,7 +1077,7 @@
                        "name":  "LINAZA COMPUESTA",
                        "folder":  "General",
                        "src":  "images/LINAZA COMPUESTA.jpeg",
-                       "stock":  15,
+                       "stock":  13,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -1181,7 +1181,7 @@
                        "name":  "MAGNESIO Y POTASIO AMERICANO",
                        "folder":  "General",
                        "src":  "images/MAGNESIO Y POTASIO AMERICANO.jpeg",
-                       "stock":  5,
+                       "stock":  4,
                        "offerPrice":  285,
                        "stockLinked":  true
                    },
@@ -1581,7 +1581,7 @@
                        "name":  "REISHI GANODERMA",
                        "folder":  "General",
                        "src":  "images/REISHI GANODERMA.png",
-                       "stock":  19,
+                       "stock":  18,
                        "offerPrice":  110,
                        "stockLinked":  true
                    },
@@ -1605,7 +1605,7 @@
                        "name":  "RHODIOLA",
                        "folder":  "General",
                        "src":  "images/RHODIOLA.png",
-                       "stock":  11,
+                       "stock":  10,
                        "offerPrice":  80,
                        "stockLinked":  true
                    },
@@ -1637,7 +1637,7 @@
                        "name":  "SERUM DE ARROZ",
                        "folder":  "General",
                        "src":  "images/SERUM DE ARROZ.jpeg",
-                       "stock":  3,
+                       "stock":  2,
                        "offerPrice":  135,
                        "stockLinked":  true
                    },
@@ -2013,7 +2013,7 @@
                        "name":  "ZINC PARA HOMBRES 11 INGREDIENTES",
                        "folder":  "General",
                        "src":  "images/ZINC PARA HOMBRES 11 INGREDIENTES.jpeg",
-                       "stock":  0,
+                       "stock":  1,
                        "offerPrice":  280,
                        "stockLinked":  true
                    },
@@ -2205,7 +2205,7 @@
                        "name":  "CREATINA MICRONIZADA  60 SERVIDAS SIN SABOR OPTIMUM NUTRITION",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA MICRONIZADA  60 SERVIDAS SIN SABOR OPTIMUM NUTRITION.jpeg",
-                       "stock":  5,
+                       "stock":  4,
                        "offerPrice":  290,
                        "stockLinked":  true
                    },
@@ -2245,7 +2245,7 @@
                        "name":  "CREATINA NUTREX 150G  30 SERVIDAS",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA NUTREX 150G  30 SERVIDAS.jpeg",
-                       "stock":  44,
+                       "stock":  42,
                        "offerPrice":  165,
                        "stockLinked":  true
                    },
