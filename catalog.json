@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-17T00:08:50.0516496Z",
+    "generatedAt":  "2026-12-17T00:12:33.0668790Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -938,6 +938,14 @@
                        "stockLinked":  true
                    },
                    {
+                       "name":  "JABÓN DE ROMERO",
+                       "folder":  "General",
+                       "src":  "images/JABÓN DE ROMERO.png",
+                       "stock":  0,
+                       "offerPrice":  50,
+                       "stockLinked":  true
+                   },
+                   {
                        "name":  "JENGIBRE",
                        "folder":  "General",
                        "src":  "images/JENGIBRE.png",
@@ -1447,6 +1455,14 @@
                        "src":  "images/P+ H-D SUP. VAGINALES DE ÁCIDO BÓRICO 600MG  24 UN. WOMEN OWNED.jpeg",
                        "stock":  0,
                        "offerPrice":  320,
+                       "stockLinked":  true
+                   },
+                   {
+                       "name":  "PASIFLORA COMPUESTA",
+                       "folder":  "General",
+                       "src":  "images/PASIFLORA COMPUESTA.jpeg",
+                       "stock":  13,
+                       "offerPrice":  75,
                        "stockLinked":  true
                    },
                    {
@@ -1967,6 +1983,14 @@
                        "src":  "images/ZINC 50MG GNC.jpeg",
                        "stock":  1,
                        "offerPrice":  270,
+                       "stockLinked":  true
+                   },
+                   {
+                       "name":  "ZINC PARA HOMBRES 11 INGREDIENTES",
+                       "folder":  "General",
+                       "src":  "images/ZINC PARA HOMBRES 11 INGREDIENTES.jpeg",
+                       "stock":  0,
+                       "offerPrice":  280,
                        "stockLinked":  true
                    },
                    {
@@ -3407,11 +3431,6 @@
                               "name":  "VITAMINAS PARA NIÑOS GOMITAS",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/VITAMINAS PARA NIÑOS GOMITAS.jpeg"
-                          },
-                          {
-                              "name":  "ZINC PARA HOMBRES 11 INGREDIENTES",
-                              "folder":  "Productos sin existencia",
-                              "src":  "images_sin_existencia/ZINC PARA HOMBRES 11 INGREDIENTES.jpeg"
                           }
                       ]
 }
