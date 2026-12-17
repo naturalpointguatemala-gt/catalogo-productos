@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-17T00:12:33.0668790Z",
+    "generatedAt":  "2026-12-17T00:17:02.2890072Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -826,11 +826,27 @@
                        "stockLinked":  true
                    },
                    {
+                       "name":  "HAIR, SKIN AND NAILS  140 GOMITAS. NATURE´S BOUNTY ROSADO",
+                       "folder":  "General",
+                       "src":  "images/HAIR, SKIN AND NAILS  140 GOMITAS. NATURE´S BOUNTY ROSADO.jpeg",
+                       "stock":  4,
+                       "offerPrice":  225,
+                       "stockLinked":  true
+                   },
+                   {
                        "name":  "HAIR, SKIN AND NAILS  150 SOFTGELS. NATURE´S BOUNTY",
                        "folder":  "General",
                        "src":  "images/HAIR, SKIN AND NAILS  150 SOFTGELS. NATURE´S BOUNTY.jpeg",
                        "stock":  9,
                        "offerPrice":  215,
+                       "stockLinked":  true
+                   },
+                   {
+                       "name":  "HAIR, SKIN AND NAILS  200 GOMITAS. NATURE´S BOUNTY ROSADO",
+                       "folder":  "General",
+                       "src":  "images/HAIR, SKIN AND NAILS  200 GOMITAS. NATURE´S BOUNTY ROSADO.jpeg",
+                       "stock":  1,
+                       "offerPrice":  265,
                        "stockLinked":  true
                    },
                    {
