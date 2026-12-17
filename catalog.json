@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-17T21:33:30.7617131Z",
+    "generatedAt":  "2026-12-17T21:48:48.8448230Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -325,7 +325,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  65,
+                       "stock":  64,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -589,7 +589,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  380,
+                       "stock":  379,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -2637,7 +2637,7 @@
                        "name":  "PROTEIN PHORM 28 SERVIDAS SABOR MILKSHAKE",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/PROTEIN PHORM 28 SERVIDAS SABOR MILKSHAKE.jpeg",
-                       "stock":  9,
+                       "stock":  8,
                        "offerPrice":  465,
                        "stockLinked":  true
                    },
