@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-18T20:08:37.7668538Z",
+    "generatedAt":  "2026-12-18T20:16:44.3753410Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -2253,7 +2253,7 @@
                        "name":  "CREATINA NUTREX 150G  30 SERVIDAS",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA NUTREX 150G  30 SERVIDAS.jpeg",
-                       "stock":  42,
+                       "stock":  40,
                        "offerPrice":  165,
                        "stockLinked":  true
                    },
@@ -2263,14 +2263,6 @@
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA NUTREX 1KG  200 SERVIDAS.jpeg",
                        "stock":  10,
                        "offerPrice":  415,
-                       "stockLinked":  true
-                   },
-                   {
-                       "name":  "CREATINA NUTREX 300  60 SERVIDAS",
-                       "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
-                       "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA NUTREX 300  60 SERVIDAS.jpeg",
-                       "stock":  1,
-                       "offerPrice":  275,
                        "stockLinked":  true
                    },
                    {
@@ -2868,6 +2860,11 @@
                               "name":  "CREATINA GAT 1KG",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/CREATINA GAT 1KG.jpeg"
+                          },
+                          {
+                              "name":  "CREATINA NUTREX 300  60 SERVIDAS",
+                              "folder":  "Productos sin existencia",
+                              "src":  "images_sin_existencia/CREATINA NUTREX 300  60 SERVIDAS.jpeg"
                           },
                           {
                               "name":  "CREATINA PARA MUJER PINK LEMONADE",
