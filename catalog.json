@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-18T18:00:50.5862693Z",
+    "generatedAt":  "2026-12-18T18:04:49.1032494Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -189,7 +189,7 @@
                        "name":  "ASHWAGANDHA",
                        "folder":  "General",
                        "src":  "images/ASHWAGANDHA.jpeg",
-                       "stock":  52,
+                       "stock":  85,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -325,7 +325,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  26,
+                       "stock":  84,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -589,7 +589,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  367,
+                       "stock":  366,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -613,7 +613,7 @@
                        "name":  "DRENAJE LINFÁTICO  90 CAPS NATURAL POINT",
                        "folder":  "General",
                        "src":  "images/DRENAJE LINFÁTICO  90 CAPS NATURAL POINT.jpeg",
-                       "stock":  1,
+                       "stock":  8,
                        "offerPrice":  135,
                        "stockLinked":  true
                    },
