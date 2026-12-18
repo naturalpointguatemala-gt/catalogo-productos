@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-18T23:13:50.1370804Z",
+    "generatedAt":  "2026-12-18T23:28:41.6713781Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -93,7 +93,7 @@
                        "name":  "AGUTROLT COLITIS  60 CAPS. NATURALELI",
                        "folder":  "General",
                        "src":  "images/AGUTROLT COLITIS  60 CAPS. NATURALELI.jpeg",
-                       "stock":  5,
+                       "stock":  4,
                        "offerPrice":  210,
                        "stockLinked":  true
                    },
@@ -1669,7 +1669,7 @@
                        "name":  "SHILAJIT ULTRA COMPLEX NP",
                        "folder":  "General",
                        "src":  "images/SHILAJIT ULTRA COMPLEX NP.jpeg",
-                       "stock":  21,
+                       "stock":  22,
                        "offerPrice":  165,
                        "stockLinked":  true
                    },
@@ -1701,7 +1701,7 @@
                        "name":  "TESTOSTERONA BOOSTER",
                        "folder":  "General",
                        "src":  "images/TESTOSTERONA BOOSTER.jpeg",
-                       "stock":  1,
+                       "stock":  9,
                        "offerPrice":  330,
                        "stockLinked":  true
                    },
