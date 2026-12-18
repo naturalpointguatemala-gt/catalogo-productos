@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-18T23:33:50.2525195Z",
+    "generatedAt":  "2026-12-18T23:37:03.1573357Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -1333,7 +1333,7 @@
                        "name":  "NOPAL",
                        "folder":  "General",
                        "src":  "images/NOPAL.png",
-                       "stock":  9,
+                       "stock":  7,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
