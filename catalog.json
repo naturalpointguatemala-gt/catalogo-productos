@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-18T18:51:41.4472839Z",
+    "generatedAt":  "2026-12-18T19:21:25.9441243Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -53,7 +53,7 @@
                        "name":  "ACIDO HIALURONICO",
                        "folder":  "General",
                        "src":  "images/ACIDO HIALURONICO.jpeg",
-                       "stock":  6,
+                       "stock":  5,
                        "offerPrice":  230,
                        "stockLinked":  true
                    },
