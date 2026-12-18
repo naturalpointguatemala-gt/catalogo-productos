@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-18T23:53:25.1635223Z",
+    "generatedAt":  "2026-12-18T23:59:30.0036474Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -325,7 +325,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  68,
+                       "stock":  67,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -2253,7 +2253,7 @@
                        "name":  "CREATINA NUTREX 150G  30 SERVIDAS",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA NUTREX 150G  30 SERVIDAS.jpeg",
-                       "stock":  40,
+                       "stock":  38,
                        "offerPrice":  165,
                        "stockLinked":  true
                    },
