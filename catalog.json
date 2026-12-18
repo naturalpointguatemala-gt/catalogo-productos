@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-18T18:22:21.2843205Z",
+    "generatedAt":  "2026-12-18T18:28:39.1424797Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -325,7 +325,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  83,
+                       "stock":  82,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -589,7 +589,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  366,
+                       "stock":  365,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -1661,7 +1661,7 @@
                        "name":  "SHILAJIT EXTRA FUERTE  90 CAPS UHECO",
                        "folder":  "General",
                        "src":  "images/SHILAJIT EXTRA FUERTE  90 CAPS UHECO.jpeg",
-                       "stock":  20,
+                       "stock":  19,
                        "offerPrice":  330,
                        "stockLinked":  true
                    },
