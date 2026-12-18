@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-18T21:25:15.7158990Z",
+    "generatedAt":  "2026-12-18T21:38:27.5587200Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -229,7 +229,7 @@
                        "name":  "BERBERINA",
                        "folder":  "General",
                        "src":  "images/BERBERINA.jpeg",
-                       "stock":  48,
+                       "stock":  47,
                        "offerPrice":  135,
                        "stockLinked":  true
                    },
