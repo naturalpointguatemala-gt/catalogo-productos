@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-19T16:23:56.6720922Z",
+    "generatedAt":  "2026-12-19T16:25:19.6263245Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -669,7 +669,7 @@
                        "name":  "FENOGRECO",
                        "folder":  "General",
                        "src":  "images/FENOGRECO.png",
-                       "stock":  15,
+                       "stock":  13,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
