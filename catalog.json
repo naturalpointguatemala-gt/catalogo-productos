@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-19T17:34:53.2831934Z",
+    "generatedAt":  "2026-12-19T17:36:57.1754340Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -1333,9 +1333,9 @@
                        "name":  "NAD +  120 CAPS DOCTOR RECIPES",
                        "folder":  "General",
                        "src":  "images/NAD +  120 CAPS DOCTOR RECIPES.jpeg",
-                       "stock":  null,
-                       "offerPrice":  null,
-                       "stockLinked":  false
+                       "stock":  2,
+                       "offerPrice":  235,
+                       "stockLinked":  true
                    },
                    {
                        "name":  "NIACIN VITAMINA B3 NUTRICOST",
@@ -1445,9 +1445,9 @@
                        "name":  "OMEGA 369  90 CAPS LIMÓN NATURES WAY",
                        "folder":  "General",
                        "src":  "images/OMEGA 369  90 CAPS LIMÓN NATURES WAY.jpeg",
-                       "stock":  null,
-                       "offerPrice":  null,
-                       "stockLinked":  false
+                       "stock":  2,
+                       "offerPrice":  335,
+                       "stockLinked":  true
                    },
                    {
                        "name":  "ONE A DAY MENS 200 TABS",
