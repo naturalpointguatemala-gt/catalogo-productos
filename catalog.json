@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-19T18:14:46.0175827Z",
+    "generatedAt":  "2026-12-19T18:21:21.0677251Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -133,7 +133,7 @@
                        "name":  "ALOE VERA",
                        "folder":  "General",
                        "src":  "images/ALOE VERA.jpeg",
-                       "stock":  3,
+                       "stock":  2,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -269,7 +269,7 @@
                        "name":  "CALLO DERMA COMBO",
                        "folder":  "General",
                        "src":  "images/CALLO DERMA COMBO.png",
-                       "stock":  -1499,
+                       "stock":  -1500,
                        "offerPrice":  0,
                        "stockLinked":  true
                    },
@@ -317,7 +317,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  112,
+                       "stock":  111,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
