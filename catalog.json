@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-19T19:20:32.0793224Z",
+    "generatedAt":  "2026-12-19T19:24:01.3324059Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -399,6 +399,14 @@
                        "src":  "images/CENTRUM WOMEN 200 TABS.jpeg",
                        "stock":  1,
                        "offerPrice":  300,
+                       "stockLinked":  true
+                   },
+                   {
+                       "name":  "CENTRUM WOMEN MULTIVITAMÍNICO  120 TABS",
+                       "folder":  "General",
+                       "src":  "images/CENTRUM WOMEN MULTIVITAMÍNICO  120 TABS.jpeg",
+                       "stock":  2,
+                       "offerPrice":  250,
                        "stockLinked":  true
                    },
                    {
@@ -2822,11 +2830,6 @@
                               "name":  "CENTRUM WOMEN 170 GOMITAS",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/CENTRUM WOMEN 170 GOMITAS.jpeg"
-                          },
-                          {
-                              "name":  "CENTRUM WOMEN MULTIVITAMÍNICO  120 TABS",
-                              "folder":  "Productos sin existencia",
-                              "src":  "images_sin_existencia/CENTRUM WOMEN MULTIVITAMÍNICO  120 TABS.jpeg"
                           },
                           {
                               "name":  "CENTRUM WOMEN X 65 TABLETAS",
