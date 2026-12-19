@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-19T17:31:24.4497962Z",
+    "generatedAt":  "2026-12-19T17:34:53.2831934Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -341,9 +341,9 @@
                        "name":  "CENTRUM KIDS   150 GOMITAS",
                        "folder":  "General",
                        "src":  "images/CENTRUM KIDS   150 GOMITAS.jpeg",
-                       "stock":  null,
-                       "offerPrice":  null,
-                       "stockLinked":  false
+                       "stock":  5,
+                       "offerPrice":  300,
+                       "stockLinked":  true
                    },
                    {
                        "name":  "CENTRUM MEN + 50",
@@ -685,9 +685,9 @@
                        "name":  "FENOGRECO EXTRACTO 2000MG 60 CAPS.",
                        "folder":  "General",
                        "src":  "images/FENOGRECO EXTRACTO 2000MG 60 CAPS..jpeg",
-                       "stock":  null,
-                       "offerPrice":  null,
-                       "stockLinked":  false
+                       "stock":  13,
+                       "offerPrice":  75,
+                       "stockLinked":  true
                    },
                    {
                        "name":  "FIBRA",
@@ -941,7 +941,7 @@
                        "name":  "INOSITOL",
                        "folder":  "General",
                        "src":  "images/INOSITOL.jpeg",
-                       "stock":  68,
+                       "stock":  58,
                        "offerPrice":  120,
                        "stockLinked":  true
                    },
@@ -1517,9 +1517,9 @@
                        "name":  "PASIFLORA COMPUESTA 3,750MG  60 CAPS.",
                        "folder":  "General",
                        "src":  "images/PASIFLORA COMPUESTA 3,750MG  60 CAPS..jpeg",
-                       "stock":  null,
-                       "offerPrice":  null,
-                       "stockLinked":  false
+                       "stock":  11,
+                       "offerPrice":  75,
+                       "stockLinked":  true
                    },
                    {
                        "name":  "PASTILLERO",
@@ -1653,9 +1653,9 @@
                        "name":  "SELENIO 200MCG.  60 TABS.",
                        "folder":  "General",
                        "src":  "images/SELENIO 200MCG.  60 TABS..jpeg",
-                       "stock":  null,
-                       "offerPrice":  null,
-                       "stockLinked":  false
+                       "stock":  9,
+                       "offerPrice":  110,
+                       "stockLinked":  true
                    },
                    {
                        "name":  "SERENIREST",
