@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-19T17:05:44.0034863Z",
+    "generatedAt":  "2026-12-19T17:08:55.7119169Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -682,6 +682,14 @@
                        "stockLinked":  true
                    },
                    {
+                       "name":  "FENOGRECO EXTRACTO 2000MG 60 CAPS.",
+                       "folder":  "General",
+                       "src":  "images/FENOGRECO EXTRACTO 2000MG 60 CAPS..jpeg",
+                       "stock":  null,
+                       "offerPrice":  null,
+                       "stockLinked":  false
+                   },
+                   {
                        "name":  "FIBRA",
                        "folder":  "General",
                        "src":  "images/FIBRA.jpeg",
@@ -1330,6 +1338,14 @@
                        "stockLinked":  true
                    },
                    {
+                       "name":  "NAD +  120 CAPS DOCTOR RECIPES",
+                       "folder":  "General",
+                       "src":  "images/NAD +  120 CAPS DOCTOR RECIPES.jpeg",
+                       "stock":  null,
+                       "offerPrice":  null,
+                       "stockLinked":  false
+                   },
+                   {
                        "name":  "NIACIN VITAMINA B3 NUTRICOST",
                        "folder":  "General",
                        "src":  "images/NIACIN VITAMINA B3 NUTRICOST.jpeg",
@@ -1434,6 +1450,14 @@
                        "stockLinked":  true
                    },
                    {
+                       "name":  "OMEGA 369  90 CAPS LIMÓN NATURES WAY",
+                       "folder":  "General",
+                       "src":  "images/OMEGA 369  90 CAPS LIMÓN NATURES WAY.jpeg",
+                       "stock":  null,
+                       "offerPrice":  null,
+                       "stockLinked":  false
+                   },
+                   {
                        "name":  "ONE A DAY MENS 200 TABS",
                        "folder":  "General",
                        "src":  "images/ONE A DAY MENS 200 TABS.jpeg",
@@ -1498,12 +1522,12 @@
                        "stockLinked":  true
                    },
                    {
-                       "name":  "PASIFLORA COMPUESTA",
+                       "name":  "PASIFLORA COMPUESTA 3,750MG  60 CAPS.",
                        "folder":  "General",
-                       "src":  "images/PASIFLORA COMPUESTA.jpeg",
-                       "stock":  11,
-                       "offerPrice":  75,
-                       "stockLinked":  true
+                       "src":  "images/PASIFLORA COMPUESTA 3,750MG  60 CAPS..jpeg",
+                       "stock":  null,
+                       "offerPrice":  null,
+                       "stockLinked":  false
                    },
                    {
                        "name":  "PASTILLERO",
