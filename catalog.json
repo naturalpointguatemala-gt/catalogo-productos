@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-19T16:45:22.2630144Z",
+    "generatedAt":  "2026-12-19T16:48:50.0454072Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -541,7 +541,7 @@
                        "name":  "COMPLEJO B NATURE MADE  140 TABS. AMERICANO",
                        "folder":  "General",
                        "src":  "images/COMPLEJO B NATURE MADE  140 TABS. AMERICANO.jpeg",
-                       "stock":  2,
+                       "stock":  1,
                        "offerPrice":  210,
                        "stockLinked":  true
                    },
@@ -621,7 +621,7 @@
                        "name":  "DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL",
                        "folder":  "General",
                        "src":  "images/DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL.jpeg",
-                       "stock":  37,
+                       "stock":  36,
                        "offerPrice":  265,
                        "stockLinked":  true
                    },
@@ -693,7 +693,7 @@
                        "name":  "GINKGO BILOBA",
                        "folder":  "General",
                        "src":  "images/GINKGO BILOBA.png",
-                       "stock":  33,
+                       "stock":  31,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -1286,7 +1286,7 @@
                        "folder":  "General",
                        "src":  "images/MULTICOLÁGENO PÉPTIDOS POLVO  1LB MCLOVEFY.jpeg",
                        "stock":  5,
-                       "offerPrice":  310,
+                       "offerPrice":  300,
                        "stockLinked":  true
                    },
                    {
@@ -1493,7 +1493,7 @@
                        "name":  "PASIFLORA COMPUESTA",
                        "folder":  "General",
                        "src":  "images/PASIFLORA COMPUESTA.jpeg",
-                       "stock":  13,
+                       "stock":  11,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
