@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-19T18:11:47.5499057Z",
+    "generatedAt":  "2026-12-19T18:14:46.0175827Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -61,7 +61,7 @@
                        "name":  "AGUAJE BBP  60 GOMITAS PARAÍSO NATURAL",
                        "folder":  "General",
                        "src":  "images/AGUAJE BBP  60 GOMITAS PARAÍSO NATURAL.jpeg",
-                       "stock":  69,
+                       "stock":  66,
                        "offerPrice":  195,
                        "stockLinked":  true
                    },
@@ -1781,7 +1781,7 @@
                        "name":  "URO PROBIÓTICOS VAGINALES  60 CAPS.",
                        "folder":  "General",
                        "src":  "images/URO PROBIÓTICOS VAGINALES  60 CAPS..jpeg",
-                       "stock":  8,
+                       "stock":  7,
                        "offerPrice":  360,
                        "stockLinked":  true
                    },
