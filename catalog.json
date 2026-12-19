@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-19T17:00:57.0934949Z",
+    "generatedAt":  "2026-12-19T17:05:44.0034863Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -71,14 +71,6 @@
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
                        "stock":  45,
                        "offerPrice":  160,
-                       "stockLinked":  true
-                   },
-                   {
-                       "name":  "AGUAJE GOMITAS BBP 130 GOMITAS PARAÍSO NATURAL",
-                       "folder":  "General",
-                       "src":  "images/AGUAJE GOMITAS BBP 130 GOMITAS PARAÍSO NATURAL.jpeg",
-                       "stock":  3,
-                       "offerPrice":  280,
                        "stockLinked":  true
                    },
                    {
@@ -346,6 +338,14 @@
                        "stockLinked":  true
                    },
                    {
+                       "name":  "CENTRUM KIDS   150 GOMITAS",
+                       "folder":  "General",
+                       "src":  "images/CENTRUM KIDS   150 GOMITAS.jpeg",
+                       "stock":  null,
+                       "offerPrice":  null,
+                       "stockLinked":  false
+                   },
+                   {
                        "name":  "CENTRUM MEN + 50",
                        "folder":  "General",
                        "src":  "images/CENTRUM MEN + 50.jpeg",
@@ -522,6 +522,22 @@
                        "stockLinked":  true
                    },
                    {
+                       "name":  "COLÁGENO PEPTIDOS  1LB VITAWEL",
+                       "folder":  "General",
+                       "src":  "images/COLÁGENO PEPTIDOS  1LB VITAWEL.jpeg",
+                       "stock":  10,
+                       "offerPrice":  300,
+                       "stockLinked":  true
+                   },
+                   {
+                       "name":  "COLÁGENO PEPTIDOS  30 SOBRES GDME NUTRI",
+                       "folder":  "General",
+                       "src":  "images/COLÁGENO PEPTIDOS  30 SOBRES GDME NUTRI.jpeg",
+                       "stock":  null,
+                       "offerPrice":  null,
+                       "stockLinked":  false
+                   },
+                   {
                        "name":  "COMPLEJO B 8 EN 1 20,000MCG GOTAS  60ML LENM",
                        "folder":  "General",
                        "src":  "images/COMPLEJO B 8 EN 1 20,000MCG GOTAS  60ML LENM.jpeg",
@@ -663,14 +679,6 @@
                        "src":  "images/EXFOLIANTE DR MELAXIN  200ML.jpeg",
                        "stock":  4,
                        "offerPrice":  360,
-                       "stockLinked":  true
-                   },
-                   {
-                       "name":  "FENOGRECO",
-                       "folder":  "General",
-                       "src":  "images/FENOGRECO.png",
-                       "stock":  13,
-                       "offerPrice":  75,
                        "stockLinked":  true
                    },
                    {
@@ -2742,6 +2750,11 @@
                               "src":  "images_sin_existencia/AGUAJE AMERICANO.png"
                           },
                           {
+                              "name":  "AGUAJE GOMITAS BBP 130 GOMITAS PARAÍSO NATURAL",
+                              "folder":  "Productos sin existencia",
+                              "src":  "images_sin_existencia/AGUAJE GOMITAS BBP 130 GOMITAS PARAÍSO NATURAL.jpeg"
+                          },
+                          {
                               "name":  "AMINOÁCIDOS BPI SABOR GOMITAS",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/AMINOÁCIDOS BPI SABOR GOMITAS.jpeg"
@@ -2820,11 +2833,6 @@
                               "name":  "COENZIMA Q10 SUERO FACIAL",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/COENZIMA Q10 SUERO FACIAL.jpeg"
-                          },
-                          {
-                              "name":  "COLÁGENO PEPTIDOS  1LB VITAWEL",
-                              "folder":  "Productos sin existencia",
-                              "src":  "images_sin_existencia/COLÁGENO PEPTIDOS  1LB VITAWEL.jpeg"
                           },
                           {
                               "name":  "CRAETINA PARA MUJER DURAZNO MANGO",
