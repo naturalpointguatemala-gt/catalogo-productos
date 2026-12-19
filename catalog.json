@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-19T17:57:19.1785658Z",
+    "generatedAt":  "2026-12-19T18:03:37.9585616Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -317,7 +317,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  114,
+                       "stock":  113,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -335,6 +335,14 @@
                        "src":  "images/CASTAÑA DE INDIAS.png",
                        "stock":  25,
                        "offerPrice":  75,
+                       "stockLinked":  true
+                   },
+                   {
+                       "name":  "CENTRUM ADULTOS  200 TABS.",
+                       "folder":  "General",
+                       "src":  "images/CENTRUM ADULTOS  200 TABS..jpeg",
+                       "stock":  3,
+                       "offerPrice":  240,
                        "stockLinked":  true
                    },
                    {
@@ -1335,6 +1343,14 @@
                        "src":  "images/NAD +  120 CAPS DOCTOR RECIPES.jpeg",
                        "stock":  2,
                        "offerPrice":  235,
+                       "stockLinked":  true
+                   },
+                   {
+                       "name":  "NAD LIPOSOMAL  60 SOFTGELS.",
+                       "folder":  "General",
+                       "src":  "images/NAD LIPOSOMAL  60 SOFTGELS..jpeg",
+                       "stock":  6,
+                       "offerPrice":  315,
                        "stockLinked":  true
                    },
                    {
@@ -2370,14 +2386,6 @@
                        "stockLinked":  true
                    },
                    {
-                       "name":  "GANADORA DE PESO SERIOUS MASS  16 SERVIDAS 12LB SABOR CHOCOLATE OPTIMUM NUTRITION",
-                       "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
-                       "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/GANADORA DE PESO SERIOUS MASS  16 SERVIDAS 12LB SABOR CHOCOLATE OPTIMUM NUTRITION.jpeg",
-                       "stock":  0,
-                       "offerPrice":  815,
-                       "stockLinked":  true
-                   },
-                   {
                        "name":  "GANADORA DE PESO SERIOUS MASS  16 SERVIDAS 12LB SABOR VAINILLA OPTIMUM NUTRITION",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/GANADORA DE PESO SERIOUS MASS  16 SERVIDAS 12LB SABOR VAINILLA OPTIMUM NUTRITION.jpeg",
@@ -2939,6 +2947,11 @@
                               "name":  "GANADORA DE MASA OPTIMUM NUTRITION 12 LIBRAS FRESA",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/GANADORA DE MASA OPTIMUM NUTRITION 12 LIBRAS FRESA.jpeg"
+                          },
+                          {
+                              "name":  "GANADORA DE PESO SERIOUS MASS  16 SERVIDAS 12LB SABOR CHOCOLATE OPTIMUM NUTRITION",
+                              "folder":  "Productos sin existencia",
+                              "src":  "images_sin_existencia/GANADORA DE PESO SERIOUS MASS  16 SERVIDAS 12LB SABOR CHOCOLATE OPTIMUM NUTRITION.jpeg"
                           },
                           {
                               "name":  "GLICEROL LÍQUIDO PIÑA COLADA",
