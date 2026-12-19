@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-19T17:36:57.1754340Z",
+    "generatedAt":  "2026-12-19T17:41:12.6711455Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -533,9 +533,9 @@
                        "name":  "COLÁGENO PEPTIDOS  30 SOBRES GDME NUTRI",
                        "folder":  "General",
                        "src":  "images/COLÁGENO PEPTIDOS  30 SOBRES GDME NUTRI.jpeg",
-                       "stock":  null,
-                       "offerPrice":  null,
-                       "stockLinked":  false
+                       "stock":  3,
+                       "offerPrice":  230,
+                       "stockLinked":  true
                    },
                    {
                        "name":  "COMPLEJO B 8 EN 1 20,000MCG GOTAS  60ML LENM",
