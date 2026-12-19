@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-19T16:51:53.5760080Z",
+    "generatedAt":  "2026-12-19T16:55:07.3389489Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -1877,7 +1877,7 @@
                        "name":  "VITAMINA C",
                        "folder":  "General",
                        "src":  "images/VITAMINA C.jpeg",
-                       "stock":  26,
+                       "stock":  25,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -1893,7 +1893,7 @@
                        "name":  "VITAMINA E 1000 UI",
                        "folder":  "General",
                        "src":  "images/VITAMINA E 1000 UI.png",
-                       "stock":  12,
+                       "stock":  11,
                        "offerPrice":  180,
                        "stockLinked":  true
                    },
@@ -3050,11 +3050,6 @@
                               "name":  "MUTANT MASS 15 LB COOKIES",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/MUTANT MASS 15 LB COOKIES.png"
-                          },
-                          {
-                              "name":  "NAD LIPOSOMAL  60 SOFTGELS.",
-                              "folder":  "Productos sin existencia",
-                              "src":  "images_sin_existencia/NAD LIPOSOMAL  60 SOFTGELS..jpeg"
                           },
                           {
                               "name":  "NAD LIPOSOMAL ZENUP",
