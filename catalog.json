@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-19T00:24:30.4687963Z",
+    "generatedAt":  "2026-12-19T15:30:25.4031731Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -325,7 +325,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  67,
+                       "stock":  60,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -2349,7 +2349,7 @@
                        "name":  "GANADORA DE PESO SERIOUS MASS  16 SERVIDAS 12LB SABOR CHOCOLATE OPTIMUM NUTRITION",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/GANADORA DE PESO SERIOUS MASS  16 SERVIDAS 12LB SABOR CHOCOLATE OPTIMUM NUTRITION.jpeg",
-                       "stock":  1,
+                       "stock":  0,
                        "offerPrice":  815,
                        "stockLinked":  true
                    },
