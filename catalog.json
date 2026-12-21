@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-21T19:22:05.2110006Z",
+    "generatedAt":  "2026-12-21T19:25:17.0796199Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -759,6 +759,14 @@
                        "src":  "images/GLICINATO DE MAGNESIO 200MG  60 GOMITAS GOLÍ.jpeg",
                        "stock":  2,
                        "offerPrice":  265,
+                       "stockLinked":  true
+                   },
+                   {
+                       "name":  "GLICINATO DE MAGNESIO",
+                       "folder":  "General",
+                       "src":  "images/GLICINATO DE MAGNESIO.jpeg",
+                       "stock":  13,
+                       "offerPrice":  125,
                        "stockLinked":  true
                    },
                    {
@@ -2978,11 +2986,6 @@
                               "name":  "GLICEROL LÍQUIDO SIN SABOR",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/GLICEROL LÍQUIDO SIN SABOR.png"
-                          },
-                          {
-                              "name":  "GLICINATO DE MAGNESIO",
-                              "folder":  "Productos sin existencia",
-                              "src":  "images_sin_existencia/GLICINATO DE MAGNESIO.jpeg"
                           },
                           {
                               "name":  "GLUCOSAMINA CONDROITINA MSM Y VITAMINA D3 PURITANS PRIDE",
