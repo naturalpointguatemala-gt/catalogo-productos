@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-21T19:05:11.5363959Z",
+    "generatedAt":  "2026-12-21T19:09:24.0251647Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -317,7 +317,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  74,
+                       "stock":  73,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -629,7 +629,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  345,
+                       "stock":  344,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -1197,7 +1197,7 @@
                        "name":  "MAGNESIO COMPLEX 10 EN 1  120 CAPS. VITALIBRE",
                        "folder":  "General",
                        "src":  "images/MAGNESIO COMPLEX 10 EN 1  120 CAPS. VITALIBRE.jpeg",
-                       "stock":  41,
+                       "stock":  40,
                        "offerPrice":  240,
                        "stockLinked":  true
                    },
