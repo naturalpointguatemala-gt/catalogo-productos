@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-21T18:12:18.9232028Z",
+    "generatedAt":  "2026-12-21T18:18:02.4227515Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -221,7 +221,7 @@
                        "name":  "BERBERINA",
                        "folder":  "General",
                        "src":  "images/BERBERINA.jpeg",
-                       "stock":  46,
+                       "stock":  45,
                        "offerPrice":  135,
                        "stockLinked":  true
                    },
@@ -317,7 +317,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  84,
+                       "stock":  79,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -645,7 +645,7 @@
                        "name":  "DIENTE DE LEÓN",
                        "folder":  "General",
                        "src":  "images/DIENTE DE LEÓN.jpeg",
-                       "stock":  130,
+                       "stock":  129,
                        "offerPrice":  105,
                        "stockLinked":  true
                    },
