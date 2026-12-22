@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-22T21:53:55.8159409Z",
+    "generatedAt":  "2026-12-22T21:58:28.3268013Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -453,7 +453,7 @@
                        "name":  "CITRATO DE POTASIO",
                        "folder":  "General",
                        "src":  "images/CITRATO DE POTASIO.png",
-                       "stock":  202,
+                       "stock":  201,
                        "offerPrice":  100,
                        "stockLinked":  true
                    },
@@ -525,7 +525,7 @@
                        "name":  "COLA DE CABALLO",
                        "folder":  "General",
                        "src":  "images/COLA DE CABALLO.png",
-                       "stock":  3,
+                       "stock":  1,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -1845,7 +1845,7 @@
                        "name":  "VINAGRE DE MANZANA 500MG  90 CAPS.",
                        "folder":  "General",
                        "src":  "images/VINAGRE DE MANZANA 500MG  90 CAPS..jpg",
-                       "stock":  17,
+                       "stock":  15,
                        "offerPrice":  100,
                        "stockLinked":  true
                    },
