@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-22T19:01:32.2022012Z",
+    "generatedAt":  "2026-12-22T19:12:01.2433119Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -69,7 +69,7 @@
                        "name":  "AGUAJE COMPUESTO",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
-                       "stock":  92,
+                       "stock":  91,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -661,7 +661,7 @@
                        "name":  "DRENAJE LINFÁTICO  90 CAPS NATURAL POINT",
                        "folder":  "General",
                        "src":  "images/DRENAJE LINFÁTICO  90 CAPS NATURAL POINT.jpeg",
-                       "stock":  6,
+                       "stock":  4,
                        "offerPrice":  135,
                        "stockLinked":  true
                    },
@@ -669,7 +669,7 @@
                        "name":  "DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL",
                        "folder":  "General",
                        "src":  "images/DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL.jpeg",
-                       "stock":  20,
+                       "stock":  19,
                        "offerPrice":  265,
                        "stockLinked":  true
                    },
