@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-22T22:49:25.1901021Z",
+    "generatedAt":  "2026-12-22T22:53:37.0154243Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -69,7 +69,7 @@
                        "name":  "AGUAJE COMPUESTO",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
-                       "stock":  86,
+                       "stock":  87,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -453,7 +453,7 @@
                        "name":  "CITRATO DE POTASIO",
                        "folder":  "General",
                        "src":  "images/CITRATO DE POTASIO.png",
-                       "stock":  201,
+                       "stock":  200,
                        "offerPrice":  100,
                        "stockLinked":  true
                    },
@@ -637,7 +637,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  330,
+                       "stock":  326,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
