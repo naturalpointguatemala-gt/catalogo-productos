@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-22T18:44:52.4249026Z",
+    "generatedAt":  "2026-12-22T18:50:23.5773435Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -61,7 +61,7 @@
                        "name":  "AGUAJE BBP  60 GOMITAS PARAÍSO NATURAL",
                        "folder":  "General",
                        "src":  "images/AGUAJE BBP  60 GOMITAS PARAÍSO NATURAL.jpeg",
-                       "stock":  60,
+                       "stock":  59,
                        "offerPrice":  195,
                        "stockLinked":  true
                    },
