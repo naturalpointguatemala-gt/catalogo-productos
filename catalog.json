@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-22T23:20:24.8113093Z",
+    "generatedAt":  "2026-12-22T23:57:30.4535822Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -325,7 +325,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  106,
+                       "stock":  104,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -637,7 +637,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  326,
+                       "stock":  325,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -2626,14 +2626,6 @@
                        "stockLinked":  true
                    },
                    {
-                       "name":  "PRE-ENTRENO RAW BUM ESSENTIALS 30 SERVIDAS CHAMPION MENTALITY CITRUS SLUSH",
-                       "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
-                       "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/PRE-ENTRENO RAW BUM ESSENTIALS 30 SERVIDAS CHAMPION MENTALITY CITRUS SLUSH.jpeg",
-                       "stock":  0,
-                       "offerPrice":  335,
-                       "stockLinked":  true
-                   },
-                   {
                        "name":  "PRE-ENTRENO RAW BUM ESSENTIALS 30 SERVIDAS CITRUS GRAPEFRUIT",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/PRE-ENTRENO RAW BUM ESSENTIALS 30 SERVIDAS CITRUS GRAPEFRUIT.jpeg",
@@ -3187,6 +3179,11 @@
                               "name":  "PRE-ENTRENO RAW BUM ESSENTIALS 30 SERVIDAS BLUE RASPBERRY",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/PRE-ENTRENO RAW BUM ESSENTIALS 30 SERVIDAS BLUE RASPBERRY.jpeg"
+                          },
+                          {
+                              "name":  "PRE-ENTRENO RAW BUM ESSENTIALS 30 SERVIDAS CHAMPION MENTALITY CITRUS SLUSH",
+                              "folder":  "Productos sin existencia",
+                              "src":  "images_sin_existencia/PRE-ENTRENO RAW BUM ESSENTIALS 30 SERVIDAS CHAMPION MENTALITY CITRUS SLUSH.jpeg"
                           },
                           {
                               "name":  "PRE-ENTRENO RAW BUM ESSENTIALS 30 SERVIDAS MANGO CHAMOY",
