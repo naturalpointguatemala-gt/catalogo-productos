@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-22T21:27:41.2190690Z",
+    "generatedAt":  "2026-12-22T21:33:56.5644690Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -69,7 +69,7 @@
                        "name":  "AGUAJE COMPUESTO",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
-                       "stock":  88,
+                       "stock":  87,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -325,7 +325,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  111,
+                       "stock":  110,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
