@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-22T19:44:56.9549055Z",
+    "generatedAt":  "2026-12-22T20:16:12.3841956Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -773,7 +773,7 @@
                        "name":  "GLICINATO DE MAGNESIO",
                        "folder":  "General",
                        "src":  "images/GLICINATO DE MAGNESIO.jpeg",
-                       "stock":  13,
+                       "stock":  9,
                        "offerPrice":  125,
                        "stockLinked":  true
                    },
@@ -2325,7 +2325,7 @@
                        "name":  "CREATINA NUTREX 150G  30 SERVIDAS",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA NUTREX 150G  30 SERVIDAS.jpeg",
-                       "stock":  32,
+                       "stock":  30,
                        "offerPrice":  165,
                        "stockLinked":  true
                    },
