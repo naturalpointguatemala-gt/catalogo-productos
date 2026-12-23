@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-23T00:07:26.9406723Z",
+    "generatedAt":  "2026-12-23T00:10:39.3912008Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -1661,7 +1661,7 @@
                        "name":  "REISHI GANODERMA",
                        "folder":  "General",
                        "src":  "images/REISHI GANODERMA.png",
-                       "stock":  18,
+                       "stock":  17,
                        "offerPrice":  110,
                        "stockLinked":  true
                    },
@@ -1685,7 +1685,7 @@
                        "name":  "RHODIOLA",
                        "folder":  "General",
                        "src":  "images/RHODIOLA.png",
-                       "stock":  10,
+                       "stock":  9,
                        "offerPrice":  80,
                        "stockLinked":  true
                    },
@@ -2229,7 +2229,7 @@
                        "name":  "CREATINA DRAGON PHARMA  30 SERVIDAS",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA DRAGON PHARMA  30 SERVIDAS.jpeg",
-                       "stock":  59,
+                       "stock":  58,
                        "offerPrice":  235,
                        "stockLinked":  true
                    },
