@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-23T17:01:32.6255665Z",
+    "generatedAt":  "2026-12-23T17:09:53.6147295Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -325,7 +325,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  135,
+                       "stock":  134,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -583,14 +583,6 @@
                        "src":  "images/COMPLEJO B COMPLEX 462MG  120 CAPS. NUTRICOST.jpeg",
                        "stock":  10,
                        "offerPrice":  280,
-                       "stockLinked":  true
-                   },
-                   {
-                       "name":  "COMPLEJO B NATURE MADE  140 TABS. AMERICANO",
-                       "folder":  "General",
-                       "src":  "images/COMPLEJO B NATURE MADE  140 TABS. AMERICANO.jpeg",
-                       "stock":  0,
-                       "offerPrice":  210,
                        "stockLinked":  true
                    },
                    {
@@ -2874,6 +2866,11 @@
                               "name":  "COENZIMA Q10 SUERO FACIAL",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/COENZIMA Q10 SUERO FACIAL.jpeg"
+                          },
+                          {
+                              "name":  "COMPLEJO B NATURE MADE  140 TABS. AMERICANO",
+                              "folder":  "Productos sin existencia",
+                              "src":  "images_sin_existencia/COMPLEJO B NATURE MADE  140 TABS. AMERICANO.jpeg"
                           },
                           {
                               "name":  "CRAETINA PARA MUJER DURAZNO MANGO",
