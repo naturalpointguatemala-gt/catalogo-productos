@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-23T17:09:53.6147295Z",
+    "generatedAt":  "2026-12-23T17:17:29.5132934Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -645,7 +645,7 @@
                        "name":  "DIENTE DE LEÓN",
                        "folder":  "General",
                        "src":  "images/DIENTE DE LEÓN.jpeg",
-                       "stock":  129,
+                       "stock":  128,
                        "offerPrice":  105,
                        "stockLinked":  true
                    },
