@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-23T00:10:39.3912008Z",
+    "generatedAt":  "2026-12-23T16:35:21.6945338Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -69,7 +69,7 @@
                        "name":  "AGUAJE COMPUESTO",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
-                       "stock":  87,
+                       "stock":  86,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -189,7 +189,7 @@
                        "name":  "ASHWAGANDHA",
                        "folder":  "General",
                        "src":  "images/ASHWAGANDHA.jpeg",
-                       "stock":  57,
+                       "stock":  55,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -325,7 +325,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  101,
+                       "stock":  78,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -429,7 +429,7 @@
                        "name":  "CHANCAPIEDRA",
                        "folder":  "General",
                        "src":  "images/CHANCAPIEDRA.jpeg",
-                       "stock":  5,
+                       "stock":  4,
                        "offerPrice":  100,
                        "stockLinked":  true
                    },
@@ -445,7 +445,7 @@
                        "name":  "CITRATO DE MAGNESIO 500MG  60 CAPS.",
                        "folder":  "General",
                        "src":  "images/CITRATO DE MAGNESIO 500MG  60 CAPS..jpeg",
-                       "stock":  204,
+                       "stock":  201,
                        "offerPrice":  80,
                        "stockLinked":  true
                    },
@@ -637,7 +637,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  325,
+                       "stock":  318,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -669,7 +669,7 @@
                        "name":  "DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL",
                        "folder":  "General",
                        "src":  "images/DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL.jpeg",
-                       "stock":  19,
+                       "stock":  7,
                        "offerPrice":  265,
                        "stockLinked":  true
                    },
@@ -1733,7 +1733,7 @@
                        "name":  "SHILAJIT EXTRA FUERTE  90 CAPS UHECO",
                        "folder":  "General",
                        "src":  "images/SHILAJIT EXTRA FUERTE  90 CAPS UHECO.jpeg",
-                       "stock":  19,
+                       "stock":  18,
                        "offerPrice":  330,
                        "stockLinked":  true
                    },
@@ -1957,7 +1957,7 @@
                        "name":  "VITAMINA D3 CON K2",
                        "folder":  "General",
                        "src":  "images/VITAMINA D3 CON K2.jpeg",
-                       "stock":  13,
+                       "stock":  12,
                        "offerPrice":  150,
                        "stockLinked":  true
                    },
@@ -2325,7 +2325,7 @@
                        "name":  "CREATINA NUTREX 150G  30 SERVIDAS",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA NUTREX 150G  30 SERVIDAS.jpeg",
-                       "stock":  30,
+                       "stock":  28,
                        "offerPrice":  165,
                        "stockLinked":  true
                    },
