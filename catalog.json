@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-23T19:45:08.5978212Z",
+    "generatedAt":  "2026-12-23T20:16:13.0833965Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -325,7 +325,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  116,
+                       "stock":  115,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -629,7 +629,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  314,
+                       "stock":  311,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -1045,7 +1045,7 @@
                        "name":  "L-ARGININA 500MG  90 CAPS.",
                        "folder":  "General",
                        "src":  "images/L-ARGININA 500MG  90 CAPS..jpeg",
-                       "stock":  43,
+                       "stock":  42,
                        "offerPrice":  110,
                        "stockLinked":  true
                    },
