@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-23T18:53:05.3860961Z",
+    "generatedAt":  "2026-12-23T18:58:39.2163150Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -2325,7 +2325,7 @@
                        "name":  "CREATINA NUTREX 1KG  200 SERVIDAS",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA NUTREX 1KG  200 SERVIDAS.jpeg",
-                       "stock":  10,
+                       "stock":  9,
                        "offerPrice":  415,
                        "stockLinked":  true
                    },
@@ -2701,7 +2701,7 @@
                        "name":  "PROTEÍNA BPI ISO HD  70 SERVIDAS 4.93LB SABOR CEREAL CRUNCH",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/PROTEÍNA BPI ISO HD  70 SERVIDAS 4.93LB SABOR CEREAL CRUNCH.jpeg",
-                       "stock":  2,
+                       "stock":  1,
                        "offerPrice":  850,
                        "stockLinked":  true
                    },
