@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-23T22:37:43.3042570Z",
+    "generatedAt":  "2026-12-23T22:46:54.6073921Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -189,7 +189,7 @@
                        "name":  "ASHWAGANDHA",
                        "folder":  "General",
                        "src":  "images/ASHWAGANDHA.jpeg",
-                       "stock":  55,
+                       "stock":  53,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -2221,7 +2221,7 @@
                        "name":  "CREATINA DRAGON PHARMA  30 SERVIDAS",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA DRAGON PHARMA  30 SERVIDAS.jpeg",
-                       "stock":  58,
+                       "stock":  57,
                        "offerPrice":  235,
                        "stockLinked":  true
                    },
