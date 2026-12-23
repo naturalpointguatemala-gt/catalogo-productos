@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-23T17:38:00.6264694Z",
+    "generatedAt":  "2026-12-23T17:41:10.6250487Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -125,7 +125,7 @@
                        "name":  "ALA",
                        "folder":  "General",
                        "src":  "images/ALA.jpeg",
-                       "stock":  3,
+                       "stock":  2,
                        "offerPrice":  130,
                        "stockLinked":  true
                    },
@@ -1357,7 +1357,7 @@
                        "name":  "NAC",
                        "folder":  "General",
                        "src":  "images/NAC.png",
-                       "stock":  47,
+                       "stock":  46,
                        "offerPrice":  120,
                        "stockLinked":  true
                    },
