@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-24T00:40:13.4758063Z",
+    "generatedAt":  "2026-12-24T00:42:29.8022403Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -2695,6 +2695,14 @@
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/PROTEIN PHORM 28 SERVIDAS SABOR MILKSHAKE.jpeg",
                        "stock":  7,
                        "offerPrice":  465,
+                       "stockLinked":  true
+                   },
+                   {
+                       "name":  "PROTEÍNA BPI ISO HD  69 SERVIDAS 4.9LB SABOR COOKIES AND CREAM",
+                       "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
+                       "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/PROTEÍNA BPI ISO HD  69 SERVIDAS 4.9LB SABOR COOKIES AND CREAM.jpeg",
+                       "stock":  0,
+                       "offerPrice":  885,
                        "stockLinked":  true
                    },
                    {
