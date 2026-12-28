@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-28T19:49:39.6021013Z",
+    "generatedAt":  "2026-12-28T19:52:25.4444453Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -61,7 +61,7 @@
                        "name":  "AGUAJE BBP  60 GOMITAS PARAÍSO NATURAL",
                        "folder":  "General",
                        "src":  "images/AGUAJE BBP  60 GOMITAS PARAÍSO NATURAL.jpeg",
-                       "stock":  56,
+                       "stock":  57,
                        "offerPrice":  195,
                        "stockLinked":  true
                    },
@@ -189,7 +189,7 @@
                        "name":  "ASHWAGANDHA",
                        "folder":  "General",
                        "src":  "images/ASHWAGANDHA.jpeg",
-                       "stock":  43,
+                       "stock":  41,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -325,7 +325,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  96,
+                       "stock":  94,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -661,7 +661,7 @@
                        "name":  "DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL",
                        "folder":  "General",
                        "src":  "images/DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL.jpeg",
-                       "stock":  92,
+                       "stock":  93,
                        "offerPrice":  265,
                        "stockLinked":  true
                    },
@@ -997,7 +997,7 @@
                        "name":  "JABÓN DE ROMERO",
                        "folder":  "General",
                        "src":  "images/JABÓN DE ROMERO.png",
-                       "stock":  2,
+                       "stock":  1,
                        "offerPrice":  50,
                        "stockLinked":  true
                    },
@@ -1701,7 +1701,7 @@
                        "name":  "SHILAJIT  60 GOMITAS BBP PARAÍSO NATURAL",
                        "folder":  "General",
                        "src":  "images/SHILAJIT  60 GOMITAS BBP PARAÍSO NATURAL.jpeg",
-                       "stock":  5,
+                       "stock":  4,
                        "offerPrice":  200,
                        "stockLinked":  true
                    },
