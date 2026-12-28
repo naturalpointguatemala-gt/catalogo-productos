@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-28T18:47:21.7202299Z",
+    "generatedAt":  "2026-12-28T18:51:45.0665727Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -61,7 +61,7 @@
                        "name":  "AGUAJE BBP  60 GOMITAS PARAÍSO NATURAL",
                        "folder":  "General",
                        "src":  "images/AGUAJE BBP  60 GOMITAS PARAÍSO NATURAL.jpeg",
-                       "stock":  51,
+                       "stock":  56,
                        "offerPrice":  195,
                        "stockLinked":  true
                    },
@@ -69,7 +69,7 @@
                        "name":  "AGUAJE COMPUESTO",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
-                       "stock":  78,
+                       "stock":  79,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -77,7 +77,7 @@
                        "name":  "AGUAJE GOMITAS BBP 130 GOMITAS PARAÍSO NATURAL",
                        "folder":  "General",
                        "src":  "images/AGUAJE GOMITAS BBP 130 GOMITAS PARAÍSO NATURAL.jpeg",
-                       "stock":  89,
+                       "stock":  90,
                        "offerPrice":  300,
                        "stockLinked":  true
                    },
@@ -293,7 +293,7 @@
                        "name":  "CANDIDA CLEANSE  60 CAPS",
                        "folder":  "General",
                        "src":  "images/CANDIDA CLEANSE  60 CAPS.jpeg",
-                       "stock":  2,
+                       "stock":  3,
                        "offerPrice":  260,
                        "stockLinked":  true
                    },
@@ -325,7 +325,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  112,
+                       "stock":  117,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -341,7 +341,7 @@
                        "name":  "CASTAÑA DE INDIAS",
                        "folder":  "General",
                        "src":  "images/CASTAÑA DE INDIAS.png",
-                       "stock":  23,
+                       "stock":  24,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -629,7 +629,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  281,
+                       "stock":  288,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -661,7 +661,7 @@
                        "name":  "DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL",
                        "folder":  "General",
                        "src":  "images/DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL.jpeg",
-                       "stock":  94,
+                       "stock":  95,
                        "offerPrice":  265,
                        "stockLinked":  true
                    },
@@ -693,7 +693,7 @@
                        "name":  "ESPIRULINA",
                        "folder":  "General",
                        "src":  "images/ESPIRULINA.jpeg",
-                       "stock":  13,
+                       "stock":  14,
                        "offerPrice":  120,
                        "stockLinked":  true
                    },
@@ -733,7 +733,7 @@
                        "name":  "GINKGO BILOBA",
                        "folder":  "General",
                        "src":  "images/GINKGO BILOBA.png",
-                       "stock":  30,
+                       "stock":  31,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -1165,7 +1165,7 @@
                        "name":  "LONJACK POINT",
                        "folder":  "General",
                        "src":  "images/LONJACK POINT.jpeg",
-                       "stock":  25,
+                       "stock":  26,
                        "offerPrice":  180,
                        "stockLinked":  true
                    },
@@ -1205,7 +1205,7 @@
                        "name":  "MAGNESIO COMPLEX 10 EN 1  120 CAPS. VITALIBRE",
                        "folder":  "General",
                        "src":  "images/MAGNESIO COMPLEX 10 EN 1  120 CAPS. VITALIBRE.jpeg",
-                       "stock":  35,
+                       "stock":  36,
                        "offerPrice":  240,
                        "stockLinked":  true
                    },
@@ -1861,7 +1861,7 @@
                        "name":  "VITAMINA B12",
                        "folder":  "General",
                        "src":  "images/VITAMINA B12.jpeg",
-                       "stock":  11,
+                       "stock":  12,
                        "offerPrice":  200,
                        "stockLinked":  true
                    },
@@ -1933,7 +1933,7 @@
                        "name":  "VITAMINA C",
                        "folder":  "General",
                        "src":  "images/VITAMINA C.jpeg",
-                       "stock":  24,
+                       "stock":  25,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
