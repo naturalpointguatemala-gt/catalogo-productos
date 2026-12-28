@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-28T19:16:48.0799951Z",
+    "generatedAt":  "2026-12-28T19:28:16.6737185Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -229,7 +229,7 @@
                        "name":  "BERBERINA",
                        "folder":  "General",
                        "src":  "images/BERBERINA.jpeg",
-                       "stock":  39,
+                       "stock":  38,
                        "offerPrice":  135,
                        "stockLinked":  true
                    },
@@ -325,7 +325,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  101,
+                       "stock":  100,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -629,7 +629,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  288,
+                       "stock":  287,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
