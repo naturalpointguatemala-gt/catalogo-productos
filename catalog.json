@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-28T21:37:14.7214552Z",
+    "generatedAt":  "2026-12-28T21:42:36.5586705Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -189,7 +189,7 @@
                        "name":  "ASHWAGANDHA",
                        "folder":  "General",
                        "src":  "images/ASHWAGANDHA.jpeg",
-                       "stock":  37,
+                       "stock":  35,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -325,7 +325,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  86,
+                       "stock":  83,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
