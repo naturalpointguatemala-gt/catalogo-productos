@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-28T18:09:17.9817105Z",
+    "generatedAt":  "2026-12-28T18:13:21.9349318Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -125,7 +125,7 @@
                        "name":  "ALA",
                        "folder":  "General",
                        "src":  "images/ALA.jpeg",
-                       "stock":  15,
+                       "stock":  14,
                        "offerPrice":  130,
                        "stockLinked":  true
                    },
@@ -229,7 +229,7 @@
                        "name":  "BERBERINA",
                        "folder":  "General",
                        "src":  "images/BERBERINA.jpeg",
-                       "stock":  40,
+                       "stock":  39,
                        "offerPrice":  135,
                        "stockLinked":  true
                    },
@@ -437,7 +437,7 @@
                        "name":  "CITRATO + GLICINATO DE MAGNESIO POLVO  150G SABOR MANDARINA JOY NATURA",
                        "folder":  "General",
                        "src":  "images/CITRATO + GLICINATO DE MAGNESIO POLVO  150G SABOR MANDARINA JOY NATURA.jpeg",
-                       "stock":  5,
+                       "stock":  4,
                        "offerPrice":  200,
                        "stockLinked":  true
                    },
