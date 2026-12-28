@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-28T18:59:35.7843918Z",
+    "generatedAt":  "2026-12-28T19:06:31.3062085Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -325,7 +325,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  115,
+                       "stock":  101,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -671,14 +671,6 @@
                        "src":  "images/ELECTROLITROS LIMON.png",
                        "stock":  1,
                        "offerPrice":  245,
-                       "stockLinked":  true
-                   },
-                   {
-                       "name":  "ENZIMAS DE PAPAYA",
-                       "folder":  "General",
-                       "src":  "images/ENZIMAS DE PAPAYA.png",
-                       "stock":  7,
-                       "offerPrice":  100,
                        "stockLinked":  true
                    },
                    {
@@ -2918,6 +2910,11 @@
                               "name":  "ELECTROLITROS NARANJA",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/ELECTROLITROS NARANJA.png"
+                          },
+                          {
+                              "name":  "ENZIMAS DE PAPAYA",
+                              "folder":  "Productos sin existencia",
+                              "src":  "images_sin_existencia/ENZIMAS DE PAPAYA.png"
                           },
                           {
                               "name":  "GABA 750MG  240 CAPS NUTRICOST",
