@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-28T16:55:41.0367099Z",
+    "generatedAt":  "2026-12-28T17:00:33.9186719Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -973,7 +973,7 @@
                        "name":  "INOSITOL",
                        "folder":  "General",
                        "src":  "images/INOSITOL.jpeg",
-                       "stock":  93,
+                       "stock":  92,
                        "offerPrice":  120,
                        "stockLinked":  true
                    },
@@ -1589,7 +1589,7 @@
                        "name":  "PROBIOTICOS WOMENS",
                        "folder":  "General",
                        "src":  "images/PROBIOTICOS WOMENS.jpeg",
-                       "stock":  2,
+                       "stock":  1,
                        "offerPrice":  400,
                        "stockLinked":  true
                    },
