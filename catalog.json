@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-28T16:23:54.3137610Z",
+    "generatedAt":  "2026-12-28T16:25:58.5118579Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -125,7 +125,7 @@
                        "name":  "ALA",
                        "folder":  "General",
                        "src":  "images/ALA.jpeg",
-                       "stock":  2,
+                       "stock":  15,
                        "offerPrice":  130,
                        "stockLinked":  true
                    },
@@ -325,7 +325,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  22,
+                       "stock":  21,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -629,7 +629,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  291,
+                       "stock":  290,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -2093,7 +2093,7 @@
                        "name":  "ZINC",
                        "folder":  "General",
                        "src":  "images/ZINC.jpeg",
-                       "stock":  8,
+                       "stock":  18,
                        "offerPrice":  85,
                        "stockLinked":  true
                    },
