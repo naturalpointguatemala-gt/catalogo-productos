@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-28T21:15:13.0487465Z",
+    "generatedAt":  "2026-12-28T21:17:39.5196790Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -69,7 +69,7 @@
                        "name":  "AGUAJE COMPUESTO",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
-                       "stock":  79,
+                       "stock":  78,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -277,7 +277,7 @@
                        "name":  "CALLO DERMA COMBO",
                        "folder":  "General",
                        "src":  "images/CALLO DERMA COMBO.png",
-                       "stock":  -1523,
+                       "stock":  -1524,
                        "offerPrice":  0,
                        "stockLinked":  true
                    },
