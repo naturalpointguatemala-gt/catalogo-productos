@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-28T21:06:11.0313983Z",
+    "generatedAt":  "2026-12-28T21:13:29.4000866Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -933,7 +933,7 @@
                        "name":  "HIERRO 65 MG",
                        "folder":  "General",
                        "src":  "images/HIERRO 65 MG.jpeg",
-                       "stock":  1,
+                       "stock":  0,
                        "offerPrice":  200,
                        "stockLinked":  true
                    },
