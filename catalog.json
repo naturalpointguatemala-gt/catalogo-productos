@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-28T21:13:29.4000866Z",
+    "generatedAt":  "2026-12-28T21:15:13.0487465Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -927,14 +927,6 @@
                        "src":  "images/HGH HORMONA DEL CRECIMIENTO.jpeg",
                        "stock":  2,
                        "offerPrice":  320,
-                       "stockLinked":  true
-                   },
-                   {
-                       "name":  "HIERRO 65 MG",
-                       "folder":  "General",
-                       "src":  "images/HIERRO 65 MG.jpeg",
-                       "stock":  0,
-                       "offerPrice":  200,
                        "stockLinked":  true
                    },
                    {
@@ -3005,6 +2997,11 @@
                               "name":  "HAIR, SKIN AND NAILS CON BIOTINA  200 GOMITAS. NARANJA NATURE´S BOUNTY",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/HAIR, SKIN AND NAILS CON BIOTINA  200 GOMITAS. NARANJA NATURE´S BOUNTY.jpeg"
+                          },
+                          {
+                              "name":  "HIERRO 65 MG",
+                              "folder":  "Productos sin existencia",
+                              "src":  "images_sin_existencia/HIERRO 65 MG.jpeg"
                           },
                           {
                               "name":  "INOSITOL MYO \u0026 D-CHIRO POLVO 227GR. DEAL SUPPLEMENT",
