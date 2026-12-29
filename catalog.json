@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-29T00:28:47.7817350Z",
+    "generatedAt":  "2026-12-29T17:37:15.2059537Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -69,7 +69,7 @@
                        "name":  "AGUAJE COMPUESTO",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
-                       "stock":  77,
+                       "stock":  76,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -77,7 +77,7 @@
                        "name":  "AGUAJE GOMITAS BBP 130 GOMITAS PARAÍSO NATURAL",
                        "folder":  "General",
                        "src":  "images/AGUAJE GOMITAS BBP 130 GOMITAS PARAÍSO NATURAL.jpeg",
-                       "stock":  89,
+                       "stock":  88,
                        "offerPrice":  300,
                        "stockLinked":  true
                    },
@@ -133,15 +133,7 @@
                        "name":  "ALCACHOFA",
                        "folder":  "General",
                        "src":  "images/ALCACHOFA.jpeg",
-                       "stock":  23,
-                       "offerPrice":  75,
-                       "stockLinked":  true
-                   },
-                   {
-                       "name":  "ALOE VERA",
-                       "folder":  "General",
-                       "src":  "images/ALOE VERA.jpeg",
-                       "stock":  1,
+                       "stock":  21,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -189,7 +181,7 @@
                        "name":  "ASHWAGANDHA",
                        "folder":  "General",
                        "src":  "images/ASHWAGANDHA.jpeg",
-                       "stock":  33,
+                       "stock":  27,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -237,7 +229,7 @@
                        "name":  "BOLDO 1000MG  60 CAPS.",
                        "folder":  "General",
                        "src":  "images/BOLDO 1000MG  60 CAPS..jpeg",
-                       "stock":  17,
+                       "stock":  15,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -277,7 +269,7 @@
                        "name":  "CALLO DERMA COMBO",
                        "folder":  "General",
                        "src":  "images/CALLO DERMA COMBO.png",
-                       "stock":  -1526,
+                       "stock":  -1527,
                        "offerPrice":  0,
                        "stockLinked":  true
                    },
@@ -325,7 +317,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  68,
+                       "stock":  90,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -365,7 +357,7 @@
                        "name":  "CENTRUM MEN  200 TABS.",
                        "folder":  "General",
                        "src":  "images/CENTRUM MEN  200 TABS..jpeg",
-                       "stock":  5,
+                       "stock":  4,
                        "offerPrice":  300,
                        "stockLinked":  true
                    },
@@ -461,7 +453,7 @@
                        "name":  "CITRATO DE MAGNESIO 500MG  60 CAPS.",
                        "folder":  "General",
                        "src":  "images/CITRATO DE MAGNESIO 500MG  60 CAPS..jpeg",
-                       "stock":  242,
+                       "stock":  240,
                        "offerPrice":  80,
                        "stockLinked":  true
                    },
@@ -565,7 +557,7 @@
                        "name":  "COLÁGENO HIDROLIZADO CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/COLÁGENO HIDROLIZADO CÁPSULAS.jpeg",
-                       "stock":  11,
+                       "stock":  12,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -645,7 +637,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  271,
+                       "stock":  270,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -666,18 +658,10 @@
                        "stockLinked":  true
                    },
                    {
-                       "name":  "DRENAJE LINFÁTICO  90 CAPS NATURAL POINT",
-                       "folder":  "General",
-                       "src":  "images/DRENAJE LINFÁTICO  90 CAPS NATURAL POINT.jpeg",
-                       "stock":  2,
-                       "offerPrice":  135,
-                       "stockLinked":  true
-                   },
-                   {
                        "name":  "DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL",
                        "folder":  "General",
                        "src":  "images/DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL.jpeg",
-                       "stock":  73,
+                       "stock":  49,
                        "offerPrice":  265,
                        "stockLinked":  true
                    },
@@ -741,7 +725,7 @@
                        "name":  "GINKGO BILOBA",
                        "folder":  "General",
                        "src":  "images/GINKGO BILOBA.png",
-                       "stock":  31,
+                       "stock":  30,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -973,7 +957,7 @@
                        "name":  "INOSITOL",
                        "folder":  "General",
                        "src":  "images/INOSITOL.jpeg",
-                       "stock":  90,
+                       "stock":  86,
                        "offerPrice":  120,
                        "stockLinked":  true
                    },
@@ -989,7 +973,7 @@
                        "name":  "JABÓN DE ARROZ",
                        "folder":  "General",
                        "src":  "images/JABÓN DE ARROZ.png",
-                       "stock":  22,
+                       "stock":  21,
                        "offerPrice":  50,
                        "stockLinked":  true
                    },
@@ -997,7 +981,7 @@
                        "name":  "JABÓN DE CÚRCUMA",
                        "folder":  "General",
                        "src":  "images/JABÓN DE CÚRCUMA.png",
-                       "stock":  33,
+                       "stock":  32,
                        "offerPrice":  50,
                        "stockLinked":  true
                    },
@@ -1277,7 +1261,7 @@
                        "name":  "MELENA DE LEON EXTRACTO",
                        "folder":  "General",
                        "src":  "images/MELENA DE LEON EXTRACTO.jpeg",
-                       "stock":  8,
+                       "stock":  21,
                        "offerPrice":  130,
                        "stockLinked":  true
                    },
@@ -1293,7 +1277,7 @@
                        "name":  "MINOXIDIL  60ML KIRLAND",
                        "folder":  "General",
                        "src":  "images/MINOXIDIL  60ML KIRLAND.jpeg",
-                       "stock":  1,
+                       "stock":  3,
                        "offerPrice":  130,
                        "stockLinked":  true
                    },
@@ -1573,7 +1557,7 @@
                        "name":  "PASTILLERO",
                        "folder":  "General",
                        "src":  "images/PASTILLERO.jpeg",
-                       "stock":  10,
+                       "stock":  8,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -1733,7 +1717,7 @@
                        "name":  "SHILAJIT EXTRA FUERTE  90 CAPS UHECO",
                        "folder":  "General",
                        "src":  "images/SHILAJIT EXTRA FUERTE  90 CAPS UHECO.jpeg",
-                       "stock":  18,
+                       "stock":  19,
                        "offerPrice":  330,
                        "stockLinked":  true
                    },
@@ -1957,7 +1941,7 @@
                        "name":  "VITAMINA D3 CON K2",
                        "folder":  "General",
                        "src":  "images/VITAMINA D3 CON K2.jpeg",
-                       "stock":  12,
+                       "stock":  11,
                        "offerPrice":  150,
                        "stockLinked":  true
                    },
@@ -2325,7 +2309,7 @@
                        "name":  "CREATINA NUTREX 150G  30 SERVIDAS",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA NUTREX 150G  30 SERVIDAS.jpeg",
-                       "stock":  66,
+                       "stock":  54,
                        "offerPrice":  165,
                        "stockLinked":  true
                    },
@@ -2765,7 +2749,7 @@
                        "name":  "PROTEÍNA BPI ISO HD  70 SERVIDAS 4.93LB SABOR CEREAL CRUNCH",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/PROTEÍNA BPI ISO HD  70 SERVIDAS 4.93LB SABOR CEREAL CRUNCH.jpeg",
-                       "stock":  2,
+                       "stock":  1,
                        "offerPrice":  885,
                        "stockLinked":  true
                    },
@@ -2910,6 +2894,11 @@
                               "src":  "images_sin_existencia/AGUAJE AMERICANO.png"
                           },
                           {
+                              "name":  "ALOE VERA",
+                              "folder":  "Productos sin existencia",
+                              "src":  "images_sin_existencia/ALOE VERA.jpeg"
+                          },
+                          {
                               "name":  "AMINOÁCIDOS BPI SABOR GOMITAS",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/AMINOÁCIDOS BPI SABOR GOMITAS.jpeg"
@@ -3013,6 +3002,11 @@
                               "name":  "DHEA 25MG LIFE EX",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/DHEA 25MG LIFE EX.png"
+                          },
+                          {
+                              "name":  "DRENAJE LINFÁTICO  90 CAPS NATURAL POINT",
+                              "folder":  "Productos sin existencia",
+                              "src":  "images_sin_existencia/DRENAJE LINFÁTICO  90 CAPS NATURAL POINT.jpeg"
                           },
                           {
                               "name":  "ELECTROLITROS FRAMBUESA",
