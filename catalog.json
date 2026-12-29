@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-29T18:15:32.0909578Z",
+    "generatedAt":  "2026-12-29T18:23:53.2317347Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -317,7 +317,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  86,
+                       "stock":  85,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -687,14 +687,6 @@
                        "src":  "images/ESPIRULINA.jpeg",
                        "stock":  14,
                        "offerPrice":  120,
-                       "stockLinked":  true
-                   },
-                   {
-                       "name":  "EXFOLIANTE DR MELAXIN  200ML",
-                       "folder":  "General",
-                       "src":  "images/EXFOLIANTE DR MELAXIN  200ML.jpeg",
-                       "stock":  2,
-                       "offerPrice":  360,
                        "stockLinked":  true
                    },
                    {
@@ -3022,6 +3014,11 @@
                               "name":  "ENZIMAS DE PAPAYA",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/ENZIMAS DE PAPAYA.png"
+                          },
+                          {
+                              "name":  "EXFOLIANTE DR MELAXIN  200ML",
+                              "folder":  "Productos sin existencia",
+                              "src":  "images_sin_existencia/EXFOLIANTE DR MELAXIN  200ML.jpeg"
                           },
                           {
                               "name":  "GABA 750MG  240 CAPS NUTRICOST",
