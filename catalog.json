@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-29T00:01:57.5795201Z",
+    "generatedAt":  "2026-12-29T00:06:06.1663175Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -398,6 +398,22 @@
                        "folder":  "General",
                        "src":  "images/CENTRUM SILVER WOMEN +50  100 TABS..jpeg",
                        "stock":  3,
+                       "offerPrice":  230,
+                       "stockLinked":  true
+                   },
+                   {
+                       "name":  "CENTRUM WOMEN  170 GOMITAS",
+                       "folder":  "General",
+                       "src":  "images/CENTRUM WOMEN  170 GOMITAS.jpeg",
+                       "stock":  3,
+                       "offerPrice":  275,
+                       "stockLinked":  true
+                   },
+                   {
+                       "name":  "CENTRUM WOMEN  65 TABS.",
+                       "folder":  "General",
+                       "src":  "images/CENTRUM WOMEN  65 TABS..jpeg",
+                       "stock":  2,
                        "offerPrice":  230,
                        "stockLinked":  true
                    },
@@ -1138,6 +1154,14 @@
                        "stockLinked":  true
                    },
                    {
+                       "name":  "LIPOSOMAL NAD+ ULTIMATE  60 CAPS",
+                       "folder":  "General",
+                       "src":  "images/LIPOSOMAL NAD+ ULTIMATE  60 CAPS.jpeg",
+                       "stock":  3,
+                       "offerPrice":  335,
+                       "stockLinked":  true
+                   },
+                   {
                        "name":  "LONGJACK TONGKAT ALI  90 CAPS.  FUTUREBIOTICS",
                        "folder":  "General",
                        "src":  "images/LONGJACK TONGKAT ALI  90 CAPS.  FUTUREBIOTICS.jpeg",
@@ -1327,6 +1351,14 @@
                        "src":  "images/MULTIVITAMÍNICO PARA ADOLESCENTES NIÑAS  60 CAPS CARLYLE.jpeg",
                        "stock":  3,
                        "offerPrice":  220,
+                       "stockLinked":  true
+                   },
+                   {
+                       "name":  "NAC CON NAD + 1000MG  240 CAPS",
+                       "folder":  "General",
+                       "src":  "images/NAC CON NAD + 1000MG  240 CAPS.jpeg",
+                       "stock":  2,
+                       "offerPrice":  235,
                        "stockLinked":  true
                    },
                    {
