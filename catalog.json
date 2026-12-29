@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-29T00:27:23.8139479Z",
+    "generatedAt":  "2026-12-29T00:28:47.7817350Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -1709,7 +1709,7 @@
                        "name":  "SERENIREST",
                        "folder":  "General",
                        "src":  "images/SERENIREST.jpeg",
-                       "stock":  12,
+                       "stock":  10,
                        "offerPrice":  100,
                        "stockLinked":  true
                    },
