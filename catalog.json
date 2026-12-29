@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-29T20:14:16.9255806Z",
+    "generatedAt":  "2026-12-29T20:29:36.7222648Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -69,7 +69,7 @@
                        "name":  "AGUAJE COMPUESTO",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
-                       "stock":  72,
+                       "stock":  71,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -1781,7 +1781,7 @@
                        "name":  "ULTRA OMEGA 3 NOW X 90",
                        "folder":  "General",
                        "src":  "images/ULTRA OMEGA 3 NOW X 90.jpeg",
-                       "stock":  10,
+                       "stock":  9,
                        "offerPrice":  345,
                        "stockLinked":  true
                    },
