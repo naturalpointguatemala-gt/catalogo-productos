@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-29T22:22:21.7650627Z",
+    "generatedAt":  "2026-12-29T22:35:17.3809889Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -453,7 +453,7 @@
                        "name":  "CITRATO DE MAGNESIO 500MG  60 CAPS.",
                        "folder":  "General",
                        "src":  "images/CITRATO DE MAGNESIO 500MG  60 CAPS..jpeg",
-                       "stock":  240,
+                       "stock":  239,
                        "offerPrice":  80,
                        "stockLinked":  true
                    },
@@ -461,7 +461,7 @@
                        "name":  "CITRATO DE POTASIO",
                        "folder":  "General",
                        "src":  "images/CITRATO DE POTASIO.png",
-                       "stock":  200,
+                       "stock":  199,
                        "offerPrice":  100,
                        "stockLinked":  true
                    },
