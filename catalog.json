@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-30T17:37:46.5494838Z",
+    "generatedAt":  "2026-12-30T17:47:24.3525144Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -122,14 +122,6 @@
                        "stockLinked":  true
                    },
                    {
-                       "name":  "ALA",
-                       "folder":  "General",
-                       "src":  "images/ALA.jpeg",
-                       "stock":  13,
-                       "offerPrice":  130,
-                       "stockLinked":  true
-                   },
-                   {
                        "name":  "ALCACHOFA",
                        "folder":  "General",
                        "src":  "images/ALCACHOFA.jpeg",
@@ -181,7 +173,7 @@
                        "name":  "ASHWAGANDHA",
                        "folder":  "General",
                        "src":  "images/ASHWAGANDHA.jpeg",
-                       "stock":  56,
+                       "stock":  55,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -330,14 +322,6 @@
                        "stockLinked":  true
                    },
                    {
-                       "name":  "CASTAÑA DE INDIAS",
-                       "folder":  "General",
-                       "src":  "images/CASTAÑA DE INDIAS.png",
-                       "stock":  22,
-                       "offerPrice":  75,
-                       "stockLinked":  true
-                   },
-                   {
                        "name":  "CENTRUM ADULTOS  200 TABS.",
                        "folder":  "General",
                        "src":  "images/CENTRUM ADULTOS  200 TABS..jpeg",
@@ -453,7 +437,7 @@
                        "name":  "CITRATO DE MAGNESIO 500MG  60 CAPS.",
                        "folder":  "General",
                        "src":  "images/CITRATO DE MAGNESIO 500MG  60 CAPS..jpeg",
-                       "stock":  239,
+                       "stock":  238,
                        "offerPrice":  80,
                        "stockLinked":  true
                    },
@@ -3001,11 +2985,6 @@
                               "name":  "ELECTROLITROS NARANJA",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/ELECTROLITROS NARANJA.png"
-                          },
-                          {
-                              "name":  "ENZIMAS DE PAPAYA",
-                              "folder":  "Productos sin existencia",
-                              "src":  "images_sin_existencia/ENZIMAS DE PAPAYA.png"
                           },
                           {
                               "name":  "EXFOLIANTE DR MELAXIN  200ML",
