@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-30T22:52:39.7736607Z",
+    "generatedAt":  "2026-12-30T22:56:11.9070360Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -69,7 +69,7 @@
                        "name":  "AGUAJE COMPUESTO",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
-                       "stock":  70,
+                       "stock":  69,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -2213,7 +2213,7 @@
                        "name":  "CREATINA DRAGON 60SERVIDAS",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA DRAGON 60SERVIDAS.jpeg",
-                       "stock":  57,
+                       "stock":  56,
                        "offerPrice":  325,
                        "stockLinked":  true
                    },
