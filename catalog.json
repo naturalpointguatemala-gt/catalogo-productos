@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-30T18:25:51.7788734Z",
+    "generatedAt":  "2026-12-30T18:28:06.2445454Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -181,7 +181,7 @@
                        "name":  "ASHWAGANDHA",
                        "folder":  "General",
                        "src":  "images/ASHWAGANDHA.jpeg",
-                       "stock":  53,
+                       "stock":  55,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -685,7 +685,7 @@
                        "name":  "ENZIMAS DE PAPAYA 500MG  90 CAPS.",
                        "folder":  "General",
                        "src":  "images/ENZIMAS DE PAPAYA 500MG  90 CAPS..jpeg",
-                       "stock":  5,
+                       "stock":  3,
                        "offerPrice":  110,
                        "stockLinked":  true
                    },
