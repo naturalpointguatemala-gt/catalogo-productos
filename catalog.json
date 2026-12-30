@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-30T21:43:40.7357304Z",
+    "generatedAt":  "2026-12-30T21:45:04.1198123Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -29,7 +29,7 @@
                        "name":  "ACEITE DE ORÉGANO 3000MG  60 PERLAS",
                        "folder":  "General",
                        "src":  "images/ACEITE DE ORÉGANO 3000MG  60 PERLAS.jpeg",
-                       "stock":  11,
+                       "stock":  12,
                        "offerPrice":  155,
                        "stockLinked":  true
                    },
@@ -325,7 +325,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  55,
+                       "stock":  63,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -501,7 +501,7 @@
                        "name":  "CLOROFILA",
                        "folder":  "General",
                        "src":  "images/CLOROFILA.jpeg",
-                       "stock":  9,
+                       "stock":  10,
                        "offerPrice":  220,
                        "stockLinked":  true
                    },
@@ -645,7 +645,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  249,
+                       "stock":  252,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -2221,7 +2221,7 @@
                        "name":  "CREATINA DRAGON PHARMA  30 SERVIDAS",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA DRAGON PHARMA  30 SERVIDAS.jpeg",
-                       "stock":  54,
+                       "stock":  55,
                        "offerPrice":  235,
                        "stockLinked":  true
                    },
