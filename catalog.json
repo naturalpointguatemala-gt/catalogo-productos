@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-30T18:30:18.3762760Z",
+    "generatedAt":  "2026-12-30T18:37:07.9693989Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -69,7 +69,7 @@
                        "name":  "AGUAJE COMPUESTO",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
-                       "stock":  68,
+                       "stock":  71,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -181,7 +181,7 @@
                        "name":  "ASHWAGANDHA",
                        "folder":  "General",
                        "src":  "images/ASHWAGANDHA.jpeg",
-                       "stock":  55,
+                       "stock":  53,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -325,7 +325,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  61,
+                       "stock":  66,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -645,7 +645,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  252,
+                       "stock":  255,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -669,7 +669,7 @@
                        "name":  "DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL",
                        "folder":  "General",
                        "src":  "images/DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL.jpeg",
-                       "stock":  9,
+                       "stock":  8,
                        "offerPrice":  265,
                        "stockLinked":  true
                    },
@@ -1117,7 +1117,7 @@
                        "name":  "LINAZA COMPUESTA",
                        "folder":  "General",
                        "src":  "images/LINAZA COMPUESTA.jpeg",
-                       "stock":  8,
+                       "stock":  9,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -1813,7 +1813,7 @@
                        "name":  "URO PROBIÓTICOS VAGINALES  60 CAPS.",
                        "folder":  "General",
                        "src":  "images/URO PROBIÓTICOS VAGINALES  60 CAPS..jpeg",
-                       "stock":  5,
+                       "stock":  6,
                        "offerPrice":  360,
                        "stockLinked":  true
                    },
