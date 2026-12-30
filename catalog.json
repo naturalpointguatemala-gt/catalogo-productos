@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-30T19:56:53.3449347Z",
+    "generatedAt":  "2026-12-30T20:01:23.6781603Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -663,14 +663,6 @@
                        "src":  "images/DIENTE DE LEÓN.jpeg",
                        "stock":  127,
                        "offerPrice":  105,
-                       "stockLinked":  true
-                   },
-                   {
-                       "name":  "DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL",
-                       "folder":  "General",
-                       "src":  "images/DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL.jpeg",
-                       "stock":  2,
-                       "offerPrice":  265,
                        "stockLinked":  true
                    },
                    {
@@ -3015,6 +3007,11 @@
                               "name":  "DRENAJE LINFÁTICO  90 CAPS NATURAL POINT",
                               "folder":  "Productos sin existencia",
                               "src":  "images_sin_existencia/DRENAJE LINFÁTICO  90 CAPS NATURAL POINT.jpeg"
+                          },
+                          {
+                              "name":  "DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL",
+                              "folder":  "Productos sin existencia",
+                              "src":  "images_sin_existencia/DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL.jpeg"
                           },
                           {
                               "name":  "ELECTROLITROS FRAMBUESA",
