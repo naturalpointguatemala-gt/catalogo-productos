@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-30T17:47:24.3525144Z",
+    "generatedAt":  "2026-12-30T17:54:26.1278003Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -119,6 +119,14 @@
                        "src":  "images/AJO SIN OLOR.jpeg",
                        "stock":  12,
                        "offerPrice":  75,
+                       "stockLinked":  true
+                   },
+                   {
+                       "name":  "ALA 600MG  60 CAPS.",
+                       "folder":  "General",
+                       "src":  "images/ALA 600MG  60 CAPS..jpeg",
+                       "stock":  13,
+                       "offerPrice":  130,
                        "stockLinked":  true
                    },
                    {
@@ -274,6 +282,14 @@
                        "stockLinked":  true
                    },
                    {
+                       "name":  "CALÉNDULA 500MG  60 CAPS",
+                       "folder":  "General",
+                       "src":  "images/CALÉNDULA 500MG  60 CAPS.jpeg",
+                       "stock":  40,
+                       "offerPrice":  70,
+                       "stockLinked":  true
+                   },
+                   {
                        "name":  "CANDIDA CLEANSE  60 CAPS",
                        "folder":  "General",
                        "src":  "images/CANDIDA CLEANSE  60 CAPS.jpeg",
@@ -319,6 +335,14 @@
                        "src":  "images/CARTÍLAGO DE TIBURÓN 500MG  60 CAPS..jpeg",
                        "stock":  8,
                        "offerPrice":  130,
+                       "stockLinked":  true
+                   },
+                   {
+                       "name":  "CASTAÑA DE INDIAS 500 MG  60 CAPS.",
+                       "folder":  "General",
+                       "src":  "images/CASTAÑA DE INDIAS 500 MG  60 CAPS..jpeg",
+                       "stock":  22,
+                       "offerPrice":  75,
                        "stockLinked":  true
                    },
                    {
@@ -655,6 +679,14 @@
                        "src":  "images/ELECTROLITROS LIMON.png",
                        "stock":  1,
                        "offerPrice":  245,
+                       "stockLinked":  true
+                   },
+                   {
+                       "name":  "ENZIMAS DE PAPAYA 500MG  90 CAPS.",
+                       "folder":  "General",
+                       "src":  "images/ENZIMAS DE PAPAYA 500MG  90 CAPS..jpeg",
+                       "stock":  5,
+                       "offerPrice":  110,
                        "stockLinked":  true
                    },
                    {
@@ -1607,6 +1639,14 @@
                        "src":  "images/PROPÓLEO  60 CAPS. NUTRAMEDIX.jpeg",
                        "stock":  3,
                        "offerPrice":  220,
+                       "stockLinked":  true
+                   },
+                   {
+                       "name":  "PROSTAVITT 3000MG  90 CAPS",
+                       "folder":  "General",
+                       "src":  "images/PROSTAVITT 3000MG  90 CAPS.jpeg",
+                       "stock":  3,
+                       "offerPrice":  195,
                        "stockLinked":  true
                    },
                    {
