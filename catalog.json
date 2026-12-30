@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-30T17:27:05.4704613Z",
+    "generatedAt":  "2026-12-30T17:37:46.5494838Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -181,7 +181,7 @@
                        "name":  "ASHWAGANDHA",
                        "folder":  "General",
                        "src":  "images/ASHWAGANDHA.jpeg",
-                       "stock":  16,
+                       "stock":  56,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -317,7 +317,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  23,
+                       "stock":  63,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -661,7 +661,7 @@
                        "name":  "DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL",
                        "folder":  "General",
                        "src":  "images/DRENAJE LINFÁTICO 16 EN 1  120ML VENTURE PAL.jpeg",
-                       "stock":  12,
+                       "stock":  11,
                        "offerPrice":  265,
                        "stockLinked":  true
                    },
@@ -869,7 +869,7 @@
                        "name":  "HAIR, SKIN AND NAILS  150 SOFTGELS. NATURE´S BOUNTY",
                        "folder":  "General",
                        "src":  "images/HAIR, SKIN AND NAILS  150 SOFTGELS. NATURE´S BOUNTY.jpeg",
-                       "stock":  9,
+                       "stock":  8,
                        "offerPrice":  215,
                        "stockLinked":  true
                    },
@@ -1373,7 +1373,7 @@
                        "name":  "NOPAL",
                        "folder":  "General",
                        "src":  "images/NOPAL.png",
-                       "stock":  7,
+                       "stock":  20,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
