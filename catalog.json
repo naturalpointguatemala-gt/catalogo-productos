@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-31T14:54:17.7445760Z",
+    "generatedAt":  "2026-12-31T15:20:17.6183306Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -973,7 +973,7 @@
                        "name":  "JABÓN DE ARROZ",
                        "folder":  "General",
                        "src":  "images/JABÓN DE ARROZ.png",
-                       "stock":  15,
+                       "stock":  14,
                        "offerPrice":  50,
                        "stockLinked":  true
                    },
