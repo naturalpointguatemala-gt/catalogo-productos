@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-12-30T23:45:24.8004066Z",
+    "generatedAt":  "2026-12-31T00:05:40.5953827Z",
     "images":  [
                    {
                        "name":  "ABEDUL 400MG  60 CAPS.",
@@ -29,7 +29,7 @@
                        "name":  "ACEITE DE ORÉGANO 3000MG  60 PERLAS",
                        "folder":  "General",
                        "src":  "images/ACEITE DE ORÉGANO 3000MG  60 PERLAS.jpeg",
-                       "stock":  12,
+                       "stock":  11,
                        "offerPrice":  155,
                        "stockLinked":  true
                    },
@@ -69,7 +69,7 @@
                        "name":  "AGUAJE COMPUESTO",
                        "folder":  "General",
                        "src":  "images/AGUAJE COMPUESTO.jpeg",
-                       "stock":  69,
+                       "stock":  68,
                        "offerPrice":  160,
                        "stockLinked":  true
                    },
@@ -77,7 +77,7 @@
                        "name":  "AGUAJE GOMITAS BBP 130 GOMITAS PARAÍSO NATURAL",
                        "folder":  "General",
                        "src":  "images/AGUAJE GOMITAS BBP 130 GOMITAS PARAÍSO NATURAL.jpeg",
-                       "stock":  86,
+                       "stock":  85,
                        "offerPrice":  300,
                        "stockLinked":  true
                    },
@@ -221,7 +221,7 @@
                        "name":  "BERBERINA",
                        "folder":  "General",
                        "src":  "images/BERBERINA.jpeg",
-                       "stock":  34,
+                       "stock":  33,
                        "offerPrice":  135,
                        "stockLinked":  true
                    },
@@ -325,7 +325,7 @@
                        "name":  "CARDO MARIANO",
                        "folder":  "General",
                        "src":  "images/CARDO MARIANO.jpeg",
-                       "stock":  54,
+                       "stock":  47,
                        "offerPrice":  75,
                        "stockLinked":  true
                    },
@@ -501,7 +501,7 @@
                        "name":  "CLOROFILA",
                        "folder":  "General",
                        "src":  "images/CLOROFILA.jpeg",
-                       "stock":  10,
+                       "stock":  8,
                        "offerPrice":  220,
                        "stockLinked":  true
                    },
@@ -645,7 +645,7 @@
                        "name":  "CÚRCUMA CÁPSULAS",
                        "folder":  "General",
                        "src":  "images/CÚRCUMA CÁPSULAS.jpeg",
-                       "stock":  250,
+                       "stock":  247,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -957,7 +957,7 @@
                        "name":  "INOSITOL",
                        "folder":  "General",
                        "src":  "images/INOSITOL.jpeg",
-                       "stock":  85,
+                       "stock":  84,
                        "offerPrice":  120,
                        "stockLinked":  true
                    },
@@ -1645,7 +1645,7 @@
                        "name":  "REGALIZ RAÍZ 500MG  90 CAPS",
                        "folder":  "General",
                        "src":  "images/REGALIZ RAÍZ 500MG  90 CAPS.jpeg",
-                       "stock":  19,
+                       "stock":  18,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -2061,7 +2061,7 @@
                        "name":  "ZARZA PARRILLA",
                        "folder":  "General",
                        "src":  "images/ZARZA PARRILLA.jpeg",
-                       "stock":  23,
+                       "stock":  21,
                        "offerPrice":  70,
                        "stockLinked":  true
                    },
@@ -2221,7 +2221,7 @@
                        "name":  "CREATINA DRAGON PHARMA  30 SERVIDAS",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA DRAGON PHARMA  30 SERVIDAS.jpeg",
-                       "stock":  55,
+                       "stock":  54,
                        "offerPrice":  235,
                        "stockLinked":  true
                    },
@@ -2229,7 +2229,7 @@
                        "name":  "CREATINA DRAGON PHARMA 200 SERVIDAS",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA DRAGON PHARMA 200 SERVIDAS.jpeg",
-                       "stock":  15,
+                       "stock":  17,
                        "offerPrice":  500,
                        "stockLinked":  true
                    },
@@ -2317,7 +2317,7 @@
                        "name":  "CREATINA NUTREX 150G  30 SERVIDAS",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA NUTREX 150G  30 SERVIDAS.jpeg",
-                       "stock":  48,
+                       "stock":  46,
                        "offerPrice":  165,
                        "stockLinked":  true
                    },
@@ -2349,7 +2349,7 @@
                        "name":  "CREATINA RAW",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA RAW.jpeg",
-                       "stock":  5,
+                       "stock":  6,
                        "offerPrice":  315,
                        "stockLinked":  true
                    },
@@ -2365,7 +2365,7 @@
                        "name":  "CREATINA RONNIE COLEMAN 1KG",
                        "folder":  "CATÁLOGO DE SUPLEMENTOS DEPORTIVOS",
                        "src":  "images/CATÁLOGO DE SUPLEMENTOS DEPORTIVOS/CREATINA RONNIE COLEMAN 1KG.jpeg",
-                       "stock":  7,
+                       "stock":  8,
                        "offerPrice":  470,
                        "stockLinked":  true
                    },
